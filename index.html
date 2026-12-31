@@ -49,6 +49,17 @@
       </div>
       <p class="hero-tagline" id="heroTagline">Karnataka SSLC Exam Preparation Portal</p>
       <div class="hero-stats" id="heroStats"></div>
+      <div class="community-bar" id="siteCommunityBar">
+        <span class="comm-chip" title="Total visits">
+          <span>👁</span> <span id="siteVisitsVal">—</span> <span class="comm-lbl" id="visitsLbl">visits</span>
+        </span>
+        <button class="comm-btn" id="siteLikeBtn" title="Like Good Minds Learning">
+          <span id="siteLikeIcon">♡</span> <span id="siteLikesVal">—</span> <span class="comm-lbl" id="likeLbl">Like</span>
+        </button>
+        <button class="comm-btn comm-share" id="siteShareBtn" title="Share Good Minds Learning">
+          <span>↗</span> <span id="shareSiteLbl">Share</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -67,6 +78,62 @@
       </div>
     </div>
   </footer>
+
+  <!-- UNIFIED SHARE MODAL (Site / Chapter / Revision Notes) -->
+  <div id="shareModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="shareModalTitle">Share Good Minds Learning</h3>
+          <div class="muted" id="shareModalSub" style="font-size:12px;">Help fellow Karnataka SSLC students prepare!</div>
+        </div>
+        <button id="closeShareBtn" class="close-x" aria-label="Close">×</button>
+      </div>
+      <div class="share-grid">
+        <a id="shWa" class="sh-btn sh-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="shTg" class="sh-btn sh-tg" target="_blank" rel="noopener">Telegram</a>
+        <a id="shFb" class="sh-btn sh-fb" target="_blank" rel="noopener">Facebook</a>
+        <button id="shIg" class="sh-btn sh-ig" type="button">Instagram</button>
+        <a id="shMail" class="sh-btn sh-mail">Email</a>
+        <button id="shCopy" class="sh-btn sh-copy" type="button">Copy Link</button>
+      </div>
+      <button id="shNative" class="btn btn-primary hidden" style="width:100%;">More Share Options (Phone) ↗</button>
+      <input id="shareUrlPreview" class="search-input" style="max-width:none; font-size:12px;" type="text" readonly />
+    </div>
+  </div>
+
+  <!-- CHAPTER FEEDBACK / REPORT MODAL -->
+  <div id="feedbackModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3>Chapter Feedback / Report Issue</h3>
+          <div class="muted" id="fbChapterLabel" style="font-size:12px;"></div>
+        </div>
+        <button id="closeFbBtn" class="close-x" aria-label="Close">×</button>
+      </div>
+      <div class="field">
+        <label for="fbSection">Section</label>
+        <select id="fbSection" class="search-input" style="max-width:none;">
+          <option value="General">General (Full Chapter)</option>
+          <option value="Easy">Easy Quiz</option>
+          <option value="Medium">Medium Quiz</option>
+          <option value="Hard">Hard Quiz</option>
+          <option value="Revision Notes">Revision Notes (Q&amp;A)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fbText">Your feedback or correction</label>
+        <textarea id="fbText" rows="4" class="search-input" style="max-width:none; resize:vertical;" placeholder="e.g. Great chapter! Or: Hard Q3 has a typo…"></textarea>
+      </div>
+      <div class="row" style="justify-content:flex-end;">
+        <button id="fbCopyBtn" class="btn btn-ghost btn-sm" type="button">Copy Feedback</button>
+        <a id="fbEmailBtn" class="btn btn-ghost btn-sm hidden">Send Email</a>
+        <a id="fbFormBtn" class="btn btn-primary btn-sm hidden" target="_blank" rel="noopener">Open Feedback Form ↗</a>
+      </div>
+      <div id="fbHintNote" class="muted" style="font-size:11px;"></div>
+    </div>
+  </div>
 
   <div id="toast" class="toast hidden"></div>
   <script src="./app.js"></script>

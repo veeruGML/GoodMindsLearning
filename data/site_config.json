@@ -3,6 +3,9 @@
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
   "report_error_url": "",
+  "feedback_form_url": "",
+  "contact_email": "",
+  "counter_namespace": "veerugml-goodmindslearning",
   "subjects": [
     { "slug": "social-science", "name_en": "Social Science", "name_kn": "ಸಮಾಜ ವಿಜ್ಞಾನ", "icon": "🌍" },
     { "slug": "science", "name_en": "Science", "name_kn": "ವಿಜ್ಞಾನ", "icon": "🔬" },

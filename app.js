@@ -40,6 +40,12 @@ const UI_TEXT = {
     showAllAns: "Show All Answers",
     hideAllAns: "Hide All Answers",
     tapReveal: "Tap to reveal answer",
+    visits: "visits",
+    like: "Like",
+    liked: "Liked",
+    share: "Share",
+    helpful: "Helpful",
+    feedback: "Feedback / Report",
   },
   kn: {
     tagline: "ಕರ್ನಾಟಕ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷಾ ಸಿದ್ಧತಾ ತಾಣ",
@@ -73,6 +79,12 @@ const UI_TEXT = {
     showAllAns: "ಎಲ್ಲಾ ಉತ್ತರ ತೋರಿಸಿ",
     hideAllAns: "ಎಲ್ಲಾ ಉತ್ತರ ಮರೆಮಾಡಿ",
     tapReveal: "ಉತ್ತರ ನೋಡಲು ಒತ್ತಿರಿ",
+    visits: "ಭೇಟಿಗಳು",
+    like: "ಇಷ್ಟ",
+    liked: "ಇಷ್ಟವಾಯಿತು",
+    share: "ಹಂಚಿಕೊಳ್ಳಿ",
+    helpful: "ಉಪಯುಕ್ತ",
+    feedback: "ಪ್ರತಿಕ್ರಿಯೆ / ವರದಿ",
   },
 };
 
@@ -93,7 +105,209 @@ const state = {
   notesFilter: "all",
   notesOpen: new Set(),
   notesShowAll: false,
+  counts: {},               // counterKey -> number
+  helpfulSet: loadHelpfulSet(),
+  siteLiked: localStorage.getItem("gml_site_liked") === "1",
+  shareCtx: null,
+  fbCtx: null,
 };
+
+function loadHelpfulSet() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem("gml_helpful_v1") || "[]"));
+  } catch {
+    return new Set();
+  }
+}
+
+function saveHelpfulSet() {
+  try {
+    localStorage.setItem("gml_helpful_v1", JSON.stringify(Array.from(state.helpfulSet)));
+  } catch {}
+}
+
+function showToast(msg, ms = 2600) {
+  const el = document.getElementById("toast");
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.remove("hidden");
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => el.classList.add("hidden"), ms);
+}
+
+function counterNs() {
+  return (state.config.counter_namespace || "veerugml-goodmindslearning").replace(/[^a-z0-9_-]/gi, "-").toLowerCase();
+}
+
+function chapterKey(medium, subjectSlug, chapterSlug) {
+  const raw = `ch-${medium}-${subjectSlug}-${chapterSlug}`.toLowerCase().replace(/[^a-z0-9_-]/g, "-");
+  return raw.slice(0, 60);
+}
+
+async function abacusCall(action, key) {
+  try {
+    const resp = await fetch(`https://abacus.jasoncameron.dev/${action}/${counterNs()}/${encodeURIComponent(key)}`, {
+      cache: "no-store",
+    });
+    if (!resp.ok) return null;
+    const data = await resp.json();
+    return typeof data.value === "number" ? data.value : null;
+  } catch {
+    return null;
+  }
+}
+
+function syncSiteCommunityBar() {
+  document.getElementById("visitsLbl").textContent = t("visits");
+  document.getElementById("likeLbl").textContent = state.siteLiked ? t("liked") : t("like");
+  document.getElementById("shareSiteLbl").textContent = t("share");
+  document.getElementById("siteLikeIcon").textContent = state.siteLiked ? "♥" : "♡";
+  document.getElementById("siteLikeBtn").classList.toggle("liked", state.siteLiked);
+  if (state.counts["site-visits"] !== undefined) {
+    document.getElementById("siteVisitsVal").textContent = state.counts["site-visits"].toLocaleString();
+  }
+  if (state.counts["site-likes"] !== undefined) {
+    document.getElementById("siteLikesVal").textContent = state.counts["site-likes"].toLocaleString();
+  }
+}
+
+async function initSiteCounters() {
+  syncSiteCommunityBar();
+  const alreadyCounted = sessionStorage.getItem("gml_visit_counted") === "1";
+  const [visits, likes] = await Promise.all([
+    abacusCall(alreadyCounted ? "get" : "hit", "site-visits"),
+    abacusCall("get", "site-likes"),
+  ]);
+  if (visits !== null) {
+    state.counts["site-visits"] = visits;
+    sessionStorage.setItem("gml_visit_counted", "1");
+  }
+  if (likes !== null) state.counts["site-likes"] = likes;
+  syncSiteCommunityBar();
+}
+
+function chapterEngageBarHtml(subjectSlug, chapterSlug, subjectName, chapterName, defaultSection = "General") {
+  const ck = chapterKey(state.medium, subjectSlug, chapterSlug);
+  const isLiked = state.helpfulSet.has(ck);
+  const val = state.counts[ck];
+  const cntStr = val !== undefined ? ` (${val})` : "";
+  return `
+    <div class="chapter-engage no-print" data-ck="${esc(ck)}" data-subj="${esc(subjectName)}" data-ch="${esc(chapterName)}" data-subj-slug="${esc(subjectSlug)}" data-ch-slug="${esc(chapterSlug)}" data-sec="${esc(defaultSection)}">
+      <button class="eng-btn ${isLiked ? "active" : ""}" data-act="helpful" type="button">
+        <span>${isLiked ? "👍" : "👍"}</span> <span>${t("helpful")}${cntStr}</span>
+      </button>
+      <button class="eng-btn share-accent" data-act="share" type="button">↗ ${t("share")}</button>
+      <span class="eng-spacer"></span>
+      <button class="eng-btn" data-act="feedback" type="button">💬 ${t("feedback")}</button>
+    </div>
+  `;
+}
+
+function wireChapterEngageBars(container) {
+  const bars = container.querySelectorAll(".chapter-engage");
+  bars.forEach((bar) => {
+    const ck = bar.dataset.ck;
+    const subj = bar.dataset.subj;
+    const ch = bar.dataset.ch;
+    const subjSlug = bar.dataset.subjSlug;
+    const chSlug = bar.dataset.chSlug;
+    const sec = bar.dataset.sec || "General";
+
+    // Lazily fetch live Helpful count if not cached yet
+    if (state.counts[ck] === undefined) {
+      abacusCall("get", ck).then((val) => {
+        if (val !== null) {
+          state.counts[ck] = val;
+          const btn = bar.querySelector('[data-act="helpful"] span:last-child');
+          if (btn) btn.textContent = `${t("helpful")} (${val})`;
+        }
+      });
+    }
+
+    bar.querySelector('[data-act="helpful"]')?.addEventListener("click", async (e) => {
+      if (state.helpfulSet.has(ck)) {
+        showToast("Thanks! You already marked this chapter helpful.");
+        return;
+      }
+      state.helpfulSet.add(ck);
+      saveHelpfulSet();
+      const btnEl = e.currentTarget;
+      btnEl.classList.add("active");
+      const optimistic = (state.counts[ck] ?? 0) + 1;
+      state.counts[ck] = optimistic;
+      btnEl.querySelector("span:last-child").textContent = `${t("helpful")} (${optimistic})`;
+      showToast("Thanks for the feedback! 👍");
+      const remote = await abacusCall("hit", ck);
+      if (remote !== null) {
+        state.counts[ck] = remote;
+        btnEl.querySelector("span:last-child").textContent = `${t("helpful")} (${remote})`;
+      }
+    });
+
+    bar.querySelector('[data-act="share"]')?.addEventListener("click", () => {
+      const base = window.location.href.split("#")[0];
+      const targetHash = sec === "Revision Notes" ? "notes" : "all";
+      const url = `${base}#/${state.medium}/${subjSlug}/${chSlug}/${targetHash}`;
+      openShareModal({
+        title: `Share ${ch}`,
+        sub: `${subj} · ${sec === "Revision Notes" ? "Revision Notes & MCQs" : "Easy / Medium / Hard & Revision Notes"}`,
+        text: `Practice ${subj} — ${ch} on Good Minds Learning (Free Karnataka SSLC quizzes + Revision Notes):`,
+        url,
+      });
+    });
+
+    bar.querySelector('[data-act="feedback"]')?.addEventListener("click", () => {
+      openFeedbackModal(subj, ch, sec);
+    });
+  });
+}
+
+function openShareModal({ title, sub, text, url }) {
+  state.shareCtx = { title, sub, text, url };
+  document.getElementById("shareModalTitle").textContent = title || "Share Good Minds Learning";
+  document.getElementById("shareModalSub").textContent = sub || "Help fellow Karnataka SSLC students prepare!";
+  document.getElementById("shareUrlPreview").value = url;
+
+  const fullText = `${text}\n${url}`;
+  document.getElementById("shWa").href = `https://wa.me/?text=${encodeURIComponent(fullText)}`;
+  document.getElementById("shTg").href = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
+  document.getElementById("shFb").href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
+  document.getElementById("shMail").href = `mailto:?subject=${encodeURIComponent(title || "Good Minds Learning")}&body=${encodeURIComponent(fullText)}`;
+
+  const nativeBtn = document.getElementById("shNative");
+  nativeBtn.classList.toggle("hidden", typeof navigator.share !== "function");
+  document.getElementById("shareModal").classList.remove("hidden");
+}
+
+function openFeedbackModal(subject, chapter, defaultSection = "General") {
+  state.fbCtx = { subject, chapter };
+  document.getElementById("fbChapterLabel").textContent = `${subject} · ${chapter}`;
+  document.getElementById("fbSection").value = defaultSection;
+  document.getElementById("fbText").value = "";
+
+  const formBtn = document.getElementById("fbFormBtn");
+  const emailBtn = document.getElementById("fbEmailBtn");
+  const hint = document.getElementById("fbHintNote");
+
+  if (state.config.feedback_form_url) {
+    formBtn.href = state.config.feedback_form_url;
+    formBtn.classList.remove("hidden");
+  } else {
+    formBtn.classList.add("hidden");
+  }
+
+  if (state.config.contact_email) {
+    emailBtn.classList.remove("hidden");
+  } else {
+    emailBtn.classList.add("hidden");
+  }
+
+  hint.textContent = state.config.feedback_form_url || state.config.contact_email
+    ? "Your feedback helps keep every SSLC question accurate."
+    : "Copy your feedback and send it to the Good Minds Learning admin (or add a Google Form URL in data/site_config.json).";
+
+  document.getElementById("feedbackModal").classList.remove("hidden");
+}
 
 function loadProgress() {
   try {
@@ -179,6 +393,7 @@ function syncMediumButtons() {
   localStorage.setItem("gml_medium", state.medium);
   renderHeroMeta();
   updateMissedBadge();
+  syncSiteCommunityBar();
 }
 
 function renderHome() {
@@ -212,7 +427,7 @@ function renderHome() {
           <a href="#/${state.medium}/${esc(s.slug)}" class="subject-card">
             <div class="subj-icon">${esc(s.icon || "📘")}</div>
             <div class="subj-name">${esc(displayName)}</div>
-            <div class="subj-meta">${chCount} ${t("chapters")} · ${qCount} ${t("questions")}</div>
+            <div class="subj-meta">${chCount} ${chCount === 1 && state.medium === "en" ? "chapter" : t("chapters")} · ${qCount} ${t("questions")}</div>
             <span class="subj-badge ${sq.length ? "live" : ""}">
               ${sq.length ? "✓ Live Quizzes" : t("comingSoon")}
             </span>
@@ -330,11 +545,13 @@ function renderSubject(subjectSlug) {
                       : ""
                   }
                 </div>
+                ${chapterEngageBarHtml(subjectSlug, ch.slug, subjName, ch.name, "General")}
               </div>`;
             })
             .join("")
     }
   `;
+  wireChapterEngageBars(root);
 }
 
 function getChapterLevelMap(subjectSlug, chapterSlug) {
@@ -545,10 +762,19 @@ function renderQuizRunner(quiz, backHref, isMissedMode = false) {
         ${masteryBlock}
         <div class="row no-print" style="justify-content:center; margin-top:8px;">
           ${nextButtonsHtml}
-          ${missedNow.length && !isMissedMode ? `<a href="#/missed" class="btn btn-ghost">${t("retryMissed")} (${missedNow.length})</a>` : ""}
+        ${
+          missedNow.length && !isMissedMode
+            ? `<a href="#/missed" class="btn btn-ghost">${t("retryMissed")} (${missedNow.length})</a>`
+            : ""
+        }
           <button class="btn btn-ghost" id="retakeQuizBtn">${t("retake")}</button>
           <button class="btn btn-ghost" onclick="window.print()">${t("printPdf")}</button>
         </div>
+        ${
+          !isMissedMode && quiz.subject_slug && quiz.chapter_slug && quiz.difficulty === "all"
+            ? `<div style="width:100%; margin-top:6px;">${chapterEngageBarHtml(quiz.subject_slug, quiz.chapter_slug, quiz.subject, quiz.chapter, "General")}</div>`
+            : ""
+        }
       </div>
     `;
   }
@@ -711,6 +937,7 @@ function renderQuizRunner(quiz, backHref, isMissedMode = false) {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
+  wireChapterEngageBars(root);
 }
 
 function renderMissed() {
@@ -818,8 +1045,13 @@ function renderChapterNotes(subjectSlug, chapterSlug) {
           </div>`;
         })
         .join("")}
+
+      <div class="quiz-head-card no-print" style="display:block; padding:12px 18px;">
+        ${chapterEngageBarHtml(subjectSlug, chapterSlug, subjName, chName, "Revision Notes").replace("border-top: 1px solid var(--border);", "")}
+      </div>
     </div>
   `;
+  wireChapterEngageBars(root);
 
   root.querySelectorAll("[data-nfilt]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -901,6 +1133,89 @@ function initTheme() {
   });
   window.addEventListener("hashchange", route);
 
+  // Site-wide Like & Share bar
+  document.getElementById("siteLikeBtn").addEventListener("click", async () => {
+    if (state.siteLiked) {
+      showToast("Thanks! You already liked Good Minds Learning ♥");
+      return;
+    }
+    state.siteLiked = true;
+    localStorage.setItem("gml_site_liked", "1");
+    state.counts["site-likes"] = (state.counts["site-likes"] ?? 0) + 1;
+    syncSiteCommunityBar();
+    showToast("Thank you for liking Good Minds Learning! ♥");
+    const remote = await abacusCall("hit", "site-likes");
+    if (remote !== null) {
+      state.counts["site-likes"] = remote;
+      syncSiteCommunityBar();
+    }
+  });
+
+  document.getElementById("siteShareBtn").addEventListener("click", () => {
+    const base = window.location.href.split("#")[0];
+    openShareModal({
+      title: "Share Good Minds Learning",
+      sub: "Karnataka SSLC Exam Preparation Portal",
+      text: "Good Minds Learning — Free verified Karnataka SSLC Class 10 quizzes (Easy · Medium · Hard) & Revision Notes!",
+      url: base,
+    });
+  });
+
+  // Share modal controls
+  document.getElementById("closeShareBtn").addEventListener("click", () => {
+    document.getElementById("shareModal").classList.add("hidden");
+  });
+  document.getElementById("shareModal").addEventListener("click", (e) => {
+    if (e.target.id === "shareModal") e.currentTarget.classList.add("hidden");
+  });
+  document.getElementById("shCopy").addEventListener("click", async () => {
+    const url = document.getElementById("shareUrlPreview").value;
+    try { await navigator.clipboard.writeText(url); } catch {}
+    showToast("Link copied to clipboard!");
+  });
+  document.getElementById("shIg").addEventListener("click", async () => {
+    const url = document.getElementById("shareUrlPreview").value;
+    try { await navigator.clipboard.writeText(url); } catch {}
+    showToast("Link copied! Paste it in Instagram Story, Bio, or DM.");
+  });
+  document.getElementById("shNative").addEventListener("click", async () => {
+    if (!state.shareCtx || typeof navigator.share !== "function") return;
+    try {
+      await navigator.share({
+        title: state.shareCtx.title,
+        text: state.shareCtx.text,
+        url: state.shareCtx.url,
+      });
+    } catch {}
+  });
+
+  // Feedback modal controls
+  document.getElementById("closeFbBtn").addEventListener("click", () => {
+    document.getElementById("feedbackModal").classList.add("hidden");
+  });
+  document.getElementById("feedbackModal").addEventListener("click", (e) => {
+    if (e.target.id === "feedbackModal") e.currentTarget.classList.add("hidden");
+  });
+  document.getElementById("fbCopyBtn").addEventListener("click", async () => {
+    const ctx = state.fbCtx || { subject: "", chapter: "" };
+    const sec = document.getElementById("fbSection").value;
+    const msg = document.getElementById("fbText").value.trim();
+    if (!msg) { showToast("Please type a short note first."); return; }
+    const formatted = `[GoodMindsLearning Feedback]\nSubject: ${ctx.subject}\nChapter: ${ctx.chapter}\nSection: ${sec}\nMessage: ${msg}`;
+    try { await navigator.clipboard.writeText(formatted); } catch {}
+    showToast("Feedback copied!");
+  });
+  document.getElementById("fbEmailBtn").addEventListener("click", (e) => {
+    e.preventDefault();
+    const email = state.config.contact_email;
+    if (!email) return;
+    const ctx = state.fbCtx || { subject: "", chapter: "" };
+    const sec = document.getElementById("fbSection").value;
+    const msg = document.getElementById("fbText").value.trim();
+    const subj = `Feedback: ${ctx.subject} - ${ctx.chapter} (${sec})`;
+    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`;
+  });
+
   try {
     const [cfgResp, catResp] = await Promise.all([
       fetch("./data/site_config.json", { cache: "no-store" }),
@@ -923,5 +1238,6 @@ function initTheme() {
   }
 
   syncMediumButtons();
+  initSiteCounters();
   route();
 })();
