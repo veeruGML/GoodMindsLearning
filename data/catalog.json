@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2026-12-31T09:49:58+00:00",
+  "generated_at": "2026-12-31T15:48:41+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 3,
-    "total_questions": 23,
+    "total_quizzes": 6,
+    "total_questions": 47,
     "blocked_questions": 0,
-    "total_notes": 24
+    "total_notes": 48
   },
   "quizzes": [
     {
@@ -555,9 +555,864 @@
           "quote": "The government would exhibit religious tolerance and not interfere in religious matters of the country."
         }
       ]
+    },
+    {
+      "id": "en-science-ch-01-chemical-reactions-and-equations-easy-12",
+      "title": "Ch 01. Chemical Reactions and Equations · Easy (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q12_69",
+          "question": "What is observed when a magnesium ribbon burns in air?",
+          "options": [
+            "It produces a dazzling white flame and forms a white powder.",
+            "It releases a greenish gas with a pungent smell.",
+            "It glows red hot and turns into a black ash.",
+            "It emits a blue light and creates a liquid solution."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific color of the flame and the physical state of the product formed during this reaction.",
+          "explanation": "It burns with a dazzling white flame and changes into a white powder called magnesium oxide.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because magnesium does not produce a greenish gas or a pungent smell.",
+            "Incorrect because the ash is white, not black, and no red glow is observed.",
+            "Incorrect because the product is a solid powder, not a liquid solution."
+          ],
+          "source_ref": "Ch 01 · p.2",
+          "quote": "You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder."
+        },
+        {
+          "id": "q12_70",
+          "question": "Which of the following is NOT one of the four main observations used to determine if a chemical reaction has occurred?",
+          "options": [
+            "A change in temperature",
+            "The formation of a precipitate",
+            "Evolution of a gas",
+            "A change in state"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the four specific signs mentioned: color change, gas evolution, temperature change, and state change. The other option is a common sign but not listed as one of the primary four in this context.",
+          "explanation": "The text lists 'change in state', 'change in colour', 'evolution of a gas', and 'change in temperature' as the observations; it does not explicitly list precipitate formation among these four main signs.",
+          "distractor_reasons": [
+            "",
+            "",
+            "Evolution of a gas is explicitly listed as one of the four main observations for determining a chemical reaction.",
+            "Change in temperature is explicitly listed as one of the four main observations for determining a chemical reaction."
+          ],
+          "source_ref": "Ch 01 · p.2",
+          "quote": "Whenever a chemical change occurs, we can say that a chemical reaction has taken place."
+        },
+        {
+          "id": "q12_71",
+          "question": "In a word-equation, which side contains the products and what does the arrowhead indicate?",
+          "options": [
+            "The right-hand side; it shows the direction of the reaction",
+            "The left-hand side; it indicates the speed of the reaction",
+            "The center; it marks the starting material",
+            "The bottom; it denotes the physical state"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that reactants are on one side and products on the other, with the arrow pointing toward the new substance formed.",
+          "explanation": "Reactants are written on the left-hand side (LHS), products are written on the right-hand side (RHS), and the arrowhead points towards the products to show the direction of the reaction.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the left-hand side contains the reactants, not the products.",
+            "Incorrect because the arrowhead points to the right, not the center.",
+            "Incorrect because physical states are indicated by symbols like (s), (l), or (g) next to formulas, not by the arrowhead."
+          ],
+          "source_ref": "Ch 01 · p.2",
+          "quote": "The arrowhead points towards the products, and shows the direction of the reaction."
+        },
+        {
+          "id": "q12_72",
+          "question": "Which statement accurately describes a skeletal chemical equation?",
+          "options": [
+            "A skeletal chemical equation is an unbalanced representation where the atom count for each element differs between reactants and products.",
+            "A skeletal chemical equation is a balanced form where the total mass of reactants equals the total mass of products.",
+            "A skeletal chemical equation is a fully balanced equation written using only word names instead of chemical formulae.",
+            "A skeletal chemical equation is an unbalanced equation where the number of atoms of each element remains the same on both sides."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that 'skeletal' implies it is not yet balanced and violates the conservation of mass regarding atom counts.",
+          "explanation": "An unbalanced chemical equation in which the number of atoms of each element is not the same on both sides, meaning the mass is not equal on both sides.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because a skeletal equation is unbalanced, whereas this option describes a balanced equation where masses are equal.",
+            "Incorrect because a skeletal equation uses chemical formulae, not word names, and it is specifically noted as unbalanced.",
+            "Incorrect because in an unbalanced (skeletal) equation, the number of atoms for elements differs between sides; they are only the same in balanced equations."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "Such a chemical equation is a skeletal chemical equation for a reaction."
+        },
+        {
+          "id": "q12_73",
+          "question": "In the reaction where calcium oxide combines with water to form slaked lime, what characterizes this process?",
+          "options": [
+            "It produces two separate products from a single reactant.",
+            "It involves the exchange of ions between two compounds.",
+            "It results in a single new substance formed from multiple reactants.",
+            "It releases energy only when heat is absorbed by the system."
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall that this reaction merges two starting materials into one final material.",
+          "explanation": "A reaction in which a single product is formed from two or more reactants (elements or compounds).",
+          "distractor_reasons": [
+            "Incorrect because decomposition reactions produce multiple products from one reactant, not the reverse.",
+            "Incorrect because double displacement involves swapping ions between two compounds, not forming a single product.",
+            "",
+            "Incorrect because while heat is released (exothermic), the defining feature is the formation of a single product, not just energy absorption."
+          ],
+          "source_ref": "Ch 01 · p.6",
+          "quote": "In this reaction, calcium oxide and water combine to form a single product, calcium hydroxide. Such a reaction in which a single product is formed from two or more reactants is known as a combination reaction."
+        },
+        {
+          "id": "q12_74",
+          "question": "How is a decomposition reaction defined in terms of the number of reactants and products?",
+          "options": [
+            "A single substance breaks down to form two or more simpler substances",
+            "Two or more substances combine to form a new single substance",
+            "An element displaces another element from its compound",
+            "Two different atoms or groups exchange places in the reaction"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that this reaction type is described as the opposite of a combination reaction.",
+          "explanation": "A reaction in which a single reactant breaks down to give two or more simpler products.",
+          "distractor_reasons": [
+            "",
+            "This describes a combination reaction, which is the opposite of decomposition.",
+            "This describes a displacement reaction where an element replaces another in a compound.",
+            "This describes a double displacement reaction involving ion exchange."
+          ],
+          "source_ref": "Ch 01 · p.14",
+          "quote": "In a decomposition reaction, a single substance decomposes to give two or more substances."
+        },
+        {
+          "id": "q12_75",
+          "question": "Which statement accurately describes an exothermic chemical reaction?",
+          "options": [
+            "A process where heat is absorbed along with the formation of products",
+            "A reaction in which heat is released along with the formation of products",
+            "An event where energy is taken in to break down reactants into simpler substances",
+            "A type of change where two elements exchange ions to form a new compound"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the definition provided in the summary section regarding heat and products.",
+          "explanation": "A reaction in which heat is released along with the formation of products.",
+          "distractor_reasons": [
+            "Incorrect because exothermic reactions release heat rather than absorb it.",
+            "",
+            "Incorrect because absorbing energy describes endothermic, not exothermic, reactions.",
+            "Incorrect because this describes a double displacement reaction, not an exothermic one."
+          ],
+          "source_ref": "Ch 01 · p.14",
+          "quote": "Reactions in which heat is given out along with the products are called exothermic reactions."
+        },
+        {
+          "id": "q12_76",
+          "question": "Which statement accurately describes a precipitation reaction?",
+          "options": [
+            "A precipitation reaction results in the formation of an insoluble substance.",
+            "A precipitation reaction involves the gain or loss of oxygen by substances.",
+            "A precipitation reaction occurs when two elements combine to form a single product.",
+            "A precipitation reaction is a process where heat energy is absorbed from the surroundings."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Think about what happens to the products in terms of solubility.",
+          "explanation": "a: Correct. The text explicitly states that precipitation reactions produce insoluble salts.\nb: Incorrect. This describes oxidation or reduction reactions involving oxygen and hydrogen.\nc: Incorrect. This describes a combination reaction.\nd: Incorrect. This describes an endothermic reaction, whereas the text notes exothermic reactions release heat.",
+          "distractor_reasons": [
+            "",
+            "Describes oxidation/reduction, not precipitation.",
+            "Describes a combination reaction.",
+            "Describes an endothermic reaction."
+          ],
+          "source_ref": "Ch 01 · p.14",
+          "quote": "Precipitation reactions produce insoluble salts."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-01-chemical-reactions-and-equations-medium-13",
+      "title": "Ch 01. Chemical Reactions and Equations · Medium (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q13_77",
+          "question": "What fundamental principle necessitates that a skeletal chemical equation must be balanced?",
+          "options": [
+            "The law of conservation of mass, which states that mass cannot be created or destroyed in a reaction.",
+            "The requirement to minimize the total number of atoms used in all reactants and products combined.",
+            "The necessity to ensure that every chemical formula contains an equal number of oxygen atoms on both sides.",
+            "The rule that the physical state symbols for reactants must match those of the products exactly."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Think about what happens to matter during a reaction. Does mass appear from nothing or disappear completely?",
+          "explanation": "According to the law of conservation of mass, mass can neither be created nor destroyed in a chemical reaction, so the total mass and number of atoms of each element must remain the same before and after the reaction.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because balancing is required to match atom counts, not to minimize the total number of atoms.",
+            "Incorrect because oxygen balance is only one specific case; all elements must be balanced regardless of their type.",
+            "Incorrect because physical state symbols do not need to match between reactants and products."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "mass can neither be created nor destroyed in a chemical reaction. That is, the total mass of the elements present in the products of a chemical reaction has to be equal to the total mass of the elements present in the reactants."
+        },
+        {
+          "id": "q13_78",
+          "question": "Which statement accurately describes the hit-and-trial method for balancing chemical equations?",
+          "options": [
+            "It involves altering the subscripts within chemical formulae to match atom counts on both sides.",
+            "It relies on making trials to use the smallest whole-number coefficients while keeping all original formulae unchanged.",
+            "It requires changing the physical states of reactants and products to achieve a balanced equation.",
+            "It focuses solely on balancing oxygen atoms first before proceeding to other elements in any order."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that the core constraint of this method is preserving the identity of the substances involved.",
+          "explanation": "a: Incorrect because altering subscripts changes the chemical identity of compounds. b: Correct as it matches the definition of using smallest whole-number coefficients without changing formulae. c: Incorrect because physical states are not used to balance atoms. d: Incorrect because there is no rule requiring oxygen to be balanced first.",
+          "distractor_reasons": [
+            "Changing subscripts alters the chemical identity of compounds, which is forbidden.",
+            "",
+            "Physical states are not manipulated during the balancing process; they are noted separately.",
+            "There is no specific rule mandating oxygen be balanced before other elements."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "\"This method of balancing chemical equations is called hit-and-trial method as we make trials to balance the equation by using the smallest whole number coefficient.\""
+        },
+        {
+          "id": "q13_79",
+          "question": "Which substance forms a thin layer on whitewashed walls after two to three days, giving them a shiny finish?",
+          "options": [
+            "Calcium carbonate",
+            "Calcium oxide",
+            "Calcium hydroxide",
+            "Carbon dioxide"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Think about the chemical formula for marble and how it relates to the reaction with air.",
+          "explanation": "a: Correct. Calcium carbonate forms from calcium hydroxide reacting with carbon dioxide in the air.",
+          "distractor_reasons": [
+            "",
+            "Incorrect. Calcium oxide is quick lime, which reacts with water to form slaked lime.",
+            "Incorrect. Calcium hydroxide (slaked lime) is the initial solution used for whitewashing, not the final shiny layer.",
+            "Incorrect. Carbon dioxide is present in the air and acts as a reactant, but it does not form the solid layer itself."
+          ],
+          "source_ref": "Ch 01 · p.7",
+          "quote": "Calcium carbonate is formed after two to three days of whitewashing and gives a shiny finish to the walls."
+        },
+        {
+          "id": "q13_80",
+          "question": "Which statement accurately describes why respiration is classified as an exothermic process?",
+          "options": [
+            "It requires continuous input of heat energy to proceed.",
+            "It releases energy when glucose combines with oxygen in body cells.",
+            "It involves the decomposition of vegetable matter into compost.",
+            "It absorbs light energy to break down silver bromide."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Focus on the direction of energy flow (release vs. absorption) and the specific reactants involved in respiration.",
+          "explanation": "During digestion, carbohydrates are broken down into glucose, which combines with oxygen in body cells (\\\\(\\text{C}_6\\text{H}_{12}\\text{O}_6(\\text{aq}) + 6\\text{O}_2(\\text{aq}) \\rightarrow 6\\text{CO}_2(\\text{aq}) + 6\\text{H}_2\\text{O}(\\text{l}) + \\text{energy}\\\\)) to release energy.",
+          "distractor_reasons": [
+            "Incorrect because exothermic reactions release energy rather than requiring it as an input.",
+            "",
+            "Incorrect because composting is given as a separate example of an exothermic reaction, not the definition of respiration.",
+            "Incorrect because this describes a decomposition reaction requiring light energy, which is endothermic."
+          ],
+          "source_ref": "Ch 01 · p.7",
+          "quote": "This glucose combines with oxygen in the cells of our body and provides energy."
+        },
+        {
+          "id": "q13_81",
+          "question": "Which of the following describes thermal decomposition and provides a relevant industrial application?",
+          "options": [
+            "A reaction where heat is absorbed to break down compounds; used in making glass",
+            "A chemical breakdown caused by heating that produces quick lime for cement manufacturing",
+            "A process where two substances combine to release energy; utilized in power generation",
+            "A mixture of solid and gas heated at room temperature to form a new compound"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the definition involving heat input and identify the specific product known as quick lime mentioned in the text.",
+          "explanation": "Option A is incorrect because thermal decomposition releases energy upon breaking bonds, it does not absorb it. Option C is incorrect as it describes a combination reaction rather than decomposition. Option D is incorrect because the process requires heating above room temperature and involves a single compound breaking apart, not a mixture combining.",
+          "distractor_reasons": [
+            "Incorrect: Thermal decomposition releases heat when compounds break down, it does not absorb heat.",
+            "",
+            "Incorrect: This describes a combination reaction, whereas thermal decomposition involves breaking down a single substance.",
+            "Incorrect: The process requires heating and results in the breakdown of one compound into two or more products."
+          ],
+          "source_ref": "Ch 01 · p.8",
+          "quote": "When a decomposition reaction is carried out by heating, it is called thermal decomposition. Calcium oxide is called lime or quick lime. It has many uses – one is in the manufacture of cement."
+        },
+        {
+          "id": "q13_82",
+          "question": "When white silver chloride is exposed to sunlight, it undergoes decomposition to form grey metallic silver and chlorine gas; what practical application utilizes this specific chemical behavior?",
+          "options": [
+            "The formation of colored glass in windows",
+            "The production of black-and-white photography materials",
+            "The generation of hydrogen fuel for vehicles",
+            "The synthesis of fertilizers from nitrogen compounds"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the specific context mentioned alongside silver bromide decomposition regarding light energy absorption.",
+          "explanation": "White silver chloride turns grey in sunlight as it decomposes into silver and chlorine (\\\\(2\\text{AgCl(s)} \\xrightarrow{\\text{Sunlight}} 2\\text{Ag(s)} + \\text{Cl}_2\\text{(g)}\\\\)); this reaction (along with silver bromide decomposition) is used in black-and-white photography.",
+          "distractor_reasons": [
+            "This describes a different material property unrelated to silver chloride decomposition in sunlight.",
+            "",
+            "Hydrogen fuel production typically involves water electrolysis, not the breakdown of silver halides.",
+            "Fertilizer synthesis generally involves nitrogen fixation or other processes, not silver chloride photolysis."
+          ],
+          "source_ref": "Ch 01 · p.10",
+          "quote": "The above reactions are used in black and white photography."
+        },
+        {
+          "id": "q13_83",
+          "question": "What observation is made when an iron nail is placed in copper sulphate solution, and how is this chemical process classified?",
+          "options": [
+            "The blue colour fades and the nail turns brownish; it is a displacement reaction.",
+            "The solution turns green and the nail remains unchanged; it is a synthesis reaction.",
+            "The solution boils and releases bubbles; it is an exothermic reaction.",
+            "The iron dissolves completely without any colour change; it is a neutralisation reaction."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific colour changes of the liquid and the metal, and the definition involving one element replacing another.",
+          "explanation": "The blue colour of the copper sulphate solution fades and the iron nail becomes brownish; this is a displacement reaction.",
+          "distractor_reasons": [
+            "",
+            "The solution does not turn green nor does the nail remain unchanged; copper deposits on the nail instead.",
+            "No boiling or gas evolution occurs in this specific reaction between iron and copper sulphate.",
+            "Iron does not dissolve completely, and no colour change is observed because a visible brownish coating forms."
+          ],
+          "source_ref": "Ch 01 · p.11",
+          "quote": "You will observe that the blue colour of copper sulphate solution fades and the iron nail becomes brownish in colour."
+        },
+        {
+          "id": "q13_84",
+          "question": "When a solution of sodium sulphate is mixed with barium chloride, which observation best explains why this process is defined as a double displacement reaction?",
+          "options": [
+            "A white precipitate forms because the ions from both reactants exchange places to create new compounds.",
+            "A white precipitate forms because heat is released during the mixing of the two clear solutions.",
+            "A white precipitate forms because copper ions are added to the mixture to change its color.",
+            "The solution turns brown as a gas is evolved and bubbles rise rapidly through the liquid."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the mechanism of how new substances are created from the original reactants.",
+          "explanation": "A white precipitate of barium sulphate (\\\\(\\text{BaSO}_4\\\\)) and a solution of sodium chloride (\\\\(\\text{NaCl}\\\\)) are formed due to an exchange of ions (\\\\(\\text{SO}_4^{2-}\\\\) and \\\\(\\text{Ba}^{2+}\\\\)) between the reactants.",
+          "distractor_reasons": [
+            "",
+            "Heat release is not mentioned as the cause for precipitation in this specific reaction context.",
+            "Copper ions are not involved in this mixture; the precipitate comes from sodium sulphate and barium chloride.",
+            "No gas evolution or color change to brown occurs; a white solid precipitate is the primary observation."
+          ],
+          "source_ref": "Ch 01 · p.12",
+          "quote": "Such reactions in which there is an exchange of ions between the reactants are called double displacement reactions."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-01-chemical-reactions-and-equations-hard-14",
+      "title": "Ch 01. Chemical Reactions and Equations · Hard (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q14_85",
+          "question": "What is the correct balanced chemical equation representing the reaction between iron and water to form magnetite and hydrogen gas?",
+          "options": [
+            "Fe + 4H₂O → Fe₃O₄ + 2H₂",
+            "3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+            "Fe + H₂O → FeO + H₂",
+            "3Fe + 2H₂O → Fe₃O₄ + 2H₂"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the coefficients used to balance iron atoms on the left side when four water molecules are present.",
+          "explanation": "The correct answer is the only option where three iron atoms react with four water molecules to produce one unit of Fe₃O₄ and four hydrogen molecules, ensuring all elements are balanced.",
+          "distractor_reasons": [
+            "Incorrect because it shows only one iron atom instead of three required for the product Fe₃O₄.",
+            "",
+            "Incorrect because it produces a different oxide (FeO) and does not balance the iron count.",
+            "Incorrect because the ratio of hydrogen produced does not match the number of oxygen atoms removed."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "3Fe + 4H₂O → Fe₃O₄ + 4H₂ (1.9) (balanced equation)"
+        },
+        {
+          "id": "q14_86",
+          "question": "When ferrous sulphate crystals are heated in a dry boiling tube, which of the following outcomes is NOT observed?",
+          "options": [
+            "The formation of solid ferric oxide mixed with gaseous sulphur dioxide and sulphur trioxide.",
+            "A noticeable change in colour from green to red-brown alongside water loss.",
+            "The evolution of a distinct odour characteristic of burning sulphur.",
+            "The production of hydrogen gas as one of the primary decomposition products."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Recall that heating ferrous sulphate yields ferric oxide and two specific sulphur oxides; consider which element is not involved in the gaseous products.",
+          "explanation": "a: Correct. The reaction produces solid ferric oxide and gases SO2 and SO3 as stated in Source 1.\nb: Incorrect (for this option): The colour does change from green to red-brown due to the formation of ferric oxide, which is a correct observation.\nc: Incorrect (for this option): A smell of burning sulphur is explicitly mentioned as a characteristic observation in Source 1.\nd: Correct answer. Hydrogen gas is not produced; the gases released are sulphur dioxide and sulphur trioxide.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 01 · p.8",
+          "quote": "It then decomposes to ferric oxide (Fe2O3), sulphur dioxide (SO2) and sulphur trioxide."
+        },
+        {
+          "id": "q14_87",
+          "question": "Which statement accurately describes the relationship between decomposition reactions and combination reactions regarding energy requirements?",
+          "options": [
+            "Decomposition reactions release heat like exothermic processes, while combination reactions absorb energy.",
+            "Both reaction types are endothermic because they require inputs of heat or electricity to proceed.",
+            "Decomposition reactions absorb energy in the form of heat, light, or electricity, making them endothermic.",
+            "Combination reactions occur without any energy input, whereas decomposition reactions always release large amounts of energy."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that breaking down a single substance requires an input of energy, similar to how sunlight drives the decomposition of silver bromide.",
+          "explanation": "Decomposition reactions require energy in the form of heat, light, or electricity to break down reactants. Because energy is absorbed, they are endothermic reactions — the opposite of many combination reactions.",
+          "distractor_reasons": [
+            "Incorrect because decomposition reactions absorb energy instead of releasing it.",
+            "Incorrect because combination reactions usually release energy rather than absorbing it.",
+            "",
+            "Incorrect because combination reactions typically occur without external energy input and often release energy."
+          ],
+          "source_ref": "Ch 01 · p.10",
+          "quote": "the decomposition reactions require energy either in the form of heat, light or electricity for breaking down the reactants. Reactions in which energy is absorbed are known as endothermic reactions."
+        },
+        {
+          "id": "q14_88",
+          "question": "Of oxygen and hydrogen transfer, which definition correctly pairs oxidation with reduction?",
+          "options": [
+            "Oxidation is the gain of oxygen or loss of hydrogen, while reduction is the loss of oxygen or gain of hydrogen.",
+            "Oxidation is the loss of oxygen or gain of hydrogen, while reduction is the gain of oxygen or loss of hydrogen.",
+            "Oxidation is the gain of hydrogen or loss of oxygen, while reduction is the loss of hydrogen or gain of oxygen.",
+            "Oxidation is the gain of electrons, while reduction is the loss of electrons."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that oxidation involves gaining oxygen or losing hydrogen. What does that imply for reduction?",
+          "explanation": "The text explicitly states: 'Oxidation is the gain of oxygen or loss of hydrogen. Reduction is the loss of oxygen or gain of hydrogen.'",
+          "distractor_reasons": [
+            "",
+            "This option reverses the definitions; oxidation is gaining oxygen, not losing it.",
+            "This describes reduction as oxidation; oxidation involves gaining hydrogen, not losing it.",
+            "This refers to electron transfer, which is a different definition context not asked for."
+          ],
+          "source_ref": "Ch 01 · p.14",
+          "quote": "Oxidation is the gain of oxygen or loss of hydrogen. Reduction is the loss of oxygen or gain of hydrogen."
+        },
+        {
+          "id": "q14_89",
+          "question": "In the reverse reaction where hydrogen gas converts black copper(II) oxide back to metallic copper, how are the reactants classified based on their interaction with oxygen?",
+          "options": [
+            "Copper(II) oxide is reduced because it loses oxygen, while hydrogen is oxidized because it gains oxygen.",
+            "Hydrogen gas is reduced because it gains oxygen, while copper(II) oxide is oxidized because it loses oxygen.",
+            "Both reactants are oxidized as they both combine with oxygen to form new compounds.",
+            "Both reactants are reduced as they both lose their respective oxygen atoms."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the definition of oxidation and reduction in terms of oxygen gain or loss. Identify which substance gains oxygen and which loses it in the reaction CuO + H₂ → Cu + H₂O.",
+          "explanation": "The correct option accurately applies the definitions provided: losing oxygen equals reduction (CuO) and gaining oxygen equals oxidation (H₂). Options B, C, and D incorrectly assign these roles or claim both reactants undergo the same change.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because hydrogen gains oxygen (oxidation), not loses it, and copper(II) oxide loses oxygen (reduction), not gains it.",
+            "Incorrect because neither substance combines with another; rather, oxygen is transferred from copper(II) oxide to hydrogen.",
+            "Incorrect because only copper(II) oxide loses oxygen, while hydrogen gains oxygen, so they do not both reduce."
+          ],
+          "source_ref": "Ch 01 · p.12",
+          "quote": "If a substance gains oxygen during a reaction, it is said to be oxidised. If a substance loses oxygen during a reaction, it is said to be reduced. During this reaction (1.29), the copper(II) oxide is losing oxygen and is being reduced. The hydrogen is gaining oxygen and is being oxidised."
+        },
+        {
+          "id": "q14_90",
+          "question": "In the reaction \\(\text{MnO}_2 + 4\text{HCl} \rightarrow \text{MnCl}_2 + 2\text{H}_2\text{O} + \text{Cl}_2\\), which substance undergoes oxidation and which undergoes reduction?",
+          "options": [
+            "\\(\text{MnO}_2\\) is oxidised to \\(\text{MnCl}_2\\) while \\(\text{HCl}\\) is reduced to \\(\text{Cl}_2\\)",
+            "\\(\text{HCl}\\) is oxidised to \\(\text{Cl}_2\\) while \\(\text{MnO}_2\\) is reduced to \\(\text{MnCl}_2\\)",
+            "Both \\(\text{MnO}_2\\) and \\(\text{HCl}\\) are oxidised during the reaction",
+            "Both \\(\text{MnO}_2\\) and \\(\text{HCl}\\) are reduced during the reaction"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the specific example mentioned in the text regarding this reaction involving chlorine gas production.",
+          "explanation": "\\\\(\\text{HCl}\\\\) is oxidised to \\\\(\\text{Cl}_2\\\\), whereas \\\\(\\text{MnO}_2\\\\) is reduced to \\\\(\\text{MnCl}_2\\\\).",
+          "distractor_reasons": [
+            "This option reverses the actual processes; \\(\text{MnO}_2\\) loses oxygen (reduction), not gains it (oxidation).",
+            "",
+            "The text explicitly states \\(\text{HCl}\\) is oxidised and \\(\text{MnO}_2\\) is reduced, not both oxidised.",
+            "Reduction involves gaining hydrogen or losing oxygen; here one substance loses oxygen while the other gains it."
+          ],
+          "source_ref": "Ch 01 · p.13",
+          "quote": "In reaction (1.32) HCl is oxidised to Cl₂ whereas MnO₂ is reduced to MnCl₂."
+        },
+        {
+          "id": "q14_91",
+          "question": "Which of the following accurately describes the nature of corrosion and the specific colours of the coatings it forms on iron, silver, and copper?",
+          "options": [
+            "Corrosion is a destructive process where metals react with surrounding substances to form reddish-brown powder on iron, black coating on silver, and green coating on copper.",
+            "Corrosion is a beneficial reaction that strengthens metal structures by forming protective layers of rust on iron and blue deposits on copper.",
+            "Corrosion occurs only when fats and oils are exposed to air, resulting in a rancid smell and taste without affecting metallic surfaces.",
+            "Corrosion is limited to the displacement of elements between iron and copper sulphate solutions, producing only brownish iron nails and fading blue liquids."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that corrosion involves metal degradation due to environmental factors like moisture, not just displacement reactions in lab settings.",
+          "explanation": "Corrosion is the process in which a metal is attacked by substances around it such as moisture and acids; it produces a reddish-brown powder on iron (rusting), a black coating on silver, and a green coating on copper.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the options claim corrosion strengthens structures and forms blue deposits, whereas the text states it causes damage and forms green coatings on copper.",
+            "Incorrect because the option describes rancidity related to fats/oils rather than the chemical definition of metal corrosion described in the text.",
+            "Incorrect because the option limits corrosion to laboratory displacement reactions, ignoring the broader environmental process affecting iron railings and ships."
+          ],
+          "source_ref": "Ch 01 · p.13",
+          "quote": "Corrosion causes damage to car bodies, bridges, iron railings... The black coating on silver and the green coating on copper are other examples of corrosion."
+        },
+        {
+          "id": "q14_92",
+          "question": "In the reaction \\(2\text{PbO(s)} + \text{C(s)} \rightarrow 2\text{Pb(s)} + \text{CO}_2\text{(g)}\\), which of the following statements correctly identifies the oxidation and reduction processes?",
+          "options": [
+            "Lead oxide gains oxygen while carbon loses hydrogen.",
+            "Carbon gains oxygen to form carbon dioxide, and lead oxide loses oxygen to form lead.",
+            "Lead gains hydrogen from carbon, and carbon dioxide loses oxygen.",
+            "Both lead oxide and carbon gain oxygen during this chemical change."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that oxidation is the gain of oxygen and reduction is the loss of oxygen. Identify which substance adds oxygen atoms and which removes them in the equation.",
+          "explanation": "Option A is incorrect because lead oxide loses oxygen rather than gaining it. Option C is incorrect because lead does not gain hydrogen in this reaction, nor does carbon dioxide lose oxygen. Option D is incorrect because both substances do not gain oxygen; one gains while the other loses.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 01 · p.14",
+          "quote": "Oxidation is the gain of oxygen or loss of hydrogen. Reduction is the loss of oxygen or gain of hydrogen."
+        }
+      ]
     }
   ],
   "notes": [
+    {
+      "id": "n49",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What happens when a magnesium ribbon is burnt in air?",
+      "answer": "It burns with a dazzling white flame and changes into a white powder called magnesium oxide.",
+      "source_ref": "Ch 01 · p.2"
+    },
+    {
+      "id": "n50",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are the four main observations that help determine whether a chemical reaction has taken place?",
+      "answer": "Change in state, change in colour, evolution of a gas, and change in temperature.",
+      "source_ref": "Ch 01 · p.1"
+    },
+    {
+      "id": "n51",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In a word-equation, where are the reactants and products written, and what does the arrowhead show?",
+      "answer": "Reactants are written on the left-hand side (LHS), products are written on the right-hand side (RHS), and the arrowhead points towards the products to show the direction of the reaction.",
+      "source_ref": "Ch 01 · p.2"
+    },
+    {
+      "id": "n52",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a skeletal chemical equation?",
+      "answer": "An unbalanced chemical equation in which the number of atoms of each element is not the same on both sides, meaning the mass is not equal on both sides.",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n53",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a combination reaction?",
+      "answer": "A reaction in which a single product is formed from two or more reactants (elements or compounds).",
+      "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n54",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a decomposition reaction?",
+      "answer": "A reaction in which a single reactant breaks down to give two or more simpler products.",
+      "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n55",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is an exothermic chemical reaction?",
+      "answer": "A reaction in which heat is released along with the formation of products.",
+      "source_ref": "Ch 01 · p.7"
+    },
+    {
+      "id": "n56",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a precipitation reaction?",
+      "answer": "Any reaction that produces an insoluble substance (precipitate).",
+      "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n57",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why must a skeletal chemical equation be balanced?",
+      "answer": "According to the law of conservation of mass, mass can neither be created nor destroyed in a chemical reaction, so the total mass and number of atoms of each element must remain the same before and after the reaction.",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n58",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the hit-and-trial method of balancing chemical equations, and what rule must be followed regarding chemical formulae?",
+      "answer": "It is a method of making trials to balance an equation using the smallest whole-number coefficients without altering the formulae of the compounds or elements involved.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n59",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How does whitewashing walls with a solution of slaked lime produce a shiny finish after two to three days?",
+      "answer": "Calcium hydroxide reacts slowly with carbon dioxide in the air to form a thin layer of calcium carbonate (\\\\(\\text{CaCO}_3\\\\)), which gives the walls a shiny finish.",
+      "source_ref": "Ch 01 · p.7"
+    },
+    {
+      "id": "n60",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why is respiration considered an exothermic process?",
+      "answer": "During digestion, carbohydrates are broken down into glucose, which combines with oxygen in body cells (\\\\(\\text{C}_6\\text{H}_{12}\\text{O}_6(\\text{aq}) + 6\\text{O}_2(\\text{aq}) \\rightarrow 6\\text{CO}_2(\\text{aq}) + 6\\text{H}_2\\text{O}(\\text{l}) + \\text{energy}\\\\)) to release energy.",
+      "source_ref": "Ch 01 · p.7"
+    },
+    {
+      "id": "n61",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is thermal decomposition, and what is an industrial example from the chapter?",
+      "answer": "A decomposition reaction carried out by heating; for example, heating calcium carbonate to form calcium oxide (quick lime) and carbon dioxide, which is used in cement manufacturing.",
+      "source_ref": "Ch 01 · p.8"
+    },
+    {
+      "id": "n62",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What happens when white silver chloride is placed in sunlight, and where is this type of reaction used?",
+      "answer": "White silver chloride turns grey in sunlight as it decomposes into silver and chlorine (\\\\(2\\text{AgCl(s)} \\xrightarrow{\\text{Sunlight}} 2\\text{Ag(s)} + \\text{Cl}_2\\text{(g)}\\\\)); this reaction (along with silver bromide decomposition) is used in black-and-white photography.",
+      "source_ref": "Ch 01 · p.9"
+    },
+    {
+      "id": "n63",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is observed when an iron nail is dipped into copper sulphate solution, and what type of reaction occurs?",
+      "answer": "The blue colour of the copper sulphate solution fades and the iron nail becomes brownish; this is a displacement reaction.",
+      "source_ref": "Ch 01 · p.11"
+    },
+    {
+      "id": "n64",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What happens when sodium sulphate solution is mixed with barium chloride solution, and why is it called a double displacement reaction?",
+      "answer": "A white precipitate of barium sulphate (\\\\(\\text{BaSO}_4\\\\)) and a solution of sodium chloride (\\\\(\\text{NaCl}\\\\)) are formed due to an exchange of ions (\\\\(\\text{SO}_4^{2-}\\\\) and \\\\(\\text{Ba}^{2+}\\\\)) between the reactants.",
+      "source_ref": "Ch 01 · p.12"
+    },
+    {
+      "id": "n65",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Write the balanced chemical equation for the reaction between iron and water (\\\\(\\text{H}_2\\text{O}\\\\)).",
+      "answer": "\\\\(3\\text{Fe} + 4\\text{H}_2\\text{O} \\rightarrow \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2\\\\).",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n66",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What happens when ferrous sulphate crystals (\\\\(\\text{FeSO}_4 \\cdot 7\\text{H}_2\\text{O}\\\\)) are heated in a dry boiling tube?",
+      "answer": "The green crystals lose water and change colour, then decompose into solid ferric oxide (\\\\(\\text{Fe}_2\\text{O}_3\\\\)) and two gases—sulphur dioxide (\\\\(\\text{SO}_2\\\\)) and sulphur trioxide (\\\\(\\text{SO}_3\\\\))—producing the characteristic odour of burning sulphur.",
+      "source_ref": "Ch 01 · p.8"
+    },
+    {
+      "id": "n67",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why are decomposition reactions described as the opposite of combination reactions, and what energy forms can drive them?",
+      "answer": "In combination reactions, two or more substances combine to form a single product, whereas in decomposition reactions, a single substance breaks down into two or more simpler substances; decomposition reactions require energy in the form of heat, light, or electricity (making them endothermic).",
+      "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n68",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How are oxidation and reduction defined in terms of both oxygen and hydrogen?",
+      "answer": "Oxidation is the gain of oxygen or loss of hydrogen, while reduction is the loss of oxygen or gain of hydrogen.",
+      "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n69",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "When copper powder is heated in a china dish, a black coating forms; how can this reaction be reversed, and what is the role of each reactant in the reverse reaction?",
+      "answer": "Passing hydrogen gas over heated black copper(II) oxide (\\\\(\\text{CuO}\\\\)) turns the coating brown as copper is obtained (\\\\(\\text{CuO} + \\text{H}_2 \\xrightarrow{\\text{Heat}} \\text{Cu} + \\text{H}_2\\text{O}\\\\)); here, \\\\(\\text{CuO}\\\\) loses oxygen and is reduced, while \\\\(\\text{H}_2\\\\) gains oxygen and is oxidised.",
+      "source_ref": "Ch 01 · p.12"
+    },
+    {
+      "id": "n70",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "In the redox reaction \\\\(\\text{MnO}_2 + 4\\text{HCl} \\rightarrow \\text{MnCl}_2 + 2\\text{H}_2\\text{O} + \\text{Cl}_2\\\\), identify which substance is oxidised and which is reduced.",
+      "answer": "\\\\(\\text{HCl}\\\\) is oxidised to \\\\(\\text{Cl}_2\\\\), whereas \\\\(\\text{MnO}_2\\\\) is reduced to \\\\(\\text{MnCl}_2\\\\).",
+      "source_ref": "Ch 01 · p.13"
+    },
+    {
+      "id": "n71",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is corrosion, and what are the colours of the coatings formed on iron, silver, and copper due to corrosion?",
+      "answer": "Corrosion is the process in which a metal is attacked by substances around it such as moisture and acids; it produces a reddish-brown powder on iron (rusting), a black coating on silver, and a green coating on copper.",
+      "source_ref": "Ch 01 · p.13"
+    },
+    {
+      "id": "n72",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 01. Chemical Reactions and Equations",
+      "chapter_slug": "ch-01-chemical-reactions-and-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "In the reaction \\\\(2\\text{PbO(s)} + \\text{C(s)} \\rightarrow 2\\text{Pb(s)} + \\text{CO}_2\\text{(g)}\\\\), which substance is reduced and which is oxidised?",
+      "answer": "Lead oxide (\\\\(\\text{PbO}\\\\)) is reduced to lead (\\\\(\\text{Pb}\\\\)), and carbon (\\\\(\\text{C}\\\\)) is oxidised to carbon dioxide (\\\\(\\text{CO}_2\\\\)).",
+      "source_ref": "Ch 01 · p.14"
+    },
     {
       "id": "n1",
       "subject": "Social Science",
