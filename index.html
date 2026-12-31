@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoodMindsLearning</title>
+  <meta name="description" content="Good Minds Learning — Karnataka SSLC Exam Preparation Portal. Free chapter-wise Easy, Medium, and Hard MCQ quizzes with textbook-verified explanations." />
+  <meta property="og:title" content="Good Minds Learning — Karnataka SSLC Exam Preparation Portal" />
+  <meta property="og:description" content="Practice verified, chapter-wise Class 10 SSLC quizzes (Easy, Medium & Hard) in English and Kannada." />
+  <meta property="og:image" content="https://veereshk006.github.io/GoodMindsLearning/assets/logo.png" />
+  <meta property="og:url" content="https://veereshk006.github.io/GoodMindsLearning/" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="topnav">
+    <div class="nav-inner">
+      <a href="#/" class="nav-home" id="navHome">
+        <picture>
+          <source srcset="./assets/logo.webp" type="image/webp" />
+          <img src="./assets/logo.png" alt="GoodMindsLearning logo" class="nav-logo" />
+        </picture>
+        <span class="nav-brand">GoodMindsLearning</span>
+      </a>
+
+      <div class="nav-controls">
+        <div class="medium-switch" role="group" aria-label="Select Medium">
+          <button data-medium="en" class="active" id="medEnBtn">English</button>
+          <button data-medium="kn" id="medKnBtn">ಕನ್ನಡ</button>
+        </div>
+        <a href="#/missed" class="nav-pill" id="missedNavBtn" title="Practice your missed questions">
+          <span id="missedNavLabel">Missed</span>
+          <span class="badge-dot" id="missedBadge">0</span>
+        </a>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CENTERED BRAND HERO (Logo + Good Minds Learning + Tagline) -->
+  <header class="hero" id="brandHero">
+    <div class="hero-inner">
+      <div class="hero-title-row">
+        <picture>
+          <source srcset="./assets/logo.webp" type="image/webp" />
+          <img src="./assets/logo.png" alt="Good Minds Learning Logo" class="hero-logo" />
+        </picture>
+        <h1 class="hero-title">Good Minds Learning</h1>
+      </div>
+      <p class="hero-tagline" id="heroTagline">Karnataka SSLC Exam Preparation Portal</p>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+  </header>
+
+  <main class="container" id="appRoot">
+    <div class="loading-card">Loading quizzes…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Good Minds Learning</strong> · Karnataka SSLC Exam Preparation Portal
+      </div>
+      <div class="footer-links">
+        <span id="updatedStamp">Verified &amp; human-reviewed MCQs</span>
+        <a id="reportLink" href="#" target="_blank" rel="noopener" class="hidden">Report an issue</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

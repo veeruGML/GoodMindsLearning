@@ -1,0 +1,14 @@
+{
+  "site_name": "Good Minds Learning",
+  "site_title": "GoodMindsLearning",
+  "tagline": "Karnataka SSLC Exam Preparation Portal",
+  "report_error_url": "",
+  "subjects": [
+    { "slug": "social-science", "name_en": "Social Science", "name_kn": "ಸಮಾಜ ವಿಜ್ಞಾನ", "icon": "🌍" },
+    { "slug": "science", "name_en": "Science", "name_kn": "ವಿಜ್ಞಾನ", "icon": "🔬" },
+    { "slug": "mathematics", "name_en": "Mathematics", "name_kn": "ಗಣಿತ", "icon": "📐" },
+    { "slug": "english", "name_en": "English", "name_kn": "ಇಂಗ್ಲಿಷ್", "icon": "📖" },
+    { "slug": "kannada", "name_en": "Kannada", "name_kn": "ಕನ್ನಡ", "icon": "📝" },
+    { "slug": "hindi", "name_en": "Hindi", "name_kn": "ಹಿಂದಿ", "icon": "📚" }
+  ]
+}
