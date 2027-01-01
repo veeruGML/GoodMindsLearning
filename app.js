@@ -347,9 +347,17 @@ function updateMissedBadge() {
   document.getElementById("missedNavLabel").textContent = t("missedNav");
 }
 
+const COMMON_LANGUAGE_SLUGS = new Set(["kannada", "english", "hindi"]);
+
+function matchesMedium(item, medium = state.medium) {
+  if (!item) return false;
+  if (COMMON_LANGUAGE_SLUGS.has(String(item.subject_slug || "").toLowerCase())) return true;
+  return item.medium === medium;
+}
+
 function renderHeroMeta() {
   document.getElementById("heroTagline").textContent = t("tagline");
-  const quizzes = state.catalog.quizzes.filter((q) => q.medium === state.medium);
+  const quizzes = state.catalog.quizzes.filter((q) => matchesMedium(q, state.medium));
   const qCount = quizzes.reduce((s, q) => s + q.questions.length, 0);
   const chSet = new Set(quizzes.map((q) => `${q.subject_slug}/${q.chapter_slug}`));
   const completed = quizzes.filter((q) => state.progress.scores[q.id] !== undefined).length;
@@ -372,10 +380,18 @@ function getSubjectsList() {
   return Array.from(map.values());
 }
 
+function safeDecodeSegment(seg) {
+  try {
+    return decodeURIComponent(seg);
+  } catch {
+    return seg;
+  }
+}
+
 function parseRoute() {
   const hash = window.location.hash.replace(/^#\/?/, "");
   if (!hash) return { page: "home" };
-  const parts = hash.split("/").filter(Boolean);
+  const parts = hash.split("/").filter(Boolean).map(safeDecodeSegment);
   if (parts[0] === "missed") return { page: "missed" };
   if (parts[0] === "en" || parts[0] === "kn") {
     state.medium = parts[0];
@@ -398,7 +414,7 @@ function syncMediumButtons() {
 
 function renderHome() {
   const root = document.getElementById("appRoot");
-  const medQuizzes = state.catalog.quizzes.filter((q) => q.medium === state.medium);
+  const medQuizzes = state.catalog.quizzes.filter((q) => matchesMedium(q, state.medium));
   const subjects = getSubjectsList();
   const qLower = state.search.trim().toLowerCase();
 
@@ -461,10 +477,10 @@ function renderSubject(subjectSlug) {
   };
   const subjName = state.medium === "kn" ? subj.name_kn : subj.name_en;
   const sq = state.catalog.quizzes.filter(
-    (q) => q.medium === state.medium && q.subject_slug === subjectSlug
+    (q) => matchesMedium(q, state.medium) && q.subject_slug === subjectSlug
   );
   const sn = (state.catalog.notes || []).filter(
-    (n) => n.medium === state.medium && n.subject_slug === subjectSlug
+    (n) => matchesMedium(n, state.medium) && n.subject_slug === subjectSlug
   );
 
   // Group by chapter (include chapters that have notes even if no MCQs yet!)
@@ -569,7 +585,7 @@ function getChapterLevelMap(subjectSlug, chapterSlug) {
   ["easy", "medium", "hard"].forEach((d) => {
     const matches = state.catalog.quizzes.filter(
       (q) =>
-        q.medium === state.medium &&
+        matchesMedium(q, state.medium) &&
         q.subject_slug === subjectSlug &&
         q.chapter_slug === chapterSlug &&
         q.difficulty === d
@@ -593,7 +609,7 @@ function getNextChapterInSubject(subjectSlug, currentChapterSlug) {
   const ordered = [];
   const seen = new Set();
   state.catalog.quizzes
-    .filter((q) => q.medium === state.medium && q.subject_slug === subjectSlug)
+    .filter((q) => matchesMedium(q, state.medium) && q.subject_slug === subjectSlug)
     .forEach((q) => {
       if (!seen.has(q.chapter_slug)) {
         seen.add(q.chapter_slug);
@@ -979,7 +995,7 @@ function renderMissed() {
 function renderChapterNotes(subjectSlug, chapterSlug) {
   const root = document.getElementById("appRoot");
   const notes = (state.catalog.notes || []).filter(
-    (n) => n.medium === state.medium && n.subject_slug === subjectSlug && n.chapter_slug === chapterSlug
+    (n) => matchesMedium(n, state.medium) && n.subject_slug === subjectSlug && n.chapter_slug === chapterSlug
   );
   if (!notes.length) {
     root.innerHTML = `
