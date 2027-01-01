@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T06:20:19+00:00",
+  "generated_at": "2027-01-01T07:03:57+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 12,
-    "total_questions": 94,
+    "total_quizzes": 15,
+    "total_questions": 118,
     "blocked_questions": 0,
-    "total_notes": 96
+    "total_notes": 120
   },
   "quizzes": [
     {
@@ -2234,6 +2234,573 @@
           "quote": "If α and β are the zeroes of the quadratic polynomial ax² + bx + c, then α + β = -b/a"
         }
       ]
+    },
+    {
+      "id": "en-mathematics-ch03-pair-of-linear-equations-in-two-variables-easy-21",
+      "title": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES · Easy (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q21_141",
+          "question": "Which two methods are identified for representing and solving a pair of linear equations in two variables?",
+          "options": [
+            "The substitution method and the elimination method",
+            "The graphical method and the algebraic method",
+            "The cross-multiplication method and the matrix method",
+            "The trial-and-error method and the estimation method"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the summary section where the chapter lists the ways to handle these equations.",
+          "explanation": "a: These are specific types of algebraic techniques, not the broad categories mentioned. b: This matches the summary exactly. c: Matrix method is not listed in the provided text. d: These methods are not discussed in the context of linear equations.",
+          "distractor_reasons": [
+            "",
+            "",
+            "The source mentions substitution and elimination as algebraic techniques, but does not list them as the two main categories alongside graphical.",
+            "Trial-and-error and estimation are not mentioned in the text as methods for solving linear equations."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "\"A pair of linear equations in two variables can be represented, and solved, by the: (i) graphical method (ii) algebraic method\""
+        },
+        {
+          "id": "q21_142",
+          "question": "Which description correctly matches an inconsistent pair of linear equations with its graphical representation?",
+          "options": [
+            "The lines intersect at a single point, representing one unique solution.",
+            "The lines are parallel and never meet, representing no solution.",
+            "The lines overlap completely, representing infinitely many solutions.",
+            "The lines form a V-shape, representing two distinct intersection points."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall that 'inconsistent' means there is no solution. What happens to parallel lines on a graph?",
+          "explanation": "A pair of linear equations that has no solution is called an inconsistent pair. Graphically, it is represented by parallel lines.",
+          "distractor_reasons": [
+            "Intersecting lines represent a consistent pair with exactly one solution.",
+            "",
+            "Coincident (overlapping) lines represent a dependent and consistent pair with infinite solutions.",
+            "A V-shape is not the standard representation for linear equations in two variables."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "the lines may be parallel. In this case, the equations have no solution (inconsistent pair of equations)."
+        },
+        {
+          "id": "q21_143",
+          "question": "Which statement accurately describes the condition for a pair of linear equations in two variables to be consistent?",
+          "options": [
+            "A pair of linear equations is consistent if the lines intersect at a single point or coincide.",
+            "A pair of linear equations is consistent if the lines are parallel and do not intersect.",
+            "A pair of linear equations is consistent if the lines form a right angle at the origin.",
+            "A pair of linear equations is consistent if the sum of their coefficients equals zero."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that consistency depends on whether a solution exists. Think about what happens when lines cross or overlap versus when they run parallel.",
+          "explanation": "A pair of linear equations in two variables that has a solution is called a consistent pair. This occurs when the lines either intersect at a single point (unique solution) or coincide (infinitely many solutions).",
+          "distractor_reasons": [
+            "",
+            "Parallel lines have no intersection, meaning there is no solution, making the pair inconsistent.",
+            "The angle between lines does not determine consistency; only the existence of a solution matters.",
+            "The sum of coefficients has no mathematical bearing on whether a system of equations is consistent."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "A pair of linear equations in two variables, which has a solution, is called a consistent pair of linear equations."
+        },
+        {
+          "id": "q21_144",
+          "question": "Which statement accurately describes the relationship between dependent pairs of linear equations and their consistency status?",
+          "options": [
+            "A pair of linear equations that are equivalent and have infinitely many distinct common solutions is always consistent.",
+            "A pair of linear equations with no solution is considered a dependent pair because the lines coincide.",
+            "A pair of linear equations with a unique solution is classified as dependent since it has infinite solutions.",
+            "A pair of linear equations where the lines are parallel is always dependent and consistent."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that 'dependent' implies infinitely many solutions. What does the text say about the consistency of such pairs?",
+          "explanation": "A pair of linear equations that are equivalent and have infinitely many distinct common solutions is called a dependent pair. A dependent pair of linear equations is always consistent.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because a pair with no solution is inconsistent and has parallel lines, not coincident ones.",
+            "Incorrect because a unique solution indicates intersecting lines, which are consistent but not dependent.",
+            "Incorrect because parallel lines result in no solution, making the pair inconsistent rather than consistent."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "A pair of linear equations which are equivalent has infinitely many distinct common solutions. Such a pair is called a dependent pair of linear equations in two variables. Note that a dependent pair of linear equations is always consistent."
+        },
+        {
+          "id": "q21_145",
+          "question": "For a pair of linear equations in two variables, which condition on the coefficients ensures that the lines intersect at exactly one point?",
+          "options": [
+            "The ratios of corresponding coefficients are all equal.",
+            "The ratio of the x-coefficients is not equal to the ratio of the y-coefficients.",
+            "The sum of the constant terms equals zero.",
+            "The product of the slopes of both lines is negative."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the relationship between the ratios of coefficients and the number of solutions for intersecting lines.",
+          "explanation": "a: Incorrect because equal ratios imply coincident or parallel lines. b: Correct as it matches the condition for a unique solution found in Table 3.1. c: Incorrect as constant terms do not determine intersection type alone. d: Incorrect because negative product of slopes does not guarantee intersection at a single point.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "From the table above, you can observe that if the lines represented by the equation a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 are (i) intersecting, then"
+        },
+        {
+          "id": "q21_146",
+          "question": "Which condition on the coefficients a₁, b₁, c₁, a₂, b₂, c₂ indicates that a pair of linear equations represents parallel lines?",
+          "options": [
+            "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+            "a₁/a₂ = b₁/b₂ = c₁/c₂",
+            "a₁/a₂ ≠ b₁/b₂",
+            "a₁/a₂ × b₁/b₂ = 1"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the rule for parallel lines where slopes are equal but intercepts differ.",
+          "explanation": "Option a is correct as it matches the condition for parallel lines found in the text. Option b describes coincident lines. Option c describes intersecting lines. Option d is not a standard condition for linear equations.",
+          "distractor_reasons": [
+            "",
+            "This condition indicates coincident lines (infinitely many solutions), not parallel lines.",
+            "This condition indicates intersecting lines (exactly one solution).",
+            "Multiplying ratios does not determine the geometric relationship between two lines."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "3. x + 2y – 4 = 0 1 2 2 4 4 12 − − 1 1 1 2 2 2 a b c a b c= ≠ Parallel lines No solution"
+        },
+        {
+          "id": "q21_147",
+          "question": "Which statement accurately describes the primary limitation of the graphical method when solving pairs of linear equations?",
+          "options": [
+            "The solution point must have integer coordinates to be plotted on graph paper.",
+            "It is difficult to read precise values for coordinates that are not whole numbers or simple decimals.",
+            "The lines representing the equations cannot intersect at a single point without coinciding.",
+            "The algebraic substitution method is always faster than drawing lines on a coordinate plane."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Focus on the difficulty of reading specific values from a graph when those values are fractions or irrational numbers.",
+          "explanation": "The graphical method is inconvenient when the solution point has non-integral coordinates—such as (√3, 2√7), (-1.75, 3.3), or (4/13, 1/19)—because it is easy to make mistakes while reading such coordinates from a graph.",
+          "distractor_reasons": [
+            "The text does not state that integer coordinates are required; it only notes that non-integral coordinates cause issues.",
+            "",
+            "Parallel lines do not intersect, but coincident lines do, and this is not the reason given for the method's inconvenience.",
+            "While algebraic methods may be faster in some cases, the text focuses on the readability error of the graphical method rather than speed."
+          ],
+          "source_ref": "Ch 03 · p.7",
+          "quote": "There is every possibility of making mistakes while reading such coordinates."
+        },
+        {
+          "id": "q21_148",
+          "question": "Which two algebraic methods are explicitly listed in the chapter for solving a pair of linear equations?",
+          "options": [
+            "The substitution method and the cross-multiplication method",
+            "The elimination method and the substitution method",
+            "The graphical method and the elimination method",
+            "The substitution method and the matrix method"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Look for a section specifically titled 'Algebraic Methods' that lists two distinct techniques.",
+          "explanation": "The two algebraic methods are the substitution method and the elimination method.",
+          "distractor_reasons": [
+            "The cross-multiplication method is not listed in the provided excerpts as one of the two main methods discussed.",
+            "",
+            "The graphical method is mentioned earlier but is distinct from the algebraic methods being asked about.",
+            "The matrix method is not mentioned in the provided text excerpts."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "\"We have discussed the following methods for finding the solution(s) of a pair of linear equations : (i) Substitution Method (ii) Elimination Method\""
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch03-pair-of-linear-equations-in-two-variables-medium-22",
+      "title": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES · Medium (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q22_149",
+          "question": "In Akhila's fair problem, which pair of equations correctly represents the relationship between her Giant Wheel rides (x) and Hoopla games (y), given that she spent ₹20 total with ride costs at ₹3 and game costs at ₹4?",
+          "options": [
+            "x + 2y = 20 and y = x/2",
+            "3x + 4y = 20 and y = x/2",
+            "4x + 3y = 20 and y = 2x",
+            "x - 2y = 0 and 3x + 4y = 20"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that the total cost equation sums the individual costs multiplied by their quantities, while the relationship between rides and games states Hoopla is half the Giant Wheel count.",
+          "explanation": "The situation is represented by y = (1/2)x (or x - 2y = 0) and 3x + 4y = 20.",
+          "distractor_reasons": [
+            "Incorrect because it assigns a coefficient of 1 to x instead of 3, failing to account for the ₹3 cost per ride.",
+            "",
+            "Incorrect because it swaps the coefficients (4x + 3y) which contradicts the given prices of ₹4 for games and ₹3 for rides.",
+            "Incorrect because it uses y = 2x, reversing the relationship that Hoopla should be half, not double, the Giant Wheel rides."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "Denote the number of rides that Akhila had by x, and the number of times she played Hoopla by y. Now the situation can be represented by the two equations: y = 1/2 x (1) 3x + 4y = 20 (2)"
+        },
+        {
+          "id": "q22_150",
+          "question": "When applying the substitution method to a pair of linear equations, what conclusion should be drawn if substituting one variable yields a true statement containing no variables?",
+          "options": [
+            "The equations represent parallel lines with no solution.",
+            "The equations represent coincident lines with infinitely many solutions.",
+            "The equations represent intersecting lines with a unique solution.",
+            "The equations are inconsistent and have no common point."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Think about what happens when two lines lie exactly on top of each other. Does this mean they never meet or do they meet everywhere?",
+          "explanation": "A true statement with no variable indicates the equations are equivalent, meaning the lines coincide and there are infinitely many solutions.",
+          "distractor_reasons": [
+            "Parallel lines result in a false statement (e.g., 0 = 5) when variables are eliminated, not a true one.",
+            "",
+            "Intersecting lines yield a unique solution after substitution, which includes at least one variable.",
+            "Inconsistent equations lead to a contradiction (false statement), not a true statement."
+          ],
+          "source_ref": "Ch 03 · p.8",
+          "quote": "\"If this statement is true, you can conclude that the pair of linear equations has infinitely many solutions.\""
+        },
+        {
+          "id": "q22_151",
+          "question": "When solving a pair of linear equations using the elimination or substitution method, what does obtaining a false statement with no variable (like -4 = 0) signify?",
+          "options": [
+            "The system has infinitely many solutions",
+            "The lines are coincident and dependent",
+            "The system is inconsistent and has no solution",
+            "The equations represent intersecting lines"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall the three possible outcomes for linear systems: unique solution, infinite solutions, or no solution. Which one corresponds to a contradiction like -4 = 0?",
+          "explanation": "A false statement with no variable indicates that the pair of linear equations has no common solution and is inconsistent.",
+          "distractor_reasons": [
+            "A false statement indicates no solution, whereas infinitely many solutions arise from a true statement with no variable.",
+            "Coincident lines (dependent) result in infinite solutions, not the impossibility shown by a false equation.",
+            "",
+            "Intersecting lines produce a single unique solution, not a contradiction."
+          ],
+          "source_ref": "Ch 03 · p.12",
+          "quote": "If in Step 2, we obtain a false statement involving no variable, then the original pair of equations has no solution, i.e., it is inconsistent."
+        },
+        {
+          "id": "q22_152",
+          "question": "What is the solution to the pair of linear equations x + 3y = 6 and 2x - 3y = 12?",
+          "options": [
+            "x = 0, y = 6",
+            "x = 6, y = 0",
+            "x = 3, y = 1",
+            "x = 4, y = 2"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "The lines intersect at a single point, meaning the system has exactly one unique solution.",
+          "explanation": "The lines intersect at the common point (6, 0), so the solution is x = 6, y = 0, and the pair of equations is consistent.",
+          "distractor_reasons": [
+            "This option is incorrect because substituting x=0 and y=6 into the first equation gives 3(6)=18, not 6.",
+            "",
+            "This option is incorrect because substituting x=3 and y=1 into the second equation gives 2(3)-3(1)=3, not 12.",
+            "This option is incorrect because substituting x=4 and y=2 into the first equation gives 4+6=10, not 6."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "Example 1 : Check graphically whether the pair of equations x + 3y = 6 (1) and 2x – 3y = 12 (2) is consistent. If so, solve them graphically."
+        },
+        {
+          "id": "q22_153",
+          "question": "What is the nature of solutions for the pair of linear equations 5x - 8y + 1 = 0 and 3x - (24/5)y + 3/5 = 0?",
+          "options": [
+            "No solution",
+            "Unique solution",
+            "Infinitely many solutions",
+            "Cannot be determined without graphing"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Multiply the second equation by a constant to compare it with the first one.",
+          "explanation": "Multiplying the second equation by 5/3 gives 5x - 8y + 1 = 0, which is identical to the first equation. Therefore, the lines are coincident and the pair has infinitely many solutions.",
+          "distractor_reasons": [
+            "Incorrect because the equations are identical after scaling, not parallel distinct lines.",
+            "Incorrect because the lines overlap completely rather than intersecting at a single point.",
+            "",
+            "Incorrect because the relationship between coefficients allows for a definitive algebraic conclusion."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "Multiplying Equation (2) by 5/3 we get 5x – 8y + 1 = 0 But, this is the same as Equation (1). Hence the lines represented by Equations (1) and (2) are coincident. Therefore, Equations (1) and (2) have infinitely many solutions."
+        },
+        {
+          "id": "q22_154",
+          "question": "When solving the system 7x – 15y = 2 and x + 2y = 3 using the substitution method, what is the value of y?",
+          "options": [
+            "19/29",
+            "49/29",
+            "19/28",
+            "29/19"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Start by isolating x in the second equation and substituting it into the first. After simplifying, you will find -29y equals -19.",
+          "explanation": "The correct value is derived directly from the substitution steps shown in the source material.",
+          "distractor_reasons": [
+            "",
+            "This is the calculated value for x, not y.",
+            "The denominator is incorrect; the coefficient of y after simplification is -29, not -28.",
+            "This fraction represents the reciprocal of the correct answer and does not match the derivation."
+          ],
+          "source_ref": "Ch 03 · p.7",
+          "quote": "Therefore, y = 19/29"
+        },
+        {
+          "id": "q22_155",
+          "question": "When solving a pair of linear equations using the substitution method, what is the first step if one equation allows expressing x as y + 4?",
+          "options": [
+            "Substitute y + 4 into the other equation to solve for y",
+            "Add both equations together to eliminate variables",
+            "Multiply the second equation by -1 before combining them",
+            "Isolate the variable with the larger coefficient in the first equation"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The substitution method relies on replacing one variable with its equivalent expression from another equation.",
+          "explanation": "Expressing x = y + 4 from the second equation and substituting into the first gives (y + 4) + y = 14 ⇒ 2y = 10 ⇒ y = 5, and x = 9.",
+          "distractor_reasons": [
+            "",
+            "Adding equations is the step for the elimination method, not substitution.",
+            "Multiplying an equation by -1 is a technique used in elimination to facilitate cancellation, not substitution.",
+            "Isolating the variable with the larger coefficient is not required; the method works regardless of which variable is isolated first."
+          ],
+          "source_ref": "Ch 03 · p.8",
+          "quote": "Step 1 : Find the value of one variable, say y in terms of the other variable, i.e., x from either equation, whichever is convenient. Step 2 : Substitute this value of y in the other equation..."
+        },
+        {
+          "id": "q22_156",
+          "question": "Given the linear equation 2x + 3y - 8 = 0, which of the following equations forms a pair of parallel lines?",
+          "options": [
+            "3x + 2y - 7 = 0",
+            "4x + 6y - 10 = 0",
+            "x + y - 5 = 0",
+            "4x + 6y - 16 = 0"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the condition for parallel lines where the ratio of coefficients a is equal to the ratio of b but not c.",
+          "explanation": "Using the ratio conditions for 2x + 3y - 8 = 0: (a) Intersecting lines (a₁ / a₂ ≠ b₁ / b₂): e.g., 3x + 2y - 7 = 0. (b) Parallel lines (a₁ / a₂ = b₁ / b₂ ≠ c₁ / c₂): e.g., 4x + 6y - 10 = 0.",
+          "distractor_reasons": [
+            "This equation forms intersecting lines because the ratio of x-coefficients (2/3) does not equal the ratio of y-coefficients (3/2).",
+            "",
+            "This equation has different slope ratios compared to the original and will result in intersecting lines.",
+            "While the coefficients are proportional, the constant term is equal, making the lines coincident rather than parallel."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "3. x + 2y – 4 = 0 1 2 2 4 4 12 − − 1 1 1 2 2 2 a b c a b c= ≠ Parallel lines No solution"
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch03-pair-of-linear-equations-in-two-variables-hard-23",
+      "title": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES · Hard (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q23_157",
+          "question": "In the problem where Champa buys pants and skirts such that the number of skirts is two less than twice the number of pants and also four less than four times the number of pants, what are the exact values for the number of pants (x) and skirts (y)?",
+          "options": [
+            "1 pant and 0 skirts",
+            "0 pants and 1 skirt",
+            "2 pants and 2 skirts",
+            "1 pant and 4 skirts"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Identify the intersection point of the two lines described by the word problems.",
+          "explanation": "The equations are y = 2x - 2 and y = 4x - 4, which intersect at (1, 0). Therefore, Champa bought 1 pant and 0 skirts.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because substituting x=0 into either equation yields a negative number of skirts, which is impossible.",
+            "Incorrect because 2 does not satisfy the condition that skirts are four less than four times the pants (4*2-4=4, not 2).",
+            "Incorrect because substituting x=1 into the second equation yields y=0, not 4."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "The two lines intersect at the point (1, 0). So, x = 1, y = 0 is the required solution of the pair of linear equations"
+        },
+        {
+          "id": "q23_158",
+          "question": "In the problem where Aftab states he was seven times his daughter's age seven years ago and will be three times her age in three years, what are their respective present ages?",
+          "options": [
+            "Aftab is 12 years old and his daughter is 42 years old.",
+            "Aftab is 30 years old and his daughter is 18 years old.",
+            "Aftab is 42 years old and his daughter is 12 years old.",
+            "Aftab is 50 years old and his daughter is 16 years old."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Formulate two equations based on the conditions given by Aftab: one for seven years ago and another for three years from now. Solve this system to find s and t.",
+          "explanation": "The correct ages are derived by solving the equations s - 7t + 42 = 0 and s - 3t = 6, which yield t = 12 and s = 42.",
+          "distractor_reasons": [
+            "This option swaps the ages calculated in the solution.",
+            "These values do not satisfy the condition that Aftab was seven times his daughter's age seven years ago.",
+            "",
+            "These values do not result from solving the linear equations derived from the word problem."
+          ],
+          "source_ref": "Ch 03 · p.8",
+          "quote": "\"s - 7t + 42 = 0 ... s = 3(12) + 6 = 42\""
+        },
+        {
+          "id": "q23_159",
+          "question": "In the problem where two persons save ₹2000 monthly with income ratios of 9:7 and expenditure ratios of 4:3, what are their respective monthly incomes?",
+          "options": [
+            "₹18,000 and ₹14,000",
+            "₹20,000 and ₹16,000",
+            "₹15,000 and ₹12,000",
+            "₹22,000 and ₹18,000"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Think about the verification step shown in the solution where the final values are confirmed against the given ratios.",
+          "explanation": "a: Correct as per the calculated solution x=2000 and y=4000 yielding incomes of 18,000 and 14,000.\nb: Incorrect because these values do not satisfy the condition that both save exactly ₹2000.\nc: Incorrect because substituting 15,000 as income would result in savings different from ₹2000 given the expenditure ratio.\nd: Incorrect because these higher values fail to maintain the specific income and expenditure ratios with the fixed savings.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because substituting 20,000 as income does not yield a saving of ₹2000 given the expenditure ratio.",
+            "Incorrect because an income of ₹15,000 fails to satisfy the savings condition of ₹2000 with the specified ratios.",
+            "Incorrect because these values do not result in a common solution for the linear equations derived from the problem."
+          ],
+          "source_ref": "Ch 03 · p.11",
+          "quote": "Therefore, the monthly incomes of the persons are ` 18,000 and ` 14,000, respectively."
+        },
+        {
+          "id": "q23_160",
+          "question": "In a problem where the sum of a two-digit number and its reverse is 66, and the digits differ by 2, how many distinct solutions exist?",
+          "options": [
+            "There is only one solution because the digit difference condition fixes a single pair.",
+            "There are no solutions as the equations result in a false statement like 0 = 9.",
+            "There are exactly two numbers that satisfy both conditions simultaneously.",
+            "There are three possible pairs of digits that can be formed to meet the sum requirement."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall the algebraic setup where x + y equals 6 and consider the two separate cases for the difference equation.",
+          "explanation": "Letting the ten’s digit be x and unit’s digit be y, (10x + y) + (10y + x) = 66 simplifies to x + y = 6. Since the digits differ by 2, either x - y = 2 (giving x = 4, y = 2) or y - x = 2 (giving x = 2, y = 4). There are two such numbers: 42 and 24.",
+          "distractor_reasons": [
+            "The digit difference condition creates two distinct scenarios (x-y=2 or y-x=2), not one fixed pair.",
+            "The equations in this specific problem yield valid solutions, unlike the false statement seen in Example 9.",
+            "",
+            "The constraint x + y = 6 limits combinations to only a few pairs, not three."
+          ],
+          "source_ref": "Ch 03 · p.13",
+          "quote": "Thus, there are two such numbers 42 and 24."
+        },
+        {
+          "id": "q23_161",
+          "question": "Solving the system 2x + 3y = 11 and 2x - 4y = -24 yields x = -2 and y = 5. What is the value of m if these coordinates satisfy the equation y = mx + 3?",
+          "options": [
+            "-2",
+            "-1",
+            "1",
+            "2"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Substitute x = -2 and y = 5 into y = mx + 3 to solve for m.",
+          "explanation": "-2 is incorrect because substituting x=-2, y=5 gives 5 = -2m + 3 which leads to m = -1.\n1 is incorrect as substituting these values results in 5 = -2 + 3 instead of 5 = -2m + 3.\n2 is incorrect because it would imply 5 = -4 + 3, which contradicts the given coordinates.",
+          "distractor_reasons": [
+            "Incorrect. Substituting x=-2 and y=5 into y=mx+3 gives 5=-2m+3, not m=-2.",
+            "",
+            "Incorrect. m=1 would require 5=m(-2)+3, which is false for the given x and y.",
+            "Incorrect. m=2 would require 5=2(-2)+3, which simplifies to 5=-1, a contradiction."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "Solve 2x + 3y = 11 and 2x – 4y = – 24 and hence find the value of 'm' for which y = mx + 3."
+        },
+        {
+          "id": "q23_162",
+          "question": "In a city where taxi charges consist of a fixed fee plus a per-kilometer rate, the total fare for 10 km is ₹105 and for 15 km is ₹155. What is the total charge for a journey of 25 km?",
+          "options": [
+            "₹255",
+            "₹245",
+            "₹265",
+            "₹235"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Calculate the per-km rate first by finding the cost difference between the two given distances.",
+          "explanation": "The fixed charge is ₹5 and the per-km rate is ₹10. For 25 km: 5 + (25 × 10) = ₹255. Option A is correct.",
+          "distractor_reasons": [
+            "",
+            "This option assumes a lower per-km rate than the calculated ₹10.",
+            "This option assumes a higher per-km rate than the calculated ₹10.",
+            "This option is numerically close but results from an incorrect calculation of the total fare."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "\"The taxi charges in a city consist of a fixed charge together with the charge for the distance covered. For a distance of 10 km, the charge paid is ` 105 and for a journey of 15 km, the charge paid is ` 155\""
+        },
+        {
+          "id": "q23_163",
+          "question": "A fraction transforms into 9/11 when 2 is added to its numerator and denominator, and into 5/6 when 3 is added. What is the original fraction?",
+          "options": [
+            "7/9",
+            "8/10",
+            "6/8",
+            "5/7"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "The problem requires setting up two equations based on the changes to the numerator and denominator, then solving for the original values.",
+          "explanation": "a: Correct. Solving the system (x+2)/(y+2)=9/11 and (x+3)/(y+3)=5/6 yields x=7 and y=9.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because adding 2 to 8 and 10 results in 9/12, not 9/11.",
+            "Incorrect because adding 2 to 6 and 8 results in 8/10, which simplifies to 4/5, not 9/11.",
+            "Incorrect because adding 3 to 5 and 7 results in 8/10, which does not equal 5/6."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "A fraction becomes 9 11 , if 2 is added to both the numerator and the denominator. If, 3 is added to both the numerator and the denominator it becomes 5 6 ."
+        },
+        {
+          "id": "q23_164",
+          "question": "In a problem where Meena receives exactly 25 banknotes totaling ₹2000, consisting only of ₹50 and ₹100 notes, what is the correct count for each denomination?",
+          "options": [
+            "Ten ₹50 notes and fifteen ₹100 notes",
+            "Fifteen ₹50 notes and ten ₹100 notes",
+            "Twelve ₹50 notes and thirteen ₹100 notes",
+            "Eighteen ₹50 notes and seven ₹100 notes"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Set up two equations based on the total count of notes and the total monetary value, then solve for the individual counts.",
+          "explanation": "Letting the number of ₹50 notes be x and ₹100 notes be y, 50x + 100y = 2000 (or x + 2y = 40) and x + y = 25. Subtracting gives y = 15 (₹100 notes) and x = 10 (₹50 notes).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because swapping the counts results in a total value of ₹1750 instead of ₹2000.",
+            "Incorrect as these counts sum to 25 notes but yield a total value of ₹1950.",
+            "Incorrect since this combination sums to 25 notes but equals only ₹1850 in total."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "Meena got 25 notes in all. Find how many notes of ` 50 and ` 100 she received."
+        }
+      ]
     }
   ],
   "notes": [
@@ -2812,6 +3379,294 @@
       "question": "Find the zeroes of x² - 2x - 8 and verify the relationship between the zeroes and the coefficients.",
       "answer": "Factoring x² - 2x - 8 = (x - 4)(x + 2) by splitting the middle term gives the zeroes 4 and -2. Their sum is 4 + (-2) = 2 = -(-2) / 1 = -b / a and their product is 4 × (-2) = -8 = (-8) / 1 = c / a, satisfying the quadratic coefficient relationships.",
       "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n121",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are the two main methods for representing and solving a pair of linear equations in two variables?",
+      "answer": "A pair of linear equations in two variables can be represented and solved by the graphical method and the algebraic method.",
+      "source_ref": "Ch 03 · p.14"
+    },
+    {
+      "id": "n122",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is an inconsistent pair of linear equations, and how do its lines appear on a graph?",
+      "answer": "A pair of linear equations that has no solution is called an inconsistent pair. Graphically, it is represented by parallel lines.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n123",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a consistent pair of linear equations?",
+      "answer": "A pair of linear equations in two variables that has a solution is called a consistent pair. This occurs when the lines either intersect at a single point (unique solution) or coincide (infinitely many solutions).",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n124",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a dependent pair of linear equations, and is it consistent or inconsistent?",
+      "answer": "A pair of linear equations that are equivalent and have infinitely many distinct common solutions is called a dependent pair. A dependent pair of linear equations is always consistent.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n125",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "For the pair of linear equations a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0, what ratio condition indicates that the lines intersect at a single point?",
+      "answer": "The lines intersect at a single point (giving a unique solution) when a₁ / a₂ ≠ b₁ / b₂.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n126",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What ratio condition between coefficients indicates that a pair of linear equations represents parallel lines?",
+      "answer": "The lines are parallel (having no solution) when a₁ / a₂ = b₁ / b₂ ≠ c₁ / c₂.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n127",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Why is the graphical method not always convenient for solving a pair of linear equations?",
+      "answer": "The graphical method is inconvenient when the solution point has non-integral coordinates—such as (√3, 2√7), (-1.75, 3.3), or (4/13, 1/19)—because it is easy to make mistakes while reading such coordinates from a graph.",
+      "source_ref": "Ch 03 · p.7"
+    },
+    {
+      "id": "n128",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Name the two algebraic methods discussed in the chapter for solving a pair of linear equations.",
+      "answer": "The two algebraic methods are the substitution method and the elimination method.",
+      "source_ref": "Ch 03 · p.7"
+    },
+    {
+      "id": "n129",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In Akhila’s fair problem, the number of times she played Hoopla (y) is half the number of Giant Wheel rides (x). If each ride costs ₹3, each game of Hoopla costs ₹4, and she spent ₹20 in total, what pair of equations represents this situation?",
+      "answer": "The situation is represented by y = (1/2)x (or x - 2y = 0) and 3x + 4y = 20.",
+      "source_ref": "Ch 03 · p.1"
+    },
+    {
+      "id": "n130",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In the substitution method, what does it mean if substituting one variable into the other equation yields a true statement with no variable (such as 18 = 18)?",
+      "answer": "A true statement with no variable means both given equations are equivalent (the same line), so the pair of linear equations has infinitely many solutions.",
+      "source_ref": "Ch 03 · p.8"
+    },
+    {
+      "id": "n131",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In the substitution or elimination method, what does a false statement with no variable (such as -4 = 0 or 0 = 9) indicate?",
+      "answer": "A false statement with no variable indicates that the pair of linear equations has no common solution and is inconsistent.",
+      "source_ref": "Ch 03 · p.12"
+    },
+    {
+      "id": "n132",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Check whether the pair of equations x + 3y = 6 and 2x - 3y = 12 is consistent, and state its solution.",
+      "answer": "The lines intersect at the common point (6, 0), so the solution is x = 6, y = 0, and the pair of equations is consistent.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n133",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Determine whether the pair 5x - 8y + 1 = 0 and 3x - (24/5)y + 3/5 = 0 has no solution, a unique solution, or infinitely many solutions.",
+      "answer": "Multiplying the second equation by 5/3 gives 5x - 8y + 1 = 0, which is identical to the first equation. Therefore, the lines are coincident and the pair has infinitely many solutions.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n134",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Solve the pair 7x - 15y = 2 and x + 2y = 3 using the substitution method.",
+      "answer": "From the second equation, x = 3 - 2y. Substituting into the first equation gives 7(3 - 2y) - 15y = 2, which simplifies to -29y = -19, so y = 19/29. Substituting back gives x = 3 - 2(19/29) = 49/29.",
+      "source_ref": "Ch 03 · p.7"
+    },
+    {
+      "id": "n135",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Solve x + y = 14 and x - y = 4 by the substitution method.",
+      "answer": "Expressing x = y + 4 from the second equation and substituting into the first gives (y + 4) + y = 14 ⇒ 2y = 10 ⇒ y = 5, and x = 9.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n136",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Given the linear equation 2x + 3y - 8 = 0, write another linear equation in two variables such that the pair forms (a) intersecting lines and (b) parallel lines.",
+      "answer": "Using the ratio conditions for 2x + 3y - 8 = 0: (a) Intersecting lines (a₁ / a₂ ≠ b₁ / b₂): e.g., 3x + 2y - 7 = 0. (b) Parallel lines (a₁ / a₂ = b₁ / b₂ ≠ c₁ / c₂): e.g., 4x + 6y - 10 = 0.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n137",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Champa went to a sale to buy pants (x) and skirts (y). The number of skirts is 2 less than twice the number of pants purchased, and also 4 less than four times the number of pants purchased. How many pants and skirts did she buy?",
+      "answer": "The equations are y = 2x - 2 and y = 4x - 4, which intersect at (1, 0). Therefore, Champa bought 1 pant and 0 skirts.",
+      "source_ref": "Ch 03 · p.5"
+    },
+    {
+      "id": "n138",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Aftab tells his daughter, “Seven years ago, I was seven times as old as you were then. Also, three years from now, I shall be three times as old as you will be.” Find their present ages.",
+      "answer": "Letting Aftab’s present age be s and his daughter’s present age be t, the equations are s - 7t + 42 = 0 and s - 3t = 6. Substituting s = 3t + 6 into the first equation gives 4t = 48 ⇒ t = 12, and s = 3(12) + 6 = 42. Thus, Aftab is 42 years old and his daughter is 12 years old.",
+      "source_ref": "Ch 03 · p.11"
+    },
+    {
+      "id": "n139",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "The ratio of incomes of two persons is 9: 7 and the ratio of their expenditures is 4: 3. If each of them manages to save ₹2000 per month, find their monthly incomes.",
+      "answer": "Letting incomes be 9x and 7x and expenditures be 4y and 3y, the equations are 9x - 4y = 2000 and 7x - 3y = 2000. Solving by elimination gives x = 2000 and y = 4000. Therefore, their monthly incomes are ₹18,000 and ₹14,000.",
+      "source_ref": "Ch 03 · p.11"
+    },
+    {
+      "id": "n140",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "The sum of a two-digit number and the number obtained by reversing its digits is 66. If the digits of the number differ by 2, find all such numbers.",
+      "answer": "Letting the ten’s digit be x and unit’s digit be y, (10x + y) + (10y + x) = 66 simplifies to x + y = 6. Since the digits differ by 2, either x - y = 2 (giving x = 4, y = 2) or y - x = 2 (giving x = 2, y = 4). There are two such numbers: 42 and 24.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n141",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Solve 2x + 3y = 11 and 2x - 4y = -24, and hence find the value of m for which y = mx + 3.",
+      "answer": "Subtracting the second equation from the first gives 7y = 35 ⇒ y = 5, and substituting back gives 2x + 15 = 11 ⇒ x = -2. Substituting x = -2 and y = 5 into y = mx + 3 gives 5 = -2m + 3 ⇒ m = -1.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n142",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Taxi charges in a city consist of a fixed charge together with a charge for the distance covered. For a distance of 10 km, the charge paid is ₹105, and for 15 km, the charge paid is ₹155. Find the fixed charge, the charge per km, and the total charge for travelling 25 km.",
+      "answer": "Letting the fixed charge be x and charge per km be y, x + 10y = 105 and x + 15y = 155. Subtracting gives 5y = 50 ⇒ y = ₹10/km, and x = ₹5. For 25 km, the total charge is 5 + 25(10) = ₹255.",
+      "source_ref": "Ch 03 · p.10"
+    },
+    {
+      "id": "n143",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A fraction becomes 9/11 if 2 is added to both the numerator and the denominator. If 3 is added to both, it becomes 5/6. Find the fraction.",
+      "answer": "Forming the equations from the conditions, (x + 2) / (y + 2) = 9/11 ⇒ 11x - 9y = -4 and (x + 3) / (y + 3) = 5/6 ⇒ 6x - 5y = -3. Solving yields x = 7 and y = 9, so the fraction is 7/9.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n144",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch03. PAIR OF LINEAR EQUATIONS IN TWO VARIABLES",
+      "chapter_slug": "ch03-pair-of-linear-equations-in-two-variables",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Meena went to a bank to withdraw ₹2000 and asked the cashier for ₹50 and ₹100 notes only. She got 25 notes in all. How many notes of ₹50 and ₹100 did she receive?",
+      "answer": "Letting the number of ₹50 notes be x and ₹100 notes be y, 50x + 100y = 2000 (or x + 2y = 40) and x + y = 25. Subtracting gives y = 15 (₹100 notes) and x = 10 (₹50 notes).",
+      "source_ref": "Ch 03 · p.14"
     },
     {
       "id": "n49",
