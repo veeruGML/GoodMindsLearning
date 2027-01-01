@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T12:09:10+00:00",
+  "generated_at": "2027-01-01T12:34:58+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 42,
-    "total_questions": 334,
+    "total_quizzes": 45,
+    "total_questions": 358,
     "blocked_questions": 0,
-    "total_notes": 336
+    "total_notes": 360
   },
   "quizzes": [
     {
@@ -7361,6 +7361,573 @@
       ]
     },
     {
+      "id": "en-social-science-ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore-easy-51",
+      "title": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore · Easy (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q51_381",
+          "question": "Which statement accurately describes the origin of the Wodeyar dynasty?",
+          "options": [
+            "Yaduraya and his brother Krishnaraya arrived from Dwaraka in Gujarat to establish the dynasty.",
+            "The dynasty was founded by a local chieftain who defeated the British forces in Mysore.",
+            "A prince from Srirangapattana married the princess of Hadinadu to start the ruling family.",
+            "Yaduraya and Krishnaraya were invited by the Maharani to lead the administration after Shivaji's invasion."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that Yaduraya traveled from Gujarat with his brother to help the Maharani and kill Maranayaka.",
+          "explanation": "a: Correct. The text states Yaduraya came from Dwaraka of Gujarath to Mysore and married the princess, starting the dynasty.\nb: Incorrect. The founder was not a local chieftain defeating the British; the British rule is discussed later in the document.\nc: Incorrect. A prince from Srirangapattana is mentioned as Raja Wodeyar (1578-1617), but he was not the original founder who came from Gujarat.\nd: Incorrect. Shivaji's invasion is mentioned regarding Chikkadevaraja Wodeyar, not the founding of the dynasty.",
+          "distractor_reasons": [
+            "",
+            "The founder did not defeat British forces; the text discusses British rule much later in history.",
+            "This describes Raja Wodeyar (1578-1617), who was a later ruler, not the original founder from Gujarat.",
+            "Shivaji's invasion is associated with Chikkadevaraja Wodeyar, not the initial founding of the dynasty."
+          ],
+          "source_ref": "Ch 04 · p.1",
+          "quote": "At this time Yaduraya with his brother Krishnaraya from Dwaraka of Gujarath came to Mysore. Voluntarily he came to help the Maharani and killed Maranayaka. This pleased the Maharani who gave her daughter in marriage to him. Thus the Wodeyar dynasty was started."
+        },
+        {
+          "id": "q51_382",
+          "question": "Which Wodeyar ruler is credited with capturing Srirangapattana to make it his capital and initiating the Navaratri festival?",
+          "options": [
+            "Chikkadevaraja Wodeyar",
+            "Raja Wodeyar",
+            "Krishnaraja Wodeyar III",
+            "Krishnaraja Wodeyar IV"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Look for the ruler whose reign spans 1578–1617 and who expanded the kingdom by capturing a specific city.",
+          "explanation": "Raja Wodeyar (1578–1617) captured Srirangapattana from the representative of Vijayanagara, made it his capital, and started the Navaratri (Dasara) festival of Mysore province in Srirangapatna.",
+          "distractor_reasons": [
+            "Chikkadevaraja Wodeyar is known for checking Shivaji's invasion and establishing the postal system, not for founding Srirangapattana as capital.",
+            "",
+            "Krishnaraja Wodeyar III ascended the throne after Tippu Sultan's death with British consent, unrelated to these early events.",
+            "Krishnaraja Wodeyar IV is noted for electrifying Bangalore and establishing hydroelectric projects in the early 20th century."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "Raja Wodeyar (1578-1617) : The credit of expanding the small paleyapattu into a large Mysore goes to him. Srirangapattana was captured from the representative of Vijayanagara and made it as his Capital. Further the Surrounding areas were occupied and expanded his Kingdom. He revived the temples of Srirangapattana, Mysore and Melukote “Rajamudi”, the crown was offered to lord Cheluvanarayana Swamy. He started the Navaratri (Dasara) festival of Mysore province in Srirangapatna."
+        },
+        {
+          "id": "q51_383",
+          "question": "Which treaty concluded the First Anglo-Mysore War in 1769?",
+          "options": [
+            "The Treaty of Srirangapatna",
+            "The Madras Treaty",
+            "The Treaty of Arcot",
+            "The Tripartite Alliance Agreement"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the year 1769 and the location mentioned in the text where Hyder Ali's army reached.",
+          "explanation": "a: This treaty ended the Third Anglo-Mysore War in 1792, not the first one.\nb: Correct. The text explicitly states the war ended with this agreement.\nc: No specific treaty named 'Treaty of Arcot' is mentioned as ending the war; Arcot was a site of conflict.\nd: This refers to an alliance formed against Hyder Ali, which he later broke.",
+          "distractor_reasons": [
+            "This treaty ended the Third Anglo-Mysore War in 1792, not the first one.",
+            "",
+            "No specific treaty named 'Treaty of Arcot' is mentioned as ending the war; Arcot was a site of conflict.",
+            "This refers to an alliance formed against Hyder Ali, which he later broke."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "The first Anglo-Mysore War ended with the signing of the 'Madras Treaty in 1769'."
+        },
+        {
+          "id": "q51_384",
+          "question": "Which treaty concluded the Second Anglo-Mysore War in 1784?",
+          "options": [
+            "The Treaty of Mangalore",
+            "The Salbai Agreement",
+            "The Treaty of Paris",
+            "The Treaty of Amiens"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the specific year 1784 and the name Tippu Sultan in the text.",
+          "explanation": "The Treaty of Mangalore ended the Second Anglo-Mysore War in 1784.",
+          "distractor_reasons": [
+            "",
+            "The Salbai Agreement is mentioned in the text as a deal made by the British to win over allies, not the treaty ending the Second Anglo-Mysore War.",
+            "The Treaty of Paris is not mentioned in the provided excerpts and did not end this specific conflict.",
+            "The Treaty of Amiens is not mentioned in the provided excerpts and is historically associated with a different era."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "\"The 'Treaty of Mangalore' ended the Second Anglo-Mysore War in 1784.\""
+        },
+        {
+          "id": "q51_385",
+          "question": "Why was Dondiya given the name 'Wagh', and what does this word signify in the Marathi language?",
+          "options": [
+            "He was called Wagh because he led a large army of camels, which signifies wealth.",
+            "He was called Wagh due to his bravery, as the word means tiger in Marathi.",
+            "He was called Wagh because he fought alongside Tippu Sultan, which signifies alliance.",
+            "He was called Wagh since he captured Chitradurga fort, which signifies conquest."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "The text explicitly links his name to a specific trait and provides the Marathi translation of that word.",
+          "explanation": "\"Wagh\" means tiger in the Marathi language, and Dondiya was called the Wagh because of his bravery.",
+          "distractor_reasons": [
+            "Incorrect because the text states he was imprisoned for differences with Tippu, not allied in a way that defines his name.",
+            "",
+            "Incorrect because while he fought with Tippu, the text attributes his name specifically to his personal bravery, not the alliance itself.",
+            "Incorrect because capturing forts is mentioned as part of his military actions, but it is not the reason given for his name."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "He was called the Wagh, the tiger, due to his bravery. Wagh means tiger in Marathi language."
+        },
+        {
+          "id": "q51_386",
+          "question": "Where was Queen Chennamma initially imprisoned after her capture by the British?",
+          "options": [
+            "Kusugal prison",
+            "Bylahongala fort",
+            "Dharwad",
+            "Nandagadh"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "The text mentions she was captured and imprisoned at a specific fort before being moved to Kusugal.",
+          "explanation": "After being captured by the British army, Queen Chennamma and others were imprisoned at Bylahongala fort, and she was later shifted to Kusugal prison.",
+          "distractor_reasons": [
+            "This is where she was later shifted, not her initial place of imprisonment.",
+            "",
+            "Dharwad is the location where Sangolli Rayanna was brought after his capture.",
+            "Nandagadh is the site where Sangolli Rayanna was hanged."
+          ],
+          "source_ref": "Ch 04 · p.11",
+          "quote": "Chennamma and others were imprisoned at Bylahongala fort."
+        },
+        {
+          "id": "q51_387",
+          "question": "Which present-day district in Karnataka is Surapura located in?",
+          "options": [
+            "Dakshina Kannada",
+            "Yadgir",
+            "Belgaum",
+            "Kolar"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific district mentioned in relation to Surapura's location during its historical context.",
+          "explanation": "Surapura is located in the present-day Yadgir District.",
+          "distractor_reasons": [
+            "Incorrect; Surapura is not located in Dakshina Kannada district.",
+            "",
+            "Incorrect; Belgaum is a different district and does not contain Surapura.",
+            "Incorrect; Kolar Gold Mines are associated with Krishnaraja Wodeyar IV's era, but Surapura is elsewhere."
+          ],
+          "source_ref": "Ch 04 · p.13",
+          "quote": "Surapura is Located in present Yadgir District."
+        },
+        {
+          "id": "q51_388",
+          "question": "What specific action by the British in 1857 triggered the rebellion of the Halagali Bedas?",
+          "options": [
+            "The imposition of a tax on traditional hunting grounds",
+            "The prohibition of possessing weapons without government permission",
+            "The forced relocation of villagers to new settlements",
+            "The introduction of modern artillery in local villages"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Focus on the 'Arms Act' and the requirement for permission regarding firearms.",
+          "explanation": "a: Incorrect because the text mentions a ban on weapons, not a tax on land. b: Correct as it directly states the Arms Act banned weapon possession without permission. c: Incorrect because relocation is not mentioned in the context of the 1857 rebellion. d: Incorrect because modern artillery was discussed regarding Mysore rulers earlier, not this specific event.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 04 · p.15",
+          "quote": "In 1857, the British banned the usage of weapons. The Bedas who always kept guns as part of their customs were good hunters. They rebelled against the British when they were asked to surrender their firearms."
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore-medium-52",
+      "title": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore · Medium (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q52_389",
+          "question": "Which administrative and irrigation measures were introduced during the reign of Chikkadevaraja Wodeyar (1673–1704)?",
+          "options": [
+            "Establishment of the Athara Kacheri, introduction of the postal system, construction of a Cauvery dam, building of Chikka Devaraja and Dodda Devaraja canals",
+            "Formation of a Legislative council, creation of the University of Mysore, establishment of scholarships for foreign education, construction of the Marikanive reservoir",
+            "Development of railways across the state, abolition of primary school fees, initiation of hydro-electric projects at Shivanasamudra, patronage of the Indian Institute of Science",
+            "Construction of a barrage near Belagola, formation of an advisory council for developmental works, introduction of electricity supply to Kolar mines, establishment of sugar factories at Mandya"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific contributions mentioned in the section about Chikkadevaraja Wodeyar (1673–1704) regarding administration and irrigation.",
+          "explanation": "{a}: Correct. These are explicitly listed as initiatives by Chikkadevaraja Wodeyar in the source text.\n{b}: Incorrect. These reforms belong to Krishnaraja Wodeyar IV, not Chikkadevaraja Wodeyar.\n{c}: Incorrect. These developments occurred under Krishnaraja Wodeyar IV and involved British influence or other figures like Sir M. Visvesvarayya.\n{d}: Incorrect. While a barrage was built near Belagola, the specific canals (Chikka/Dodda Devaraja) and postal system were unique to Chikkadevaraja Wodeyar's era.",
+          "distractor_reasons": [
+            "",
+            "These measures are associated with Krishnaraja Wodeyar IV, not Chikkadevaraja Wodeyar.",
+            "These projects were initiated under Krishnaraja Wodeyar IV and involved external assistance like the British or Tata.",
+            "The Belagola barrage and Mandya sugar factory are linked to Krishnaraja Wodeyar IV's reforms."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "\"He started the council of ministers (Athara Kacheri) to help in administration. The postal system came into being during his time. A dam was constructed across river cauvery and Chikka Devaraja and Dodda Devaraja Canal were also constructed for irrigation.\""
+        },
+        {
+          "id": "q52_390",
+          "question": "What specific event in 1830 triggered the British takeover of Mysore that initiated the Rule of Commissioners?",
+          "options": [
+            "The assassination of King Krishnaraja Wodeyar III",
+            "A rebellion at Nagara in Shivamogga District",
+            "An invasion by French forces allied with Tippu Sultan",
+            "The signing of a new Subsidiary Alliance treaty"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Look for the year 1830 and the location mentioned in relation to the rebellion.",
+          "explanation": "Source [N] states that the British took control 'due to the rebellion at Nagara (Shivamogga District)' in 1830.",
+          "distractor_reasons": [
+            "Incorrect because King Krishnaraja Wodeyar III ascended the throne with British consent, not through assassination.",
+            "",
+            "Incorrect as the French alliance with Tippu Sultan occurred earlier and led to the Fourth Anglo-Mysore War, not the 1830 event.",
+            "Incorrect because the Subsidiary Alliance was forced upon Tippu Sultan decades prior to 1830."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "The British took Mysore state under their direct control in 1830 due to the rebellion at Nagara (Shivamogga District)"
+        },
+        {
+          "id": "q52_391",
+          "question": "Which of the following reforms were NOT introduced by Dewans C. Rangacharlu or K. Sheshadri Iyer during Chamarajendra Wodeyar X's reign?",
+          "options": [
+            "The establishment of the Mysore Representative Assembly",
+            "The implementation of the Mysore Infant Marriages Prevention Regulation in 1894",
+            "The establishment of the Iron and Steel Factory at Bhadravathi",
+            "The initiation of the Bangalore–Mysore railway line"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall that while Sheshadri Iyer started the project, it was not one of his key administrative reforms like civil services exams or marriage laws.",
+          "explanation": "The Mysore Representative Assembly, the Bangalore–Mysore railway line (1882), and the 1894 Infant Marriages Prevention Regulation were all introduced under Dewans C. Rangacharlu and K. Sheshadri Iyer. The Iron and Steel Factory at Bhadravathi was established later under Krishnaraja Wodeyar IV.",
+          "distractor_reasons": [
+            "C. Rangacharlu established the Mysore Representative Assembly during Chamarajendra Wodeyar X's reign.",
+            "K. Sheshadri Iyer implemented The Mysore Infant Marriages Prevention Regulation in 1894.",
+            "",
+            "The Bangalore–Mysore railway line began in 1882 during C. Rangacharlu's tenure."
+          ],
+          "source_ref": "Ch 04 · p.3",
+          "quote": "\"The Mysore infant Marriages Prevention Regulation\" was implemented in 1894."
+        },
+        {
+          "id": "q52_392",
+          "question": "Which of the following actions by Krishnaraja Wodeyar IV is NOT mentioned in the historical records as part of his efforts to advance education or industry?",
+          "options": [
+            "Abolishing fees in all primary schools",
+            "Establishing the Indian Institute of Science at Bangalore",
+            "Building a large dam on the Ganges river for irrigation",
+            "Providing scholarships for students studying abroad"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall which major river is associated with Mysore's irrigation projects mentioned in the text.",
+          "explanation": "He abolished fees in all primary schools, supported girls' education, started the University of Mysore, provided scholarships for students studying abroad, and oversaw the establishment of the Indian Institute of Science at Bangalore in 1909 with Tata's help. Industrially, he established the Iron and Steel Factory, Cement Factory, and Paper mills at Bhadravathi, the Sugar Factory at Mandya, the Sandal oil factory at Mysore, the Soap factory at Bangalore, and the Chemical and Fertilisers factory at Belagola.",
+          "distractor_reasons": [
+            "",
+            "The Indian Institute of Science was established at Bangalore with Tata's help, as stated in the source.",
+            "",
+            "Scholarships were started for students continuing education in foreign countries."
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "A barrage was constructed across Cauvery near Belagola."
+        },
+        {
+          "id": "q52_393",
+          "question": "Which combination of actions enabled Hyder Ali to assume power as Nawab after the death of Chikkadevaraja Wodeyar in 1704?",
+          "options": [
+            "His proficiency with arms, active military operations, and placing Krishnaraja Wodeyar II under house arrest",
+            "The formation of a Legislative council and the establishment of scholarships for foreign education",
+            "The construction of a barrage across the Cauvery and the development of sugar factories",
+            "The defeat in Porto Nova, financial setbacks in Pulicat, and entering into the Salbai Agreement"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific military and political maneuvers mentioned immediately following Wodeyar's death.",
+          "explanation": "Following Chikkadevaraja Wodeyar's death in 1704, Mysore faced succession and administrative challenges. Hyder Ali gained prominence through his skill with arms and active military operations, suppressed the Dalvoys, placed Krishnaraja Wodeyar II under house arrest, and assumed power as Nawab Hyder Ali.",
+          "distractor_reasons": [
+            "",
+            "Refers to administrative reforms under Krishnaraja Wodeyar IV in 1909, not Hyder Ali's rise to power.",
+            "Describes industrial and irrigation projects initiated during the reign of Krishnaraja Wodeyar IV.",
+            "Details events from the Second Anglo-Mysore War occurring after Hyder Ali had already assumed power."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "He undertook the invasion of the forces by active military operations and suppressed Dalvoys. He imprisoned Krishna Raja Wodeyar II and kept him under house arrest and took over the power."
+        },
+        {
+          "id": "q52_394",
+          "question": "Which event directly triggered the outbreak of the Second Anglo-Mysore War in 1780?",
+          "options": [
+            "The British attack and capture of Mahe, a French colony under Hyder Ali's control",
+            "Hyder Ali's failure to defeat Maratha forces at Srirangapattana",
+            "The refusal of the French to provide military aid to Hyder Ali during his campaigns",
+            "The signing of the Salbai Agreement which shifted alliances in South India"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific incident where the British violated the Madras Treaty by attacking a colony they had agreed to protect.",
+          "explanation": "The British broke the Madras Treaty by refusing to assist Hyder Ali when Madhava Rao's Maratha army attacked Srirangapattana. The war was directly triggered when the British attacked and captured Mahe, a French colony under Hyder Ali's control.",
+          "distractor_reasons": [
+            "",
+            "Hyder Ali's failure at Srirangapattana was the context, but not the direct trigger; the war started after the British retaliated.",
+            "The French refusal to support Hyder Ali is mentioned as a strategic change for him, not the immediate cause of the war.",
+            "The Salbai Agreement occurred in 1782, during the war, not before it began."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "The British attacked Mahe and captured it. This became the reason for the Second Anglo-Mysore War."
+        },
+        {
+          "id": "q52_395",
+          "question": "Which combination of actions by Tippu Sultan directly triggered the Fourth Anglo-Mysore War in 1799?",
+          "options": [
+            "His alliance with local rulers, friendship with France, and refusal of the Subsidiary Alliance",
+            "His defeat in the Third War, payment of war damages, and release of prisoners",
+            "Modernization of his army, expulsion of British traders, and signing the Treaty of Mangalore",
+            "Division of territories among Marathas and Nizam, destruction of Srirangapatna fort, and death in battle"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Look for the specific political moves that angered Lord Wellesley before the war started.",
+          "explanation": "a: Correct. These three actions are explicitly cited as the causes of the war.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; these were consequences or events from the Third War, not the triggers for the Fourth.",
+            "Incorrect; these describe earlier periods and treaties like Mangalore (1784), preceding the Fourth War.",
+            "Incorrect; these are outcomes after Tippu's death in 1799, not the causes leading to the war."
+          ],
+          "source_ref": "Ch 04 · p.9",
+          "quote": "\"Tippu's attempt to form an alliance of local rulers and his closeness with the French angered Lord Wellesley further... Another treaty, Subsidiary Alliance ... was forced upon Tippu Sultan. Tippu rejected this. His refusal started the Fourth Anglo Mysore War.\""
+        },
+        {
+          "id": "q52_396",
+          "question": "What was the primary nature of the Amara Sullya rebellion (1835–1837) and which group organized it?",
+          "options": [
+            "A wealthy merchant-led uprising in coastal Karnataka",
+            "A farmers' rebellion organized by Swami Aparampara, Kalyanaswamy, and Puttabasappa",
+            "An elite landowner revolt initiated by British officials",
+            "A tribal resistance movement led by local chieftains of Kodagu"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "The text explicitly states the rebellion was a 'farmers' rebellion' and lists three specific organizers who claimed to belong to the Haleri dynasty.",
+          "explanation": "It was primarily a farmers' rebellion arising from political instability in coastal Karnataka and Kodagu after the British dethroned Chikkaveerarajendra of the Haleri dynasty in 1834. Swami Aparampara, Kalyanaswamy, and Puttabasappa organized the uprising while claiming to belong to the Haleri dynasty, and the rebels later marched toward Mangalore, looting the treasury and prison at Bantwal.",
+          "distractor_reasons": [
+            "Incorrect because the source identifies the participants as farmers, not wealthy merchants.",
+            "",
+            "Incorrect because the organizers were rebels claiming to be from the Haleri dynasty, not British officials.",
+            "Incorrect because the source specifies 'farmers' rather than a general tribal movement led by chieftains."
+          ],
+          "source_ref": "Ch 04 · p.12",
+          "quote": "\"This rebellion was basically a farmers' rebellion. Swami Aparampara, Kalyanaswamy and Puttabasappa organized a rebellion against this.\""
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore-hard-53",
+      "title": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore · Hard (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q53_397",
+          "question": "Which strategy did Hyder Ali and Tippu Sultan employ to secure funds for prolonged wars against the British?",
+          "options": [
+            "Importing luxury goods from Europe to attract foreign investors",
+            "Placing tobacco and sandalwood under state monopoly",
+            "Abolishing all trade agreements with neighboring kingdoms",
+            "Relying solely on taxation without collecting any customs duties"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "They needed treasury funds to avoid bankruptcy, so they took control of specific high-value resources.",
+          "explanation": "Knowing traditional weapons were insufficient, they trained Mysore soldiers in modern weaponry and European-style drills, and used missiles in war for the first time in India. To avoid bankruptcy during prolonged wars, they strengthened the economy through trade pacts, placed tobacco and sandalwood under state monopoly, and invited French experts to improve traditional Mysore artifacts for international markets.",
+          "distractor_reasons": [
+            "Incorrect because the text mentions inviting French experts for artifacts, not importing European goods for investment.",
+            "",
+            "Incorrect as they entered into various agreements and trade pacts rather than abolishing them.",
+            "Incorrect because the specific method cited is state monopoly, not general taxation without customs."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "They brought tobacco, sandalwood and others under the state monopoly."
+        },
+        {
+          "id": "q53_398",
+          "question": "Which of the following was NOT a harsh condition imposed on Tippu Sultan under the Treaty of Srirangapatna in 1792?",
+          "options": [
+            "He had to cede half of his kingdom.",
+            "He was allowed to retain full control of his entire kingdom and coastal ports.",
+            "He was forced to pay three crore rupees as a war damage fee.",
+            "He had to pledge two of his sons as a guarantee against the payment."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the specific demands made by the British regarding territory, money, family members, and prisoners mentioned in the text.",
+          "explanation": "Under the Treaty of Srirangapatna (1792), Tippu Sultan had to cede half of his kingdom, pay three crore rupees as a war damage fee, pledge two of his sons as a guarantee, and release all prisoners of war. He was NOT allowed to retain full control of his kingdom.",
+          "distractor_reasons": [
+            "Ceding half of his kingdom was a real harsh condition of the Treaty of Srirangapatna (1792).",
+            "",
+            "Paying three crore rupees as war damage fee was a real term of the 1792 treaty.",
+            "Pledging two of his sons as a guarantee for payment was a real term of the 1792 treaty."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "Tippu was forced to part with half of his kingdom, was forced to pay three crore rupees as war damage fee and had to pledge two of his sons as a guarantee against the payment. He was also forced to release the prisoners of war."
+        },
+        {
+          "id": "q53_399",
+          "question": "In his final confrontation against Dondiya Wagh, which combination of forces successfully trapped him and led to his death?",
+          "options": [
+            "Dissatisfied soldiers from Tippu's army, the Maratha cavalry, and the Nizam's forces",
+            "The French artillery at Mahe, local feudal lords, and British infantry",
+            "The British army, the Maratha armies, and the Nizam's forces",
+            "British regulars, dissatisfied Tippu soldiers, and allied French units"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that Dondiya Wagh was released by the British but later trapped between two regional powers while fighting them.",
+          "explanation": "Lord Wellesley enlisted local rulers and trapped Dondiya Wagh between the Maratha and Nizam's armies while the British attacked him near Yapalaperavi, killing him at Konagal.",
+          "distractor_reasons": [
+            "Dissatisfied soldiers from Tippu's army fought for Dondiya Wagh, not against him.",
+            "The French at Mahe supported Dondiya Wagh rather than helping trap him.",
+            "",
+            "Both Tippu's dissatisfied soldiers and the French at Mahe supported Dondiya Wagh."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "When he was caught in between Maratha Army and Nizam's army, the British attacked him near Yapalaperavi and killed him at Konagal."
+        },
+        {
+          "id": "q53_400",
+          "question": "Which statement accurately describes the British application of succession principles in the case of Kittur compared to Lord Dalhousie's formal Doctrine of Lapse?",
+          "options": [
+            "The British applied the principle of denying adopted children inheritance rights to Kittur long before Dalhousie formally introduced the Doctrine of Lapse in 1848.",
+            "Lord Dalhousie first denied the right of adopted children to inherit in Kittur, and only later formalized this rule across India as the Doctrine of Lapse in 1848.",
+            "The British applied the principle of denying adopted children inheritance rights to Kittur after Dalhousie had already formally introduced the Doctrine of Lapse in 1848.",
+            "Chennamma's adoption of a son was retroactively validated by the British government shortly after her husband Shivalingarudra Sarja died."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that Dalhousie formally introduced the Doctrine of Lapse in 1848, but Kittur was affected earlier without legal backing.",
+          "explanation": "{a}: Correct; Source [N] states they followed this principle much before 1848 in Kittur's case. {b}: Incorrect; Dalhousie introduced the Doctrine of Lapse in 1848, but Kittur was affected earlier. {c}: Incorrect; The interference happened before 1848, not after. {d}: Incorrect; There is no mention of retroactive validation by the British.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because Source [N] states the British applied this principle to Kittur much BEFORE Dalhousie formally introduced the Doctrine of Lapse in 1848.",
+            "Incorrect because the text explicitly says the principle was followed in Kittur's case much before 1848, not after.",
+            "Incorrect because the source mentions Chennamma ruling as a queen regent but does not mention any retroactive validation by the British."
+          ],
+          "source_ref": "Ch 04 · p.11",
+          "quote": "Though Dalhousie introduced 'The Doctrine of lapse' in 1848, they followed such a principle much before in the case of Kittur without any legal sanctity."
+        },
+        {
+          "id": "q53_401",
+          "question": "Which of the following accurately describes how Sangolli Rayanna was captured, brought to Dharwad, and executed according to historical records?",
+          "options": [
+            "Rayanna surrendered voluntarily after a public trial in Bangalore.",
+            "The British used a cunning strategy involving local Desais to capture him and hang him at Nandagadh.",
+            "Rayanna was arrested by his own soldiers and executed in secret without witnesses.",
+            "An Amaldar named Krishnaraya personally led the army that captured Rayanna and executed him."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the British strategy involving Desais and the specific location of his execution mentioned in the text.",
+          "explanation": "Rayanna built an army of five hundred men, held secret meetings at sensitive places, aimed to loot British treasuries and taluk offices, and targeted villagers who assisted the British army. The British encouraged Desais who opposed Rani Chennamma and worked with an Amaldar named Krishnaraya to cunningly capture Rayanna, bring him to Dharwad, and hang him at Nandagadh on 26th January 1831.",
+          "distractor_reasons": [
+            "Incorrect because Rayanna was cunningly captured by the British, not surrendered voluntarily.",
+            "",
+            "Incorrect because his soldiers did not arrest him; he was brought down to Dharwad by the British.",
+            "Incorrect because Krishnaraya joined hands with opposing Desais but did not personally lead the army that captured Rayanna."
+          ],
+          "source_ref": "Ch 04 · p.12",
+          "quote": "The British devised a cunning strategy to capture Rayanna. They encouraged Desais who were opposing Rani Chennamma. An Amaldar named Krishnaraya joined hands with them. Thus, Rayanna was cunningly captured and brought down to Dharwad."
+        },
+        {
+          "id": "q53_402",
+          "question": "Which condition attached to the 1867 decision by the English government regarding the restoration of Mysore?",
+          "options": [
+            "The state must be restored exclusively to Mummadi Krishnaraja Wodeyar III's direct heirs and cannot revert to him personally.",
+            "The state must be returned immediately upon the death of any commissioner ruling between 1831 and 1867.",
+            "The restoration is contingent only on the successful completion of modernization reforms initiated by Mark Cubbon.",
+            "The state should remain under British direct control until a new rebellion occurs in the Nagara district."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the specific restriction placed on who could inherit the throne after Mummadi's death.",
+          "explanation": "a: Correctly states the condition that heirs cannot be Mummadi himself.\nb: Incorrect as there is no mention of immediate restoration upon a commissioner's death.\nc: Incorrect because modernization reforms were not the stated condition for restoration.\nd: Incorrect as the rebellion in Nagara led to initial control, not a future condition.",
+          "distractor_reasons": [
+            "",
+            "The text mentions Mummadi died in 1868 but does not state that restoration happens immediately upon any commissioner's death.",
+            "Modernization reforms were administrative outcomes, not the specific condition for the 1867 decision.",
+            "The Nagara rebellion led to initial British control in 1830, not a future condition for restoration."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "The condition was that the state should be resorted only to Mummadi's (Wodeyer III) heirs and not Mummadi himself."
+        },
+        {
+          "id": "q53_403",
+          "question": "Which of the following accurately describes the actions taken by Meadows Taylor as British Resident in Surapura during 1842?",
+          "options": [
+            "He appointed Peddanayaka as Dewan, conducted a land survey to boost revenue, and educated King Venkatappa Nayaka.",
+            "He led a military campaign against the local ruler to enforce immediate colonial control without prior consultation.",
+            "He negotiated a treaty with Nana Saheb to secure British interests in the southern Deccan region.",
+            "He organized a large-scale peasant uprising to challenge the traditional administration of the state."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on Taylor's specific reforms mentioned in the context of his appointment and their immediate impact before the 1857 events.",
+          "explanation": "a: Correct. The text explicitly states Taylor appointed Peddanayaka as Dewan, conducted a land survey increasing revenue, and educated Venkatappa Nayaka.\nb: Incorrect. There is no mention of Taylor leading a military campaign; his role was administrative and reformist.\nc: Incorrect. While Nana Saheb's representatives were present in 1857, Taylor did not negotiate with him; suspicion arose from their presence.\nd: Incorrect. No evidence suggests Taylor organized peasant uprisings; his focus was on state administration and education.",
+          "distractor_reasons": [
+            "",
+            "The text describes Taylor as a reformist focused on administration and education, not military conquest.",
+            "Taylor did not negotiate with Nana Saheb; the British became suspicious only after learning about the representatives' presence in 1857.",
+            "There is no mention of Taylor organizing peasant uprisings; his actions were centered on state reform."
+          ],
+          "source_ref": "Ch 04 · p.14",
+          "quote": "\"Taylor was a reformist. He developed the Surapura princely state. Peddanayaka was appointed as the Dewan of the state. Taylor conducted the land survey of the kingdom... He took measures to educate Venkatappa Nayaka properly.\""
+        },
+        {
+          "id": "q53_404",
+          "question": "Which cultural patronage action by Chamarajendra Wodeyar X is explicitly mentioned alongside his support for Swami Vivekananda?",
+          "options": [
+            "Patronizing Basappa Shastry to compose the Mysore State Anthem",
+            "Establishing the University of Mysore",
+            "Abolishing fees in primary schools",
+            "Encouraging M. Hiriyanna and other musicians"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall which scholar Basappa Shastry was known as (e.g., Abhinava Kalidasa) and what specific work he created under the patronage of Chamarajendra Wodeyar X.",
+          "explanation": "Chamarajendra Wodeyar X sheltered Swami Vivekananda and helped him attend the Parliament of World Religions in Chicago, and patronized Kannada and Sanskrit scholars such as Basappa Shastry (\"Abhinava Kalidasa\"), who composed the Mysore State Anthem Kayo Sri Gowri. Krishnaraja Wodeyar IV encouraged musicians including M. Hiriyanna, Veena Seshanna, Sambayya, Bidaram Krishnappa, Muttaiah Bhagavatar, Vasudevacharya, and T. Chowdaiah, and his administration made Mysore a \"Model State\"—leading Mahatma Gandhi to call him \"Rajarshi\".",
+          "distractor_reasons": [
+            "",
+            "The University of Mysore was started by Krishnaraja Wodeyar IV, not Chamarajendra Wodeyar X.",
+            "Abolishing fees in primary schools was an administrative reform initiated by Krishnaraja Wodeyar IV.",
+            "M. Hiriyanna and other musicians were encouraged by Krishnaraja Wodeyar IV, whereas the question asks about Chamarajendra Wodeyar X."
+          ],
+          "source_ref": "Ch 04 · p.3",
+          "quote": "Basappa shastry was important among them who had written many books and was known as “Abhinava Kalidasa” and has composed the State Anthem of Mysore, Kayo Sri Gowri."
+        }
+      ]
+    },
+    {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-easy-8",
       "title": "Ch17. 1857 Revolt · Easy (8 Qs)",
       "subject": "Social Science",
@@ -11650,6 +12217,294 @@
       "question": "How did the Government of India Act of 1858, the Indian Councils Act of 1861, and the Indian Councils Act of 1909 (Minto-Morley Reforms) progressively alter governance and Indian representation?",
       "answer": "Following the 1857 Sepoy Mutiny, the 1858 Act cancelled the Company's license, brought India under direct Crown rule, replaced the Governor General with a Viceroy, and created the Secretary of State for India assisted by a 15-member Council of India. The 1861 Act introduced the 'Policy of Assertion' by nominating Indians as non-official members to the Viceroy's Council and authorizing the Viceroy to issue emergency ordinances. The 1909 Minto-Morley Reforms expanded the central legislature from 16 to 60 members, increased provincial council members, and introduced elections for legislative members for the first time, though the Act was used to divide and rule India.",
       "source_ref": "Ch 03 · p.11"
+    },
+    {
+      "id": "n361",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who founded the Wodeyar dynasty of Mysore, and where did he come from?",
+      "answer": "Yaduraya, along with his brother Krishnaraya, came to Mysore from Dwaraka in Gujarat, killed the dalvoy Maranayaka of Karugalli, and married the princess of Hadinadu, thereby starting the Wodeyar dynasty.",
+      "source_ref": "Ch 04 · p.1"
+    },
+    {
+      "id": "n362",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which Wodeyar ruler made Srirangapattana his capital and started the Navaratri (Dasara) festival there?",
+      "answer": "Raja Wodeyar (1578–1617) captured Srirangapattana from the representative of Vijayanagara, made it his capital, and started the Navaratri (Dasara) festival of Mysore province in Srirangapatna.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n363",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which treaty ended the First Anglo-Mysore War in 1769?",
+      "answer": "The First Anglo-Mysore War ended with the signing of the Madras Treaty in 1769.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n364",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which treaty ended the Second Anglo-Mysore War in 1784?",
+      "answer": "The Treaty of Mangalore ended the Second Anglo-Mysore War in 1784.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n365",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What does the Marathi word \"Wagh\" mean, and why was Dondiya given this name?",
+      "answer": "\"Wagh\" means tiger in the Marathi language, and Dondiya was called the Wagh because of his bravery.",
+      "source_ref": "Ch 04 · p.10"
+    },
+    {
+      "id": "n366",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Where was Kittur Rani Chennamma initially imprisoned after being captured by the British?",
+      "answer": "After being captured by the British army, Queen Chennamma and others were imprisoned at Bylahongala fort, and she was later shifted to Kusugal prison.",
+      "source_ref": "Ch 04 · p.11"
+    },
+    {
+      "id": "n367",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In which present-day district of Karnataka is Surapura located?",
+      "answer": "Surapura is located in the present-day Yadgir District.",
+      "source_ref": "Ch 04 · p.13"
+    },
+    {
+      "id": "n368",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Why did the Bedas of Halagali rebel against the British in 1857?",
+      "answer": "In 1857, the British banned the possession of weapons without government permission under the Arms Act, and the Halagali Bedas—who kept guns as part of their customs and hunting—rebelled when ordered to surrender their firearms.",
+      "source_ref": "Ch 04 · p.15"
+    },
+    {
+      "id": "n369",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What administrative and irrigation initiatives were introduced by Chikkadevaraja Wodeyar (1673–1704)?",
+      "answer": "Chikkadevaraja Wodeyar started the council of ministers (Athara Kacheri) to aid administration and introduced the postal system. He also built a dam across the river Cauvery along with the Chikka Devaraja and Dodda Devaraja Canals for irrigation.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n370",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What led to the Rule of Commissioners (1831–1881) in Mysore, and who were the two most prominent commissioners?",
+      "answer": "The British placed Mysore under their direct control in 1830 following the rebellion at Nagara in Shivamogga District, beginning the Rule of Commissioners from 1831 to 1881. Among the seven commissioners, Mark Cubbon (who ruled for 27 years) and L.B. Bowring (who ruled for 8 years) were the most important.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n371",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What key institutions and reforms were introduced by Dewans C. Rangacharlu and K. Sheshadri Iyer under Chamarajendra Wodeyar X?",
+      "answer": "C. Rangacharlu established the Mysore Representative Assembly, and during his tenure gold mining in Kolar (1881) and the Bangalore–Mysore railway line (1882) began. K. Sheshadri Iyer started the Mysore civil services examinations, implemented The Mysore Infant Marriages Prevention Regulation in 1894, and initiated the Shimsha Hydro-Electric Power Project.",
+      "source_ref": "Ch 04 · p.3"
+    },
+    {
+      "id": "n372",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Krishnaraja Wodeyar IV advance education and industry in Mysore?",
+      "answer": "He abolished fees in all primary schools, supported girls' education, started the University of Mysore, provided scholarships for students studying abroad, and oversaw the establishment of the Indian Institute of Science at Bangalore in 1909 with Tata's help. Industrially, he established the Iron and Steel Factory, Cement Factory, and Paper mills at Bhadravathi, the Sugar Factory at Mandya, the Sandal oil factory at Mysore, the Soap factory at Bangalore, and the Chemical and Fertilisers factory at Belagola.",
+      "source_ref": "Ch 04 · p.4"
+    },
+    {
+      "id": "n373",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Hyder Ali come to power in Mysore?",
+      "answer": "Following Chikkadevaraja Wodeyar's death in 1704, Mysore faced succession and administrative challenges. Hyder Ali gained prominence through his skill with arms and active military operations, suppressed the Dalvoys, placed Krishnaraja Wodeyar II under house arrest, and assumed power as Nawab Hyder Ali.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n374",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What caused the Second Anglo-Mysore War in 1780?",
+      "answer": "The British broke the Madras Treaty by refusing to assist Hyder Ali when Madhava Rao's Maratha army attacked Srirangapattana. The war was directly triggered when the British attacked and captured Mahe, a French colony under Hyder Ali's control.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n375",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What led to the Fourth Anglo-Mysore War in 1799, and what happened to Mysore afterward?",
+      "answer": "Tippu Sultan's efforts to ally with local rulers, his closeness with the French (including sending an ambassador to France), and his rejection of Lord Wellesley's Subsidiary Alliance sparked the Fourth Anglo-Mysore War in 1799. After the British destroyed Srirangapatna fort and Tippu died fighting in 1799, most of his territories were divided among the British, the Marathas, and the Nizam of Hyderabad, while a small territory was handed over to the Wodeyars as the Mysore Princely State.",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n376",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What was the background of the Amara Sullya rebellion (1835–1837), and who led it?",
+      "answer": "It was primarily a farmers' rebellion arising from political instability in coastal Karnataka and Kodagu after the British dethroned Chikkaveerarajendra of the Haleri dynasty in 1834. Swami Aparampara, Kalyanaswamy, and Puttabasappa organized the uprising while claiming to belong to the Haleri dynasty, and the rebels later marched toward Mangalore, looting the treasury and prison at Bantwal.",
+      "source_ref": "Ch 04 · p.12"
+    },
+    {
+      "id": "n377",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did Hyder Ali and Tippu Sultan modernize both Mysore's military and its economy to resist the British?",
+      "answer": "Knowing traditional weapons were insufficient, they trained Mysore soldiers in modern weaponry and European-style drills, and used missiles in war for the first time in India. To avoid bankruptcy during prolonged wars, they strengthened the economy through trade pacts, placed tobacco and sandalwood under state monopoly, and invited French experts to improve traditional Mysore artifacts for international markets.",
+      "source_ref": "Ch 04 · p.7"
+    },
+    {
+      "id": "n378",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What were the harsh terms imposed on Tippu Sultan by the Treaty of Srirangapatna (1792)?",
+      "answer": "Under the treaty, Tippu Sultan was forced to cede half of his kingdom, pay three crore rupees as a war damage fee, pledge two of his sons as a guarantee for payment, and release all prisoners of war.",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n379",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did Dondiya Wagh build his resistance after 1799, and how did the British finally defeat him?",
+      "answer": "Released from Tippu's prison by the British after the Fourth Anglo-Mysore War, Dondiya Wagh recruited dissatisfied soldiers from Tippu's army and deposed feudatory rulers, capturing the Bidanoor and Shivamogga forts while receiving support from unhappy paleyagars and the French at Mahe. Lord Wellesley enlisted local rulers, pursued Dondiya across the region between the Tungabhadra and Malaprabha rivers, and trapped him between the Maratha and Nizam's armies before attacking near Yapalaperavi and killing him at Konagal.",
+      "source_ref": "Ch 04 · p.10"
+    },
+    {
+      "id": "n380",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "On what grounds did the British interfere in Kittur's succession in 1824, and how did this relate to Dalhousie's later policy?",
+      "answer": "After the deaths of Mallasarja and his son Shivalingarudra Sarja, the British denied the right of adopted children to inherit the throne of Kittur. Although Lord Dalhousie formally introduced the Doctrine of Lapse in 1848, the British applied the same principle to Kittur much earlier without any legal sanctity.",
+      "source_ref": "Ch 04 · p.11"
+    },
+    {
+      "id": "n381",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What guerrilla-style tactics did Sangolli Rayanna use against the British, and how was he captured and executed?",
+      "answer": "Rayanna built an army of five hundred men, held secret meetings at sensitive places, aimed to loot British treasuries and taluk offices, and targeted villagers who assisted the British army. The British encouraged Desais who opposed Rani Chennamma and worked with an Amaldar named Krishnaraya to cunningly capture Rayanna, bring him to Dharwad, and hang him at Nandagadh on 26th January 1831.",
+      "source_ref": "Ch 04 · p.12"
+    },
+    {
+      "id": "n382",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Under what condition did England agree in 1867 to restore Mysore to the Wodeyars, and who oversaw the final handover?",
+      "answer": "In 1867, the government of England decided to return Mysore to the Wodeyar family on the condition that it be restored only to Mummadi Krishnaraja Wodeyar III's heirs and not to Mummadi himself. After Mummadi died in 1868, his successor Chamarajendra Wodeyar X ascended the throne in 1881, with the administration formally handed over during the tenure of the last commissioner, James Gordon.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n383",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What role did Meadows Taylor play in Surapura, and what triggered British suspicion against King Venkatappa Nayaka in 1857?",
+      "answer": "Appointed as British Resident in 1842 amid internal succession disputes, Meadows Taylor acted as a reformist—appointing Peddanayaka as Dewan, conducting a land survey that boosted state revenue, and educating Venkatappa Nayaka before he assumed power in 1853. In 1857, the British learned that representatives of Nana Saheb were present in Surapura, prompting an officer named Campbell to submit a report to the Resident of Hyderabad accusing the king of maladministration.",
+      "source_ref": "Ch 04 · p.14"
+    },
+    {
+      "id": "n384",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch04. Opposition to British Rule in Karnataka and Wodeyars of Mysore",
+      "chapter_slug": "ch04-opposition-to-british-rule-in-karnataka-and-wodeyars-of-mysore",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What cultural and artistic contributions are associated with Chamarajendra Wodeyar X and Krishnaraja Wodeyar IV?",
+      "answer": "Chamarajendra Wodeyar X sheltered Swami Vivekananda and helped him attend the Parliament of World Religions in Chicago, and patronized Kannada and Sanskrit scholars such as Basappa Shastry (\"Abhinava Kalidasa\"), who composed the Mysore State Anthem Kayo Sri Gowri. Krishnaraja Wodeyar IV encouraged musicians including M. Hiriyanna, Veena Seshanna, Sambayya, Bidaram Krishnappa, Muttaiah Bhagavatar, Vasudevacharya, and T. Chowdaiah, and his administration made Mysore a \"Model State\"—leading Mahatma Gandhi to call him \"Rajarshi\".",
+      "source_ref": "Ch 04 · p.3"
     },
     {
       "id": "n1",
