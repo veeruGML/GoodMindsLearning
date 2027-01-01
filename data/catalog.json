@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T07:03:57+00:00",
+  "generated_at": "2027-01-01T07:50:27+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 15,
-    "total_questions": 118,
+    "total_quizzes": 18,
+    "total_questions": 142,
     "blocked_questions": 0,
-    "total_notes": 120
+    "total_notes": 144
   },
   "quizzes": [
     {
@@ -2801,6 +2801,573 @@
           "quote": "Meena got 25 notes in all. Find how many notes of ` 50 and ` 100 she received."
         }
       ]
+    },
+    {
+      "id": "en-mathematics-ch-04-quadratic-equations-easy-24",
+      "title": "Ch 04. QUADRATIC EQUATIONS · Easy (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q24_165",
+          "question": "Which of the following statements accurately describes the standard form of a quadratic equation in x?",
+          "options": [
+            "ax² + bx + c = 0, where a, b, and c are real numbers with a ≠ 0",
+            "ax² + bx + c = 0, where a, b, and c are integers with a > 0",
+            "ax² + bx + c = 0, where a, b, and c are complex numbers with a ≠ 1",
+            "ax² + bx + c = 0, where a, b, and c are rational numbers with a ≥ 0"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the definition involving real numbers and the specific restriction on the coefficient of x².",
+          "explanation": "The standard form of a quadratic equation is ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because coefficients must be real numbers, not restricted to integers, and a cannot equal zero.",
+            "Incorrect because coefficients are defined as real numbers, not complex, and a must be non-zero.",
+            "Incorrect because coefficients are real numbers, not necessarily rational, and a must be strictly greater than zero."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "A quadratic equation in the variable x is an equation of the form ax² + bx + c = 0, where a, b, c are real numbers, a ≠ 0."
+        },
+        {
+          "id": "q24_166",
+          "question": "Which ancient Indian mathematician provided an explicit formula for the quadratic equation ax² + bx = c?",
+          "options": [
+            "Sridharacharya",
+            "Bhaskara II",
+            "Brahmagupta",
+            "Al-Khwarizmi"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the timeline: Brahmagupta lived in the 6th-7th century, while Sridharacharya came later in the 10th-11th century.",
+          "explanation": "Sridharacharya (C.E. 1025) derived the quadratic formula using the method of completing the square, as quoted by Bhaskara II. Earlier, Brahmagupta (C.E. 598–665) gave an explicit formula to solve a quadratic equation of the form ax² + bx = c.",
+          "distractor_reasons": [
+            "Sridharacharya derived the formula using completing the square, but he did not provide the explicit form for ax² + bx = c earlier than Brahmagupta.",
+            "Bhaskara II quoted Sridharacharya's work; he is not credited with the original explicit formula for this specific equation form.",
+            "",
+            "Al-Khwarizmi was an Arab mathematician who studied different types of quadratic equations, but the specific credit for this form goes to Brahmagupta."
+          ],
+          "source_ref": "Ch 04 · p.1",
+          "quote": "\"In fact, Brahmagupta (C.E.598–665) gave an explicit formula to solve a quadratic equation of the form $ax^2 + bx = c$.\""
+        },
+        {
+          "id": "q24_167",
+          "question": "In the standard form of a quadratic equation ax² + bx + c = 0 where a ≠ 0, what is the specific condition that must be satisfied for a real number α to be considered a root?",
+          "options": [
+            "a real number α satisfies the equation by making aα² + bα + c = 0",
+            "a real number α makes the discriminant b² - 4ac equal to zero",
+            "a real number α is a solution to the factored form of the polynomial",
+            "a real number α results in a negative value for the expression aα² + bα + c"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the definition given at the very beginning of the chapter regarding the relationship between the polynomial and its equation.",
+          "explanation": "A real number α is called a root of the quadratic equation ax² + bx + c = 0 if aα² + bα + c = 0. The zeroes of the quadratic polynomial ax² + bx + c and the roots of the quadratic equation ax² + bx + c = 0 are the same.",
+          "distractor_reasons": [
+            "",
+            "This describes a condition for equal roots (discriminant = 0), not the general definition of any root.",
+            "While related, the roots are found by equating factors to zero; this does not define what it means for α to be a root in the standard form.",
+            "If α is a root, the expression must equal zero, not result in a negative value."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "be a root of the quadratic equation $ax^2 + bx + c = 0$, if $a\\alpha^2 + b\\alpha + c = 0$."
+        },
+        {
+          "id": "q24_168",
+          "question": "What is the maximum number of roots a quadratic equation can have?",
+          "options": [
+            "Three",
+            "Two",
+            "One",
+            "Four"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall that the zeroes of a quadratic polynomial are limited to a specific small number.",
+          "explanation": "The text explicitly states that a quadratic polynomial can have at most two zeroes, which directly implies the equation has at most two roots.",
+          "distractor_reasons": [
+            "Incorrect because a quadratic polynomial cannot have three or more zeroes.",
+            "",
+            "Incorrect because while some equations have one root, others can have two.",
+            "Incorrect because there is no mathematical basis for four roots in this context."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "You have observed, in Chapter 2, that a quadratic polynomial can have at most two zeroes. So, any quadratic equation can have almost two roots."
+        },
+        {
+          "id": "q24_169",
+          "question": "What does the expression b² - 4ac determine about a quadratic equation ax² + bx + c = 0?",
+          "options": [
+            "The nature of its real roots",
+            "The value of the constant term in the equation",
+            "The sum of the coefficients in the equation",
+            "The degree of the polynomial function involved"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that this specific expression is used to check if solutions exist within the set of real numbers.",
+          "explanation": "The text explicitly states that b² - 4ac determines whether the quadratic equation has real roots or not.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the expression does not calculate the constant term c directly.",
+            "Incorrect because the expression is unrelated to the sum of coefficients a + b + c.",
+            "Incorrect because all standard quadratic equations are degree 2, regardless of the discriminant value."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "\"Since b² - 4ac determines whether the quadratic equation ax² + bx + c = 0 has real roots or not, b² - 4ac is called the discriminant of this quadratic equation.\""
+        },
+        {
+          "id": "q24_170",
+          "question": "Which of the following correctly describes the relationship between the discriminant value and the nature of the roots for a quadratic equation?",
+          "options": [
+            "Two distinct real roots when the discriminant is greater than zero",
+            "Two equal real roots when the discriminant is less than zero",
+            "No real roots when the discriminant equals zero",
+            "Two distinct imaginary roots when the discriminant is greater than zero"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the three cases based on whether the discriminant is positive, negative, or zero.",
+          "explanation": "A quadratic equation ax² + bx + c = 0 has: * Two distinct real roots if b² - 4ac > 0. * Two equal real roots (coincident roots) if b² - 4ac = 0. * No real roots if b² - 4ac < 0.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because two equal real roots occur when the discriminant equals zero, not less than zero.",
+            "Incorrect because no real roots occur when the discriminant is less than zero, not equal to zero.",
+            "Incorrect because imaginary roots are associated with a negative discriminant, and distinct roots require a positive value."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "So, a quadratic equation $ax^{2}+bx+c=0$ has (i) two distinct real roots, if $b^{2}-4ac>0$, (ii) two equal real roots, if $b^{2}-4ac=0$, (iii) no real roots, if $b^{2}-4ac<0$."
+        },
+        {
+          "id": "q24_171",
+          "question": "Which of the following statements accurately describes the classification of the equation (x - 2)² + 1 = 2x - 3?",
+          "options": [
+            "It is a linear equation because it simplifies to x² - 6x + 8 = 0.",
+            "It is a quadratic equation because it reduces to the standard form ax² + bx + c = 0.",
+            "It is a cubic equation since expanding the left side results in terms up to degree three.",
+            "It is not a quadratic equation as the highest power of x remains zero after simplification."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Expand the left-hand side first and simplify both sides to see if it matches the standard form ax² + bx + c = 0.",
+          "explanation": "The equation simplifies to x² - 6x + 8 = 0, which fits the definition of a quadratic equation. Option A is incorrect because x² is not linear; option C is wrong because the highest power after simplification is 2, not 3; option D is false because the highest power is clearly 2.",
+          "distractor_reasons": [
+            "Incorrect: The presence of an x² term makes it quadratic, not linear.",
+            "",
+            "Incorrect: After expansion and cancellation, the highest power is 2, not 3.",
+            "Incorrect: The simplified equation clearly contains an x² term."
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "It is of the form ax²+bx+c=0. So, the given equation is a quadratic equation."
+        },
+        {
+          "id": "q24_172",
+          "question": "Which of the following statements accurately describes the nature of the equation x(x + 1) + 8 = (x + 2)(x - 2) after simplification?",
+          "options": [
+            "It is a quadratic equation because it can be written in the form ax² + bx + c = 0 with a ≠ 0.",
+            "It is not a quadratic equation because it simplifies to x + 12 = 0, which lacks an x² term.",
+            "It is a cubic equation that appears to be quadratic but reduces to a linear form after expansion.",
+            "It is a quadratic equation since the highest degree of the variable on both sides before simplification was 2."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Expand both sides and simplify. Notice if the x² terms cancel out completely.",
+          "explanation": "a: Incorrect because the simplified form x + 12 = 0 has no x² term, so a=0. b: Correct as it matches the derivation where x²+x+8=x²-4 leads to x+12=0. c: Incorrect because the equation is not cubic; the x³ terms do not appear in this specific problem. d: Incorrect because having degree 2 before simplification does not guarantee it remains quadratic if that term vanishes.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "Therefore, the given equation is not a quadratic equation."
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-04-quadratic-equations-medium-25",
+      "title": "Ch 04. QUADRATIC EQUATIONS · Medium (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q25_173",
+          "question": "Which statement accurately describes the nature of the equation derived from (x + 2)³ = x³ - 4?",
+          "options": [
+            "It simplifies to a linear equation with one solution.",
+            "It reduces to x² + 2x + 2 = 0, which is a quadratic equation.",
+            "It remains a cubic equation because the original terms were of degree three.",
+            "It cannot be classified as either linear or quadratic."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Expand the left side and cancel the cubic terms to see what form the remaining expression takes.",
+          "explanation": "The correct option is 2 because expanding (x + 2)³ gives x³ + 6x² + 12x + 8, which when equated to x³ - 4 and simplified results in x² + 2x + 2 = 0. Option 3 is incorrect because the cubic terms cancel out during simplification. Option 1 is false as the resulting equation has a degree of 2, not 1. Option 4 is wrong since it clearly fits the form ax² + bx + c = 0.",
+          "distractor_reasons": [
+            "Incorrect because the expansion and simplification process eliminates the x³ terms, leaving only an x² term.",
+            "",
+            "Incorrect because although the original expression contains cubic terms, they cancel out upon solving, resulting in a degree 2 equation.",
+            "Incorrect because the final simplified equation matches the standard form ax² + bx + c = 0 with a non-zero coefficient for x²."
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "Therefore, $(x+2)^3=x^3-4$ can be rewritten as $x^3+6x^2+12x+8=x^3-4$ i.e., $6x^2+12x+12=0$ or, $x^2+2x+2=0$ It is of the form $ax^2+bx+c=0$. So, the given equation is a quadratic equation."
+        },
+        {
+          "id": "q25_174",
+          "question": "What are the roots of the quadratic equation 2x² - 5x + 3 = 0?",
+          "options": [
+            "x = 3/2 and x = 1",
+            "x = 2/3 and x = -1/2",
+            "x = 12 and x = -12.5",
+            "x = sqrt(2/3) and x = sqrt(2/3)"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the method of splitting the middle term to factorize the expression.",
+          "explanation": "a: Correct. b: Incorrect; these are roots of 6x² - x - 2 = 0. c: Incorrect; these are roots of 2x² + x - 300 = 0. d: Incorrect; these are repeated roots of 3x² - 2√6x + 2 = 0.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because these values satisfy a different equation (6x² - x - 2 = 0).",
+            "Incorrect because these values satisfy a different equation (2x² + x - 300 = 0).",
+            "Incorrect because these are repeated roots of a third different equation."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "\"So, the values of x for which 2x^2 - 5x + 3 = 0 are the same for which (2x - 3)(x - 1) = 0\""
+        },
+        {
+          "id": "q25_175",
+          "question": "What are the values of x for which the expression (3x - 2)(2x + 1) equals zero?",
+          "options": [
+            "Two-thirds and negative one-half",
+            "Negative two-thirds and one-half",
+            "Three and negative one",
+            "One-third and two"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that if a product of factors is zero, at least one of the factors must be zero. Set each factor equal to zero and solve for x.",
+          "explanation": "Splitting the middle term gives 6x² + 3x - 4x - 2 = (3x - 2)(2x + 1) = 0. Equating each factor to zero gives the roots x = 2 / 3 and x = -1 / 2.",
+          "distractor_reasons": [
+            "",
+            "This option incorrectly swaps the signs when solving 3x-2=0 and 2x+1=0.",
+            "These values do not satisfy the original equation factors (3x-2) or (2x+1).",
+            "These fractions are incorrect calculations derived from misapplying the factorization steps."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "Therefore, the roots of 6x²-x-2=0 are 2/3 and -1/2."
+        },
+        {
+          "id": "q25_176",
+          "question": "What are the roots of the quadratic equation x² - 3x - 10 = 0 obtained by factorising its middle term?",
+          "options": [
+            "5 and -2",
+            "-5 and 2",
+            "10 and -1",
+            "3 and -10"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Split the middle term -3x into two factors whose product is -10 and sum is -3.",
+          "explanation": "The correct roots are 5 and -2. The other options result from incorrect factorisation or sign errors.",
+          "distractor_reasons": [
+            "",
+            "Incorrect signs; the factors would be (x+5) and (x-2), not matching the equation.",
+            "Incorrect values; these do not satisfy the original equation when substituted.",
+            "Incorrect values; these are not the roots of x² - 3x - 10 = 0."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "So, the roots of the given equation are x = 12 or x = -12.5."
+        },
+        {
+          "id": "q25_177",
+          "question": "What is the nature of the roots for the quadratic equation 2x² - 4x + 3 = 0?",
+          "options": [
+            "Two distinct real roots",
+            "No real roots",
+            "Two equal real roots",
+            "Complex roots"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Calculate the discriminant using b² - 4ac and check its sign.",
+          "explanation": "With a = 2, b = -4, and c = 3, the discriminant is b² - 4ac = (-4)² - 4(2)(3) = 16 - 24 = -8 < 0. Because the discriminant is negative, the equation has no real roots.",
+          "distractor_reasons": [
+            "Incorrect because the calculated discriminant is negative, not positive.",
+            "",
+            "Incorrect because equal roots occur only when the discriminant equals zero.",
+            "Incorrect because standard curriculum questions focus on real or complex distinctions based on the discriminant sign."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "So, the given equation has no real roots."
+        },
+        {
+          "id": "q25_178",
+          "question": "For the quadratic equation 3x² - 2x + 1 / 3 = 0, what is the nature of its roots and what are their values?",
+          "options": [
+            "The equation has two distinct real roots with values 1 / 3 and -1 / 3.",
+            "The equation has two equal real roots, both equal to 1 / 3.",
+            "The equation has no real roots because the discriminant is negative.",
+            "The equation has one real root equal to 2 / 6."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Calculate the discriminant using b² - 4ac where a=3, b=-2, and c=1/3. A result of zero indicates equal roots.",
+          "explanation": "With a = 3, b = -2, and c = 1 / 3, the discriminant is b² - 4ac = (-2)² - 4(3)(1 / 3) = 4 - 4 = 0. Since the discriminant is 0, the equation has two equal real roots, both equal to -b / 2a = 2 / 6 = 1 / 3.",
+          "distractor_reasons": [
+            "Incorrect because a discriminant of zero implies equal roots, not distinct ones.",
+            "",
+            "Incorrect because the calculated discriminant is 0, not negative.",
+            "Incorrect because while one root value is stated correctly, the phrasing implies only one root exists rather than two equal ones."
+          ],
+          "source_ref": "Ch 04 · p.9",
+          "quote": "Hence, the given quadratic equation has two equal real roots. The roots are $\\frac{-b}{2a}$, $\\frac{-b}{2a}$, i.e., $\\frac{2}{6}$, $\\frac{2}{6}$, i.e., $\\frac{1}{3}$, $\\frac{1}{3}$."
+        },
+        {
+          "id": "q25_179",
+          "question": "For which values of k does the quadratic equation 2x² + kx + 3 = 0 have two equal roots?",
+          "options": [
+            "k = ±√6",
+            "k = ±2√6",
+            "k = ±4√6",
+            "k = ±8√6"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the condition for equal roots where the discriminant equals zero.",
+          "explanation": "Setting b² - 4ac = 0 gives k² - 24 = 0, which yields k = ±√24 or ±2√6. The other options result from incorrect arithmetic in solving this equation.",
+          "distractor_reasons": [
+            "This option is incorrect because it omits the factor of 2 required to simplify √24.",
+            "",
+            "This option is incorrect due to an erroneous multiplication by 4 instead of 2 when simplifying the square root.",
+            "This option is incorrect because it multiplies the result by 8, which does not match the mathematical derivation."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "Find the values of k for each of the following quadratic equations, so that they have two equal roots."
+        },
+        {
+          "id": "q25_180",
+          "question": "Which of the following represents the correct quadratic equation for a train traveling 480 km where a speed reduction of 8 km/h results in an additional travel time of 3 hours?",
+          "options": [
+            "x² - 8x + 1280 = 0",
+            "x² + 8x - 1280 = 0",
+            "x² - 8x - 1280 = 0",
+            "x² + 8x + 1280 = 0"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Start with the time difference formula and cross-multiply to eliminate fractions.",
+          "explanation": "Let the uniform speed of the train be x km/h. The difference in travel times gives 480 / (x - 8) - 480 / x = 3, which simplifies to 480(8) = 3x(x - 8), or x² - 8x - 1280 = 0.",
+          "distractor_reasons": [
+            "The constant term should be negative because moving the linear term to the right side results in a subtraction.",
+            "The middle term is negative, not positive, as derived from the expansion of 3x(x-8).",
+            "",
+            "All terms are positive in this option, which contradicts the algebraic simplification."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "A train travels a distance of 480 km at a uniform speed. If the speed had been 8 km/h less, then it would have taken 3 hours more to cover the same distance."
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-04-quadratic-equations-hard-26",
+      "title": "Ch 04. QUADRATIC EQUATIONS · Hard (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q26_181",
+          "question": "When solving the quadratic equation 3x² - 2√6x + 2 = 0 by factorisation, what is the nature of its roots?",
+          "options": [
+            "Two distinct real roots",
+            "No real roots",
+            "One repeated real root",
+            "Complex roots"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "The factorisation results in identical linear factors.",
+          "explanation": "The source explicitly states that the equation yields a repeated root because the factors are identical.",
+          "distractor_reasons": [
+            "Incorrect because the factors are not distinct; they are the same.",
+            "Incorrect because the discriminant is zero, allowing real solutions to exist.",
+            "",
+            "Incorrect because the roots are clearly real numbers derived from the equation."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "Therefore, the roots of $3x^{2}-2\\sqrt{6}x+2=0$ are $\\sqrt{\\frac{2}{3}}, \\sqrt{\\frac{2}{3}}$. This root is repeated twice, one for each repeated factor."
+        },
+        {
+          "id": "q26_182",
+          "question": "When factorising the quadratic equation √2x² + 7x + 5√2 = 0 by splitting the middle term, which pair of factors is used to rewrite 7x?",
+          "options": [
+            "-3x and 10x",
+            "-4x and 11x",
+            "2x and 5x",
+            "x and 6x"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Check which two terms multiply to give the constant part of the middle term relative to the first and last coefficients.",
+          "explanation": "The correct factorisation splits 7x into 2x + 5x, leading to (√2x + 5)(x + √2) = 0.",
+          "distractor_reasons": [
+            "Incorrect because multiplying -3x and 10x gives -30x², not the required constant product.",
+            "Incorrect because multiplying -4x and 11x results in a negative sign that contradicts the original equation's structure.",
+            "",
+            "Incorrect because x · 6x yields only 6x², which does not satisfy the cross-multiplication rule for this specific equation."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "Let us first split the middle term $-5x$ as $-2x - 3x$ [because $(-2x) \\times (-3x) = 6x^2 = (2x^2) \\times 3$]."
+        },
+        {
+          "id": "q26_183",
+          "question": "To ensure that the quadratic equation kx(x - 2) + 6 = 0 possesses two equal roots, what must be the value of k?",
+          "options": [
+            "k = 0",
+            "k = 4",
+            "k = 6",
+            "k = 12"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Expand the equation to standard form ax² + bx + c = 0, ensure a ≠ 0, and apply the condition for equal roots.",
+          "explanation": "Setting the discriminant of kx² - 2kx + 6 = 0 to zero yields k(k-6)=0. Since k=0 would eliminate the x² term, k must be 6.",
+          "distractor_reasons": [
+            "k=0 makes the equation linear (1st degree), not quadratic, so it cannot have two equal roots as defined in the summary.",
+            "Substituting k=4 into the discriminant formula results in a value of 16, which implies distinct real roots, not equal ones.",
+            "",
+            "Substituting k=12 into the discriminant formula results in a value of 96, which implies two distinct real roots."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "Find the values of k for each of the following quadratic equations, so that they have two equal roots. (ii) kx(x - 2) + 6 = 0"
+        },
+        {
+          "id": "q26_184",
+          "question": "In the marble problem where John and Jivanti start with a total of 45 marbles and each loses 5, resulting in a product of 124, what is the correct mathematical representation of Jivanti's remaining marbles?",
+          "options": [
+            "45 - x",
+            "x - 5",
+            "40 - x",
+            "x + 5"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that Jivanti's initial count is the total minus John's (x), and she also lost 5 marbles.",
+          "explanation": "The text explicitly states Jivanti's remaining marbles are calculated as '45 - x - 5' which simplifies to '40 - x'.",
+          "distractor_reasons": [
+            "This represents John's initial count, not Jivanti's.",
+            "This represents John's remaining count after losing marbles.",
+            "",
+            "This implies gaining marbles, which contradicts the problem statement."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "\"The number of marbles left with Jivanti, when she lost 5 marbles = 45 - x - 5\""
+        },
+        {
+          "id": "q26_185",
+          "question": "In the design of a prayer hall with a carpet area of 300 m² where the length is one meter more than twice the breadth, what are the valid dimensions for the breadth and length of the hall?",
+          "options": [
+            "Breadth: 12 m, Length: 25 m",
+            "Breadth: -12.5 m, Length: 25 m",
+            "Breadth: 25 m, Length: 12 m",
+            "Breadth: 10 m, Length: 30 m"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Solve the quadratic equation derived from the area formula and remember that physical dimensions cannot be negative.",
+          "explanation": "Letting the breadth be x m and length be (2x + 1) m leads to 2x² + x - 300 = 0. Factorising gives (x - 12)(2x + 25) = 0, so x = 12 or x = -12.5. Since breadth cannot be negative, the breadth is 12 m and the length is 25 m.",
+          "distractor_reasons": [
+            "",
+            "Breadth cannot be negative in a real-world scenario.",
+            "The length is twice the breadth plus one, so length must exceed breadth.",
+            "10 m and 30 m do not satisfy the condition that length equals 2x + 1."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "Thus, the breadth of the hall is 12 m. Its length = 2x + 1 = 25 m."
+        },
+        {
+          "id": "q26_186",
+          "question": "In the problem where a right triangle's altitude is 7 cm less than its base and the hypotenuse is 13 cm, what are the lengths of the base and the altitude respectively?",
+          "options": [
+            "12 cm and 5 cm",
+            "5 cm and 12 cm",
+            "10 cm and 6 cm",
+            "7 cm and 14 cm"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Set the base as x and altitude as (x-7). Use the Pythagorean theorem with hypotenuse 13 to form a quadratic equation.",
+          "explanation": "The correct lengths are 12 cm for the base and 5 cm for the altitude, derived from solving x² + (x - 7)² = 13² which gives x=12.",
+          "distractor_reasons": [
+            "",
+            "This option swaps the lengths; the base must be the larger value of 12 cm, not 5 cm.",
+            "These values do not satisfy the Pythagorean theorem as 10² + 6² = 136, which is not equal to 13² (169).",
+            "Adding these numbers gives 21 cm, but the base must be 7 cm more than the altitude, not double the sum."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides."
+        },
+        {
+          "id": "q26_187",
+          "question": "In the problem where a pole must be placed on the boundary of a circular park with diametrically opposite gates A and B such that its distance from gate A is 7 meters more than from gate B, what are the calculated distances from gate B and gate A respectively?",
+          "options": [
+            "5 m from B and 12 m from A",
+            "12 m from B and 5 m from A",
+            "7 m from B and 14 m from A",
+            "6 m from B and 13 m from A"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "The distance from gate B is the smaller positive root of the equation x² + 7x - 60 = 0.",
+          "explanation": "a: Correct. Solving x² + 7x - 60 = 0 yields x=5 and x=-12; since distance must be positive, it is 5m from B and (5+7)m=12m from A.\nb: Incorrect. This reverses the calculated distances.\nc: Incorrect. These values do not satisfy the condition that the difference is exactly 7m while summing to the diameter of 13m in a right triangle context.\nd: Incorrect. These values do not satisfy the geometric constraints derived from the Pythagorean theorem.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because it swaps the distances calculated from the quadratic formula.",
+            "Incorrect as these numbers do not satisfy the equation x² + 7x - 60 = 0 derived from the problem conditions.",
+            "Incorrect as neither value satisfies the requirement that the difference between distances is 7m."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "Thus, the pole has to be erected on the boundary of the park at a distance of 5 m from the gate B and 12 m from the gate A."
+        },
+        {
+          "id": "q26_188",
+          "question": "When forming a quadratic equation to check if a real-world scenario has a valid solution, what mathematical condition indicates that no real roots exist?",
+          "options": [
+            "A negative discriminant value",
+            "A zero discriminant value",
+            "A positive discriminant value",
+            "An imaginary coefficient for the variable term"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Think about the result of calculating b² - 4ac when it yields a negative number.",
+          "explanation": "The provided excerpts demonstrate that when the discriminant (b² - 4ac) is negative, the resulting equation has no real roots, confirming the scenario is impossible.",
+          "distractor_reasons": [
+            "",
+            "This indicates exactly one repeated root, not zero roots.",
+            "This indicates two distinct real roots, meaning a solution exists.",
+            "The coefficient of x² is always non-zero in these standard quadratic forms."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "So, the given equation has no real roots."
+        }
+      ]
     }
   ],
   "notes": [
@@ -3379,6 +3946,294 @@
       "question": "Find the zeroes of x² - 2x - 8 and verify the relationship between the zeroes and the coefficients.",
       "answer": "Factoring x² - 2x - 8 = (x - 4)(x + 2) by splitting the middle term gives the zeroes 4 and -2. Their sum is 4 + (-2) = 2 = -(-2) / 1 = -b / a and their product is 4 × (-2) = -8 = (-8) / 1 = c / a, satisfying the quadratic coefficient relationships.",
       "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n145",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the standard form of a quadratic equation in the variable x, and what conditions must its coefficients satisfy?",
+      "answer": "The standard form of a quadratic equation is ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n146",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which ancient Indian mathematician derived the quadratic formula by the method of completing the square, and who earlier gave an explicit formula for ax² + bx = c?",
+      "answer": "Sridharacharya (C.E. 1025) derived the quadratic formula using the method of completing the square, as quoted by Bhaskara II. Earlier, Brahmagupta (C.E. 598–665) gave an explicit formula to solve a quadratic equation of the form ax² + bx = c.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n147",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What does it mean for a real number α to be a root of the quadratic equation ax² + bx + c = 0 (a ≠ 0)?",
+      "answer": "A real number α is called a root of the quadratic equation ax² + bx + c = 0 if aα² + bα + c = 0. The zeroes of the quadratic polynomial ax² + bx + c and the roots of the quadratic equation ax² + bx + c = 0 are the same.",
+      "source_ref": "Ch 04 · p.10"
+    },
+    {
+      "id": "n148",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the maximum number of roots a quadratic equation can have?",
+      "answer": "Any quadratic equation can have at most two roots, because a quadratic polynomial can have at most two zeroes.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n149",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What expression is called the discriminant of the quadratic equation ax² + bx + c = 0, and what does it determine?",
+      "answer": "The expression b² - 4ac is called the discriminant of the quadratic equation ax² + bx + c = 0, and it determines whether the equation has real roots or not.",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n150",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "State the three conditions on the discriminant b² - 4ac that determine the nature of the roots of ax² + bx + c = 0.",
+      "answer": "A quadratic equation ax² + bx + c = 0 has: * Two distinct real roots if b² - 4ac > 0. * Two equal real roots (coincident roots) if b² - 4ac = 0. * No real roots if b² - 4ac < 0.",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n151",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Check whether (x - 2)² + 1 = 2x - 3 is a quadratic equation.",
+      "answer": "Expanding the left-hand side gives x² - 4x + 5 = 2x - 3, which simplifies to x² - 6x + 8 = 0. Since this is of the form ax² + bx + c = 0, it is a quadratic equation.",
+      "source_ref": "Ch 04 · p.4"
+    },
+    {
+      "id": "n152",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Check whether x(x + 1) + 8 = (x + 2)(x - 2) is a quadratic equation.",
+      "answer": "Expanding both sides gives x² + x + 8 = x² - 4, which simplifies to x + 12 = 0. Because this is not of the form ax² + bx + c = 0 (a ≠ 0), it is not a quadratic equation.",
+      "source_ref": "Ch 04 · p.4"
+    },
+    {
+      "id": "n153",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Check whether (x + 2)³ = x³ - 4 is a quadratic equation.",
+      "answer": "Expanding (x + 2)³ gives x³ + 6x² + 12x + 8 = x³ - 4, which simplifies to 6x² + 12x + 12 = 0, or x² + 2x + 2 = 0. Since this is of the form ax² + bx + c = 0, it is a quadratic equation.",
+      "source_ref": "Ch 04 · p.4"
+    },
+    {
+      "id": "n154",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the roots of 2x² - 5x + 3 = 0 by factorisation.",
+      "answer": "Splitting the middle term -5x as -2x - 3x gives 2x² - 2x - 3x + 3 = (2x - 3)(x - 1) = 0. Equating each factor to zero yields the roots x = 3 / 2 and x = 1.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n155",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the roots of 6x² - x - 2 = 0 by factorisation.",
+      "answer": "Splitting the middle term gives 6x² + 3x - 4x - 2 = (3x - 2)(2x + 1) = 0. Equating each factor to zero gives the roots x = 2 / 3 and x = -1 / 2.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n156",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the roots of x² - 3x - 10 = 0 by factorisation.",
+      "answer": "Taking the equation x² - 3x - 10 = 0 and splitting the middle term into linear factors gives x² - 5x + 2x - 10 = (x - 5)(x + 2) = 0. Equating each factor to zero gives the roots x = 5 and x = -2.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n157",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the discriminant of 2x² - 4x + 3 = 0 and state the nature of its roots.",
+      "answer": "With a = 2, b = -4, and c = 3, the discriminant is b² - 4ac = (-4)² - 4(2)(3) = 16 - 24 = -8 < 0. Because the discriminant is negative, the equation has no real roots.",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n158",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the discriminant of 3x² - 2x + 1 / 3 = 0, determine the nature of its roots, and find them if they are real.",
+      "answer": "With a = 3, b = -2, and c = 1 / 3, the discriminant is b² - 4ac = (-2)² - 4(3)(1 / 3) = 4 - 4 = 0. Since the discriminant is 0, the equation has two equal real roots, both equal to -b / 2a = 2 / 6 = 1 / 3.",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n159",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the values of k for which 2x² + kx + 3 = 0 has two equal roots.",
+      "answer": "For 2x² + kx + 3 = 0 to have two equal roots, its discriminant b² - 4ac must equal 0: \\k² - 4(2)(3) = 0 \\implies k² - 24 = 0 \\implies k = ± 2√6\\",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n160",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Represent the following situation as a quadratic equation: A train travels 480 km at a uniform speed; if the speed had been 8 km/h less, it would have taken 3 hours more to cover the same distance.",
+      "answer": "Let the uniform speed of the train be x km/h. The difference in travel times gives 480 / (x - 8) - 480 / x = 3, which simplifies to 480(8) = 3x(x - 8), or x² - 8x - 1280 = 0.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n161",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find the roots of 3x² - 2√6x + 2 = 0 by factorisation.",
+      "answer": "Splitting the middle term as -√6x - √6x gives √3x(√3x - √2) - √2(√3x - √2) = (√3x - √2)(√3x - √2) = 0. This yields a repeated root: √(2 / 3), √(2 / 3).",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n162",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find the roots of √2x² + 7x + 5√2 = 0 by factorisation.",
+      "answer": "For √2x² + 7x + 5√2 = 0, splitting the middle term 7x as 2x + 5x gives √2x(x + √2) + 5(x + √2) = (√2x + 5)(x + √2) = 0. Equating each factor to zero gives the roots x = -5 / (√2) and x = -√2.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n163",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find the value of k so that kx(x - 2) + 6 = 0 has two equal roots.",
+      "answer": "Expanding kx(x - 2) + 6 = 0 gives kx² - 2kx + 6 = 0, where k ≠ 0 for the equation to remain quadratic. Setting the discriminant to 0: \\(-2k)² - 4(k)(6) = 4k² - 24k = 4k(k - 6) = 0\\ Since k ≠ 0, the required value is k = 6.",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n164",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "John and Jivanti together have 45 marbles. Both of them lost 5 marbles each, and the product of the number of marbles they now have is 124. How many marbles did they start with?",
+      "answer": "Letting John's starting marbles be x and Jivanti's be 45 - x yields (x - 5)(40 - x) = 124, which simplifies to x² - 45x + 324 = 0. Factorising gives (x - 9)(x - 36) = 0, so they started with 9 and 36 marbles (either John had 9 and Jivanti had 36, or vice versa).",
+      "source_ref": "Ch 04 · p.3"
+    },
+    {
+      "id": "n165",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A charity trust builds a prayer hall with a carpet area of 300 m² whose length is 1 m more than twice its breadth. Find the length and breadth of the hall.",
+      "answer": "Letting the breadth be x m and length be (2x + 1) m leads to 2x² + x - 300 = 0. Factorising gives (x - 12)(2x + 25) = 0, so x = 12 or x = -12.5. Since breadth cannot be negative, the breadth is 12 m and the length is 25 m.",
+      "source_ref": "Ch 04 · p.7"
+    },
+    {
+      "id": "n166",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
+      "answer": "Letting the base be x cm and the altitude be (x - 7) cm, the Pythagoras theorem gives x² + (x - 7)² = 13², which simplifies to x² - 7x - 60 = 0. Factorising yields (x - 12)(x + 5) = 0, so x = 12 (rejecting -5 as length is positive). Thus, the base is 12 cm and the altitude is 5 cm.",
+      "source_ref": "Ch 04 · p.7"
+    },
+    {
+      "id": "n167",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A pole is to be erected on the boundary of a circular park of diameter 13 m such that the difference of its distances from two diametrically opposite fixed gates A and B is 7 m. Is this possible, and if so, at what distances from the two gates should the pole be erected?",
+      "answer": "Letting the distance from gate B be x m and from gate A be (x + 7) m, since AB is a diameter (\\angle APB = 90^°), the Pythagoras theorem gives x² + 7x - 60 = 0. Its discriminant is 7² - 4(1)(-60) = 289 > 0, so yes, it is possible. Using the quadratic formula gives x = (-7 ± 17) / 2, yielding x = 5 (ignoring x = -12 as distance must be positive), so the pole should be placed 5 m from gate B and 12 m from gate A.",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n168",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 04. QUADRATIC EQUATIONS",
+      "chapter_slug": "ch-04-quadratic-equations",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Is the following situation possible? The sum of the ages of two friends is 20 years, and four years ago, the product of their ages in years was 48.",
+      "answer": "Letting the present ages be x and (20 - x) years, the condition four years ago gives (x - 4)(16 - x) = 48, which simplifies to x² - 20x + 112 = 0. Its discriminant is b² - 4ac = (-20)² - 4(1)(112) = 400 - 448 = -48 < 0. Because the discriminant is negative, there are no real roots, so this situation is not possible.",
+      "source_ref": "Ch 04 · p.5"
     },
     {
       "id": "n121",
