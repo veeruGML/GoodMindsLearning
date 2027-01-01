@@ -488,7 +488,17 @@ function renderSubject(subjectSlug) {
     chMap.get(n.chapter_slug).noteCount += 1;
   });
 
-  const chapters = Array.from(chMap.values());
+  const chapterSortKey = (name) => {
+    const s = String(name || "").trim();
+    const m = s.match(/(?:chapter|ch\.?)\s*(\d+)/i) || s.match(/^(\d+)\b/);
+    return m ? Number(m[1]) : Number.POSITIVE_INFINITY;
+  };
+  const chapters = Array.from(chMap.values()).sort((a, b) => {
+    const na = chapterSortKey(a.name);
+    const nb = chapterSortKey(b.name);
+    if (na !== nb) return na - nb;
+    return String(a.name || "").localeCompare(String(b.name || ""), undefined, { numeric: true, sensitivity: "base" });
+  });
   root.innerHTML = `
     <div class="breadcrumb">
       <a href="#/">${t("backHome")}</a> <span>›</span> <span>${esc(subjName)}</span>
