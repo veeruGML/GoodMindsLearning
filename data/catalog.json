@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T07:50:27+00:00",
+  "generated_at": "2027-01-01T08:43:23+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 18,
-    "total_questions": 142,
+    "total_quizzes": 21,
+    "total_questions": 166,
     "blocked_questions": 0,
-    "total_notes": 144
+    "total_notes": 168
   },
   "quizzes": [
     {
@@ -3368,6 +3368,573 @@
           "quote": "So, the given equation has no real roots."
         }
       ]
+    },
+    {
+      "id": "en-mathematics-ch-05-arithmetic-progressions-easy-27",
+      "title": "Ch 05. Arithmetic Progressions · Easy (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q27_189",
+          "question": "Which of the following best describes an arithmetic progression?",
+          "options": [
+            "A list where each term is found by adding a fixed number to the previous one",
+            "A list where terms increase exponentially without any limit",
+            "A sequence where the difference between consecutive terms keeps changing",
+            "A set of numbers that form a perfect square pattern starting from 1"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Think about what happens when you add the same number repeatedly to a starting value.",
+          "explanation": "An arithmetic progression is defined by adding a constant value (common difference) to each preceding term.",
+          "distractor_reasons": [
+            "",
+            "This describes exponential growth, not an arithmetic sequence where the step size remains constant.",
+            "In an AP, the difference between consecutive terms must always be the same, not changing.",
+            "A perfect square pattern does not follow the rule of adding a fixed number to get the next term."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "Such list of numbers is said to form an Arithmetic Progression ( AP ). So, an arithmetic progression is a list of numbers in which each term is obtained by adding a fixed number to the preceding term except the first term."
+        },
+        {
+          "id": "q27_190",
+          "question": "In an arithmetic progression, what characteristic defines the common difference and which values is it permitted to assume?",
+          "options": [
+            "It is a fixed number added to each preceding term and can be positive, negative, or zero.",
+            "It is a variable number that changes with every term and must always be greater than zero.",
+            "It is the total sum of all terms in the sequence and can only take integer values.",
+            "It is the difference between the first and last term and cannot be equal to zero."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that a fixed number is added to get the next term, and consider examples where terms decrease or stay the same.",
+          "explanation": "The text explicitly states the definition involves adding a fixed number and lists positive, negative, or zero as valid values.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the common difference is fixed, not variable, and can be negative or zero.",
+            "Incorrect because the common difference is the gap between terms, not their sum, and can be non-integers.",
+            "Incorrect because the common difference is defined by consecutive terms, not just first and last, and can be zero."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "This fixed number is called the common difference of the AP. Remember that it can be positive, negative or zero."
+        },
+        {
+          "id": "q27_191",
+          "question": "What is the general form of an arithmetic progression with first term a and common difference d?",
+          "options": [
+            "a, a + d, a + 2d, a + 3d, …",
+            "a, a + d, a + 2d, a + 3d, …, an",
+            "a, a + d, a + 2d, a + 3d, …, an – 1",
+            "a, a + d, a + 2d, a + 3d, …, an + 1"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the sequence that starts with a and adds d repeatedly without specifying a final term.",
+          "explanation": "The general form of an AP is a, a + d, a + 2d, a + 3d, ….",
+          "distractor_reasons": [
+            "",
+            "This option incorrectly includes 'an' as if it were a fixed finite set rather than an infinite continuation.",
+            "This option incorrectly uses 'an – 1' which does not represent the standard general form of an AP.",
+            "This option incorrectly uses 'an + 1' which deviates from the established pattern of adding d to the previous term."
+          ],
+          "source_ref": "Ch 05 · p.4",
+          "quote": "You can see that a, a + d, a + 2d, a + 3d, . . . represents an arithmetic progression where a is the first term and d the common difference. This is called the general form of an AP."
+        },
+        {
+          "id": "q27_192",
+          "question": "Which of the following statements accurately describes the difference between a finite and an infinite Arithmetic Progression?",
+          "options": [
+            "A finite AP has no last term, whereas an infinite AP always ends with a last term.",
+            "A finite AP has a limited number of terms and includes a last term, whereas an infinite AP has no limit on its terms and lacks a last term.",
+            "Both finite and infinite Arithmetic Progressions have a fixed number of terms, with the only difference being the value of the common difference used in each sequence.",
+            "A finite AP is defined by having a specific starting point that never changes, while an infinite AP starts with a variable first term that can change over time."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the definitions provided for sequences with examples (a) to (e) versus (i) to (v).",
+          "explanation": "A finite AP has a last term and a limited number of terms, while an infinite AP does not have a last term or a finite number of terms.",
+          "distractor_reasons": [
+            "This reverses the definitions: a finite AP does have a last term, while an infinite AP does not.",
+            "",
+            "An infinite AP does not have a fixed number of terms.",
+            "Both finite and infinite APs have a fixed first term."
+          ],
+          "source_ref": "Ch 05 · p.4",
+          "quote": "\"Such an AP is called a finite AP. Also note that each of these Arithmetic Progressions (APs) has a last term.\""
+        },
+        {
+          "id": "q27_193",
+          "question": "In an Arithmetic Progression where 'a' represents the first term and 'd' the common difference, what is the formula for the nth term (an) and what is this term specifically referred to as?",
+          "options": [
+            "The sum of all terms in the sequence",
+            "The general term of the AP",
+            "The last term of a finite sequence",
+            "The average value of the progression"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the pattern an = a + (n - 1)d and remember the specific name given to this formula in the text.",
+          "explanation": "The nth term is given by aₙ = a + (n - 1)d, where a is the first term and d is the common difference, and aₙ is also called the general term of the AP.",
+          "distractor_reasons": [
+            "The formula calculates the nth term, not the sum of all terms which requires Sₙ.",
+            "",
+            "While finite APs have a last term, the formula applies to any nth term in both finite and infinite sequences.",
+            "The average value is not calculated using this specific linear formula for the nth position."
+          ],
+          "source_ref": "Ch 05 · p.9",
+          "quote": "So, the nth term an of the AP with first term a and common difference d is given by an = a + (n – 1) d."
+        },
+        {
+          "id": "q27_194",
+          "question": "In the Arithmetic Progression 6, 9, 12, 15, …, what is the value of the common difference?",
+          "options": [
+            "3",
+            "-3",
+            "6",
+            "9"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Subtract the first term from the second term to find the difference.",
+          "explanation": "The first term is a = 6, and the common difference is d = 9 - 6 = 3.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; this would be the difference if the sequence decreased by 3.",
+            "Incorrect; this is the value of the first term, not the difference.",
+            "Incorrect; this is the value of the second term, not the difference."
+          ],
+          "source_ref": "Ch 05 · p.4",
+          "quote": "For instance if the first term a is 6 and the common difference d is 3, then the AP is 6, 9,12, 15, . . ."
+        },
+        {
+          "id": "q27_195",
+          "question": "What is the value of the 10th term in the arithmetic progression starting with 2, 7, 12,...?",
+          "options": [
+            "42",
+            "45",
+            "47",
+            "50"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Identify the first term and the common difference, then apply the formula aₙ = a + (n-1)d.",
+          "explanation": "Using a = 2, d = 7 - 2 = 5, and n = 10 in aₙ = a + (n - 1)d, the 10th term is a₁₀ = 2 + (10 - 1) × 5 = 47.",
+          "distractor_reasons": [
+            "The calculation 2 + (9) * 5 results in 47, not 42.",
+            "This value is incorrect as it does not follow the arithmetic progression pattern.",
+            "",
+            "The result 50 exceeds the calculated term by 3."
+          ],
+          "source_ref": "Ch 05 · p.10",
+          "quote": "So, a10 = 2 + (10 – 1) × 5 = 2 + 45 = 47"
+        },
+        {
+          "id": "q27_196",
+          "question": "In an arithmetic progression where three terms a, b, and c appear in that order, how is the middle term b mathematically related to the outer terms, and what specific name is assigned to this relationship?",
+          "options": [
+            "The middle term equals half the sum of the outer terms and is known as the arithmetic mean.",
+            "The middle term equals the product of the outer terms divided by two and is known as the geometric mean.",
+            "The middle term equals the difference between the first and last terms and is known as the common difference.",
+            "The middle term equals the average of the squares of the outer terms and is known as the quadratic mean."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the formula for the nth term of an AP and look for the specific case where three consecutive terms are involved.",
+          "explanation": "b = (a + c) / 2, and b is called the arithmetic mean of a and c.",
+          "distractor_reasons": [
+            "",
+            "This describes the geometric mean, which applies to sequences with a constant ratio, not a constant difference.",
+            "The common difference is the fixed amount added between terms, not the value of the middle term itself.",
+            "The quadratic mean involves squares and roots, which is unrelated to the linear relationship in an AP."
+          ],
+          "source_ref": "Ch 05 · p.24",
+          "quote": "If a, b, c are in AP, then b = (a + c)/2 and b is called the arithmetic mean of a and c."
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-05-arithmetic-progressions-medium-28",
+      "title": "Ch 05. Arithmetic Progressions · Medium (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q28_197",
+          "question": "In an arithmetic progression where the first term is -7 and the common difference is -2, what are the first four terms?",
+          "options": [
+            "-7, -9, -11, -13",
+            "-7, -5, -3, -1",
+            "-7, 9, 17, 25",
+            "-7, -10, -13, -16"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Start with -7 and subtract 2 repeatedly to find the next terms.",
+          "explanation": "Starting at -7 and adding -2 to each preceding term, the first four terms are -7, -9, -11, -13.",
+          "distractor_reasons": [
+            "",
+            "This option incorrectly adds 2 instead of subtracting it for each term.",
+            "These numbers form an arithmetic progression with a positive difference, not -2.",
+            "This option incorrectly subtracts 3 from the first term instead of 2."
+          ],
+          "source_ref": "Ch 05 · p.5",
+          "quote": "In general, for an AP a1, a2, . . ., an, we have d = ak + 1 – ak"
+        },
+        {
+          "id": "q28_198",
+          "question": "Which of the following statements correctly identifies why a list of numbers does not form an Arithmetic Progression?",
+          "options": [
+            "The difference between consecutive terms changes and is not constant.",
+            "Each term is obtained by adding a fixed positive number to the previous term.",
+            "The sequence continues indefinitely without any pattern in its differences.",
+            "All terms in the list are identical, resulting in a zero common difference."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the definition of an AP from Source [3] regarding the behavior of differences between successive terms.",
+          "explanation": "No, it does not form an AP because the difference between consecutive terms is not constant (1 - 1 = 0, 2 - 1 = 1, 3 - 2 = 1, 5 - 3 = 2).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because a constant positive difference would actually form an AP, not prevent it.",
+            "Incorrect because many non-AP sequences do have patterns; the lack of a fixed difference is the specific criterion for failing to be an AP.",
+            "Incorrect because a zero difference does form a valid AP (a constant sequence), so this condition alone does not disqualify a list."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "Such list of numbers is said to form an Arithmetic Progression ( AP ). So, an arithmetic progression is a list of numbers in which each term is obtained by adding a fixed number to the preceding term"
+        },
+        {
+          "id": "q28_199",
+          "question": "In the arithmetic progression 21, 18, 15,..., which term equals -81?",
+          "options": [
+            "The 30th term",
+            "The 34th term",
+            "The 35th term",
+            "The 36th term"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Use the formula an = a + (n - 1)d with a = 21 and d = -3 to solve for n when an is -81.",
+          "explanation": "Here a = 21 and d = 18 - 21 = -3. Substituting into aₙ = a + (n - 1)d gives -81 = 21 + (n - 1)(-3), so (n - 1)(-3) = -102, which gives n = 35; thus, the 35th term is -81.",
+          "distractor_reasons": [
+            "Incorrect because substituting n=30 into the formula yields 54, not -81.",
+            "Incorrect because substituting n=34 into the formula yields -78, not -81.",
+            "",
+            "Incorrect because substituting n=36 into the formula yields -84, not -81."
+          ],
+          "source_ref": "Ch 05 · p.10",
+          "quote": "Therefore, the 35th term of the given AP is – 81."
+        },
+        {
+          "id": "q28_200",
+          "question": "What is the value of the 11th term from the last in the AP: 10, 7, 4,..., -62?",
+          "options": [
+            "-32",
+            "-42",
+            "-52",
+            "-62"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Consider reversing the order of the sequence to find a new first term and common difference.",
+          "explanation": "Reversing the AP gives a = -62 and d = 3, so the 11th term from the last term is a₁₁ = -62 + (11 - 1) × 3 = -32.",
+          "distractor_reasons": [
+            "",
+            "This value represents the 15th term from the start, not the 11th from the end when reversed.",
+            "This is the result if one incorrectly calculates the position without reversing the sequence order.",
+            "This is simply the last term of the original sequence, not an intermediate term."
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "If we write the given AP in the reverse order, then a = – 62 and d = 3"
+        },
+        {
+          "id": "q28_201",
+          "question": "In a flower bed where the number of rose plants in consecutive rows forms an arithmetic progression with terms 23, 21, 19,..., ending at 5, how many rows are there?",
+          "options": [
+            "There are 9 rows in the flower bed.",
+            "There are 10 rows in the flower bed.",
+            "There are 11 rows in the flower bed.",
+            "There are 8 rows in the flower bed."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Use the formula for the nth term of an arithmetic progression: aₙ = a + (n - 1)d. Identify the first term, common difference, and last term to solve for n.",
+          "explanation": "With a = 23, d = 21 - 23 = -2, and aₙ = 5, solving 5 = 23 + (n - 1)(-2) gives -18 = (n - 1)(-2), so there are 10 rows.",
+          "distractor_reasons": [
+            "Incorrect because solving the equation yields exactly 10 rows, not 9.",
+            "",
+            "Incorrect because the calculated value of n is 10, not 11.",
+            "Incorrect because the calculated value of n is 10, not 8."
+          ],
+          "source_ref": "Ch 05 · p.13",
+          "quote": "So, there are 10 rows in the flower bed."
+        },
+        {
+          "id": "q28_202",
+          "question": "What is the sum of the first 22 terms of the arithmetic progression starting with 8 and having a common difference of -5?",
+          "options": [
+            "-979",
+            "-1000",
+            "-980",
+            "-978"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Use the sum formula Sn = n/2 * (2a + (n-1)d) with a=8, d=-5, and n=22.",
+          "explanation": "The correct calculation yields -979. Option A is incorrect because it matches the exact mathematical result. Options B, C, and D are close distractors but do not match the precise arithmetic sum.",
+          "distractor_reasons": [
+            "",
+            "This option is 21 units higher than the correct answer.",
+            "This option is off by exactly 2 from the calculated value.",
+            "This option is off by exactly 1 from the calculated value."
+          ],
+          "source_ref": "Ch 05 · p.18",
+          "quote": "We know that Sn = [n/2] * (2a + (n-1)d)"
+        },
+        {
+          "id": "q28_203",
+          "question": "What is the calculated sum of the first 1000 positive integers using the standard arithmetic progression formula?",
+          "options": [
+            "500500",
+            "500000",
+            "499500",
+            "501500"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall Gauss's method of pairing the first and last terms to find the average, then multiply by the count.",
+          "explanation": "The correct calculation is (1000/2) * (1 + 1000) = 500 * 1001 = 500500. Option A matches this result exactly.",
+          "distractor_reasons": [
+            "",
+            "This option is incorrect because it omits the addition of 1 to the count in the final multiplication step.",
+            "This option is incorrect as it subtracts one from the multiplier instead of adding the first term to the last.",
+            "This option is incorrect because it adds an extra unit to the product rather than following the standard formula."
+          ],
+          "source_ref": "Ch 05 · p.15",
+          "quote": "He immediately replied that the sum is 5050. ... S = 100 * 101 / 2 = 5050."
+        },
+        {
+          "id": "q28_204",
+          "question": "What is the sum of the first 24 terms of the arithmetic progression defined by aₙ = 3 + 2n?",
+          "options": [
+            "672",
+            "504",
+            "696",
+            "648"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Identify the first term and common difference to apply the sum formula.",
+          "explanation": "The correct option is 672. The other options are incorrect because they result from calculation errors such as using the wrong number of terms or misidentifying the common difference.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; this value results from an arithmetic error in the summation process.",
+            "Incorrect; this value is derived from incorrectly calculating the sum as if n were 25 or using a different formula.",
+            "Incorrect; this value arises from miscalculating the common difference or the number of terms used."
+          ],
+          "source_ref": "Ch 05 · p.19",
+          "quote": "Therefore, S24 = [24/2][2(5) + (24-1)(2)] = [12][10 + 46] = 672"
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-05-arithmetic-progressions-hard-29",
+      "title": "Ch 05. Arithmetic Progressions · Hard (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q29_205",
+          "question": "Of a ₹1000 investment at 8% simple interest, do the annual interest amounts form an Arithmetic Progression, and what is the accumulated interest after exactly 30 years?",
+          "options": [
+            "Yes, they form an AP with a common difference of 80, resulting in a total interest of ₹2400.",
+            "No, they do not form an AP because simple interest remains constant each year.",
+            "Yes, they form an AP but the interest after 30 years is calculated using compound interest principles.",
+            "Yes, they form an AP with a common difference of 80, resulting in a total interest of ₹2320."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Calculate the first year's interest and check if the difference between consecutive years is constant. Then use the formula for the nth term to find the value at n=30.",
+          "explanation": "The annual interests are ₹80, ₹160, ₹240... which have a constant difference of 80, confirming an AP. The 30th term calculation yields exactly ₹2400.",
+          "distractor_reasons": [
+            "",
+            "Simple interest grows by ₹80 each year (₹80, ₹160, ₹240, ...), so the annual interest amounts do form an AP.",
+            "The question specifies simple interest, not compound interest.",
+            "a₃₀ = 80 + (30 - 1) × 80 = 80 + 2320 = ₹2400, not ₹2320 (29 × 80 forgets the 1st year's ₹80)."
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "\"So, the interest at the end of the 1st year = 1000 × 8×1/100 = ` 80... The interest at the end of the 3rd year = ... = ` 240. It is an AP as the difference between the consecutive terms in the list is 80\""
+        },
+        {
+          "id": "q29_206",
+          "question": "In an arithmetic progression where the sum of the first 14 terms is 1050 and the first term is 10, what is the value of the 20th term?",
+          "options": [
+            "200",
+            "190",
+            "210",
+            "180"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Calculate the common difference using the sum formula for 14 terms, then apply it to find the 20th term.",
+          "explanation": "The correct value is 200. Option A is incorrect because it results from an arithmetic error in calculating the common difference. Option B is incorrect as it corresponds to a smaller common difference of 9. Option C is incorrect due to an overestimation of the common difference to 11.",
+          "distractor_reasons": [
+            "",
+            "This option implies a common difference of 9, which does not satisfy the sum condition.",
+            "This option implies a common difference of 11, leading to a sum greater than 1050.",
+            "This option implies a common difference of 8, resulting in a sum less than 1050."
+          ],
+          "source_ref": "Ch 05 · p.18",
+          "quote": "Therefore, a20 = 10 + (20 – 1) × 10 = 200, i.e. 20th term is 200."
+        },
+        {
+          "id": "q29_207",
+          "question": "A TV manufacturer's production increases uniformly, reaching 600 sets in the 3rd year and 700 sets in the 7th year. What is the total production over the first 7 years?",
+          "options": [
+            "4375 sets",
+            "4275 sets",
+            "4175 sets",
+            "4075 sets"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Calculate the common difference using the production figures from the 3rd and 7th year, then apply the sum formula for an arithmetic progression.",
+          "explanation": "Using a + 2d = 600 and a + 6d = 700, subtracting gives 4d = 100, so d = 25. Substituting back yields 1st-year production a = 550 sets. Then 10th-year production a₁₀ = 550 + 9(25) = 775 sets, and total production in the first 7 years is S₇ = (7/2)[2(550) + 6(25)] = (7/2)(1250) = 4375 sets.",
+          "distractor_reasons": [
+            "",
+            "This option is incorrect because it underestimates the total sum by 100 sets, likely due to a calculation error in the common difference or number of terms.",
+            "This option is incorrect as it underestimates the total sum significantly, failing to account for the correct progression starting at 550.",
+            "This option is incorrect because it underestimates the total sum by 175 sets, suggesting a miscalculation in either the initial term or the common difference."
+          ],
+          "source_ref": "Ch 05 · p.20",
+          "quote": "Thus, the total production of TV sets in first 7 years is 4375."
+        },
+        {
+          "id": "q29_208",
+          "question": "For what value of n are the nth terms of the two APs 63, 65, 67, … and 3, 10, 17, … equal?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Substitute the expression for aₙ with 61 and solve the resulting linear equation for n.",
+          "explanation": "\"aₙ = 3 + (n - 1)7\" is the formula for the nth term of the second AP provided in the source.",
+          "distractor_reasons": [
+            "Incorrect because substituting n=10 into the formula yields 68, not 61.",
+            "Incorrect because substituting n=11 into the formula yields 75, not 61.",
+            "Incorrect because substituting n=12 into the formula yields 82, not 61.",
+            ""
+          ],
+          "source_ref": "Ch 05 · p.14",
+          "quote": "For what value of n, are the nth terms of two APs: 63, 65, 67, . . . and 3, 10, 17, . . . equal?"
+        },
+        {
+          "id": "q29_209",
+          "question": "In the arithmetic progression 121, 117, 113,..., what is the index of the first negative term?",
+          "options": [
+            "31st",
+            "32nd",
+            "33rd",
+            "34th"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Use the formula for the nth term and set it less than zero to solve for n.",
+          "explanation": "The correct answer is 32nd. The first three options are incorrect because they represent values of n that do not satisfy the inequality aₙ < 0 derived from the sequence parameters.",
+          "distractor_reasons": [
+            "Setting n=31 yields a positive term (65), so it is not negative.",
+            "",
+            "n=33 produces a more negative value (-11) but occurs after the first negative term.",
+            "n=34 results in -15, occurring later than the initial negative term."
+          ],
+          "source_ref": "Ch 05 · p.23",
+          "quote": "Which term of the AP : 121, 117, 113, . . . , is its first negative term?"
+        },
+        {
+          "id": "q29_210",
+          "question": "In an arithmetic progression where the sum of the first n terms is given by Sn = 4n - n², what is the expression for the nth term (an)?",
+          "options": [
+            "a + (n - 1)d",
+            "5 - 2n",
+            "(a + l)/2",
+            "Sₙ / n"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Calculate S₁ and S₂ to find the first two terms, then use the relationship an = Sn - S(n-1).",
+          "explanation": "The first term is S₁ = 4(1) - 1² = 3, and S₂ = 4(2) - 2² = 4, so the second term is a₂ = S₂ - S₁ = 4 - 3 = 1. Using aₙ = Sₙ - Sₙ₋₁, the nth term is (4n - n²) - [4(n - 1) - (n - 1)²] = 5 - 2n.",
+          "distractor_reasons": [
+            "This is the general formula for any AP but does not apply to this specific case where Sn = 4n - n².",
+            "",
+            "This represents the average of first and last terms, not the specific nth term formula derived from Sn.",
+            "This calculates the average value per term, which is different from the actual nth term."
+          ],
+          "source_ref": "Ch 05 · p.21",
+          "quote": "If the sum of the first n terms of an AP is 4n – n2, what is the first term (that is S1)?"
+        },
+        {
+          "id": "q29_211",
+          "question": "A ladder has rungs placed 25 cm apart, decreasing uniformly in length from 45 cm at the bottom to 25 cm at the top. If the top and bottom rungs are 2.5 m apart, what is the total length of wood required for all the rungs?",
+          "options": [
+            "385 cm",
+            "395 cm",
+            "405 cm",
+            "415 cm"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Convert the height to centimeters and determine the number of rungs using the formula (distance / spacing) + 1 before calculating the sum.",
+          "explanation": "Converting 2.5 m to 250 cm, the number of rungs is n = (250 / 25) + 1 = 11. Using Sₙ = (n/2)(a + l) with a = 45 cm and l = 25 cm, the total length of wood required is S₁₁ = (11/2)(45 + 25) = (11/2) × 70 = 385 cm.",
+          "distractor_reasons": [
+            "",
+            "This option is incorrect because it assumes an extra rung or miscalculates the average length incorrectly.",
+            "This option is incorrect as it fails to properly account for the number of rungs in the arithmetic progression sum formula.",
+            "This option is incorrect due to a calculation error in finding the total count of rungs and their combined length."
+          ],
+          "source_ref": "Ch 05 · p.23",
+          "quote": "\"A ladder has rungs 25 cm apart. The rungs decrease uniformly in length from 45 cm at the bottom to 25 cm at the top. If the top and the bottom rungs are 12 2 m apart, what is the length of the wood required for the rungs?\""
+        },
+        {
+          "id": "q29_212",
+          "question": "In a row of houses numbered consecutively from 1 to 49, which house number x satisfies the condition that the sum of all preceding house numbers equals the sum of all succeeding house numbers?",
+          "options": [
+            "34",
+            "35",
+            "25",
+            "36"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the formula for the sum of the first n natural numbers, Sn = n(n+1)/2. Set the sum up to x-1 equal to the total sum minus the sum up to x.",
+          "explanation": "Option A describes the general condition but lacks the specific derivation required by the problem statement. Option C is a common misconception as the exact middle of 49 (which is 24.5) does not satisfy the sum equality. Option D refers to a different mathematical property unrelated to the summation split.",
+          "distractor_reasons": [
+            "For x = 34, preceding sum is 33×34/2 = 561, while following sum is 1225 - 595 = 630 (unequal).",
+            "",
+            "For x = 25, preceding sum is 24×25/2 = 300, while following sum is 1225 - 325 = 900 (unequal).",
+            "For x = 36, preceding sum is 35×36/2 = 630, while following sum is 1225 - 666 = 559 (unequal)."
+          ],
+          "source_ref": "Ch 05 · p.23",
+          "quote": "The houses of a row are numbered consecutively from 1 to 49. Show that there is a value of x such that the sum of the numbers of the houses preceding the house numbered x is equal to the sum of the numbers of the houses following it."
+        }
+      ]
     }
   ],
   "notes": [
@@ -4234,6 +4801,294 @@
       "question": "Is the following situation possible? The sum of the ages of two friends is 20 years, and four years ago, the product of their ages in years was 48.",
       "answer": "Letting the present ages be x and (20 - x) years, the condition four years ago gives (x - 4)(16 - x) = 48, which simplifies to x² - 20x + 112 = 0. Its discriminant is b² - 4ac = (-20)² - 4(1)(112) = 400 - 448 = -48 < 0. Because the discriminant is negative, there are no real roots, so this situation is not possible.",
       "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n169",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is an Arithmetic Progression (AP)?",
+      "answer": "An arithmetic progression is a list of numbers in which each term is obtained by adding a fixed number to the preceding term, except the first term.",
+      "source_ref": "Ch 05 · p.24"
+    },
+    {
+      "id": "n170",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the common difference of an AP, and what values can it take?",
+      "answer": "The fixed number added to each preceding term to get the next term is called the common difference (d), and it can be positive, negative, or zero.",
+      "source_ref": "Ch 05 · p.4"
+    },
+    {
+      "id": "n171",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Write the general form of an AP with first term a and common difference d.",
+      "answer": "The general form of an AP is a, a + d, a + 2d, a + 3d, ….",
+      "source_ref": "Ch 05 · p.4"
+    },
+    {
+      "id": "n172",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the difference between a finite AP and an infinite AP?",
+      "answer": "A finite AP has only a finite number of terms and has a last term, whereas an infinite AP does not have a finite number of terms and does not have a last term.",
+      "source_ref": "Ch 05 · p.4"
+    },
+    {
+      "id": "n173",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the formula for the nth term (aₙ) of an AP, and what is it also called?",
+      "answer": "The nth term is given by aₙ = a + (n - 1)d, where a is the first term and d is the common difference, and aₙ is also called the general term of the AP.",
+      "source_ref": "Ch 05 · p.9"
+    },
+    {
+      "id": "n174",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "For the AP 6, 9, 12, 15, …, find the first term a and the common difference d.",
+      "answer": "The first term is a = 6, and the common difference is d = 9 - 6 = 3.",
+      "source_ref": "Ch 05 · p.6"
+    },
+    {
+      "id": "n175",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Find the 10th term of the AP 2, 7, 12, ….",
+      "answer": "Using a = 2, d = 7 - 2 = 5, and n = 10 in aₙ = a + (n - 1)d, the 10th term is a₁₀ = 2 + (10 - 1) × 5 = 47.",
+      "source_ref": "Ch 05 · p.10"
+    },
+    {
+      "id": "n176",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "If a, b, c are in AP, how is b expressed in terms of a and c, and what is b called?",
+      "answer": "b = (a + c) / 2, and b is called the arithmetic mean of a and c.",
+      "source_ref": "Ch 05 · p.24"
+    },
+    {
+      "id": "n177",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Write the first four terms of the AP when a = -7 and d = -2.",
+      "answer": "Starting at -7 and adding -2 to each preceding term, the first four terms are -7, -9, -11, -13.",
+      "source_ref": "Ch 05 · p.5"
+    },
+    {
+      "id": "n178",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Does the list of numbers 1, 1, 2, 3, 5, … form an AP? Give a reason.",
+      "answer": "No, it does not form an AP because the difference between consecutive terms is not constant (1 - 1 = 0, 2 - 1 = 1, 3 - 2 = 1, 5 - 3 = 2).",
+      "source_ref": "Ch 05 · p.6"
+    },
+    {
+      "id": "n179",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Which term of the AP 21, 18, 15, … is -81?",
+      "answer": "Here a = 21 and d = 18 - 21 = -3. Substituting into aₙ = a + (n - 1)d gives -81 = 21 + (n - 1)(-3), so (n - 1)(-3) = -102, which gives n = 35; thus, the 35th term is -81.",
+      "source_ref": "Ch 05 · p.10"
+    },
+    {
+      "id": "n180",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the 11th term from the last term of the AP 10, 7, 4, …, -62.",
+      "answer": "Reversing the AP gives a = -62 and d = 3, so the 11th term from the last term is a₁₁ = -62 + (11 - 1) × 3 = -32.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n181",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In a flower bed, there are 23 rose plants in the first row, 21 in the second, 19 in the third, and 5 in the last row. How many rows are there?",
+      "answer": "With a = 23, d = 21 - 23 = -2, and aₙ = 5, solving 5 = 23 + (n - 1)(-2) gives -18 = (n - 1)(-2), so there are 10 rows.",
+      "source_ref": "Ch 05 · p.13"
+    },
+    {
+      "id": "n182",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the sum of the first 22 terms of the AP 8, 3, -2, ….",
+      "answer": "Here a = 8, d = 3 - 8 = -5, and n = 22, so S₂₂ = (22/2)[16 + 21(-5)] = 11(-89) = -979.",
+      "source_ref": "Ch 05 · p.18"
+    },
+    {
+      "id": "n183",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the sum of the first 1000 positive integers.",
+      "answer": "Using Sₙ = (n/2)(a + l) with n = 1000, a = 1, and l = 1000, the sum is S₁₀₀₀ = (1000/2)(1 + 1000) = 500 × 1001 = 500500.",
+      "source_ref": "Ch 05 · p.19"
+    },
+    {
+      "id": "n184",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the sum of the first 24 terms of the list of numbers whose nth term is aₙ = 3 + 2n.",
+      "answer": "The list begins 5, 7, 9, 11, …, which is an AP with a = 5 and d = 2, so S₂₄ = (24/2)[2 × 5 + (24 - 1) × 2] = 12[10 + 46] = 672.",
+      "source_ref": "Ch 05 · p.19"
+    },
+    {
+      "id": "n185",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A sum of ₹1000 is invested at 8% simple interest per year. Do the annual interests form an AP, and what is the interest at the end of 30 years?",
+      "answer": "Yes, the interests at the end of the 1st, 2nd, 3rd, … years are ₹80, ₹160, ₹240, …, which form an AP with a = 80 and d = 80. At the end of 30 years, the interest is a₃₀ = 80 + 29 × 80 = ₹2400.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n186",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "If the sum of the first 14 terms of an AP is 1050 and its first term is 10, find the 20th term.",
+      "answer": "Using S₁₄ = (14/2)[20 + 13d] = 140 + 91d = 1050, we get 91d = 910, so d = 10. Therefore, a₂₀ = 10 + (20 - 1) × 10 = 200.",
+      "source_ref": "Ch 05 · p.18"
+    },
+    {
+      "id": "n187",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A manufacturer of TV sets produced 600 sets in the 3rd year and 700 sets in the 7th year, assuming uniform annual increase. Find the production in the 1st year, the 10th year, and the total production in the first 7 years.",
+      "answer": "Solving a + 2d = 600 and a + 6d = 700 gives d = 25 and a = 550 sets in the 1st year. Production in the 10th year is a₁₀ = 550 + 9 × 25 = 775 sets, and the total production in the first 7 years is S₇ = (7/2)[2 × 550 + (7 - 1) × 25] = (7/2)(1250) = 4375 sets.",
+      "source_ref": "Ch 05 · p.20"
+    },
+    {
+      "id": "n188",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "For what value of n are the nth terms of the two APs 63, 65, 67, … and 3, 10, 17, … equal?",
+      "answer": "For the first AP, aₙ = 63 + (n - 1)(2); for the second AP, aₙ = 3 + (n - 1)(7). Setting them equal gives 61 + 2n = 7n - 4, so 5n = 65 and n = 13.",
+      "source_ref": "Ch 05 · p.14"
+    },
+    {
+      "id": "n189",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Which term of the AP 121, 117, 113, … is its first negative term?",
+      "answer": "Here a = 121 and d = -4; setting aₙ < 0 gives 121 + (n - 1)(-4) < 0, which simplifies to 125 < 4n, or n > 31.25. Hence, the 32nd term is the first negative term.",
+      "source_ref": "Ch 05 · p.14"
+    },
+    {
+      "id": "n190",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "If the sum of the first n terms of an AP is 4n - n², find the first term (S₁), the second term, and the nth term.",
+      "answer": "The first term is S₁ = 4(1) - 1² = 3, and S₂ = 4(2) - 2² = 4, so the second term is a₂ = S₂ - S₁ = 4 - 3 = 1. Using aₙ = Sₙ - Sₙ₋₁, the nth term is (4n - n²) - [4(n - 1) - (n - 1)²] = 5 - 2n.",
+      "source_ref": "Ch 05 · p.9"
+    },
+    {
+      "id": "n191",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "A ladder has rungs 25 cm apart, decreasing uniformly in length from 45 cm at the bottom to 25 cm at the top. If the top and bottom rungs are 2.5 m apart, what is the length of wood required for the rungs?",
+      "answer": "Converting 2.5 m to 250 cm, the number of rungs is n = (250 / 25) + 1 = 11. Using Sₙ = (n/2)(a + l) with a = 45 cm and l = 25 cm, the total length of wood required is S₁₁ = (11/2)(45 + 25) = (11/2) × 70 = 385 cm.",
+      "source_ref": "Ch 05 · p.22"
+    },
+    {
+      "id": "n192",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 05. Arithmetic Progressions",
+      "chapter_slug": "ch-05-arithmetic-progressions",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "The houses of a row are numbered consecutively from 1 to 49. Find the value of x such that the sum of the numbers of the houses preceding house x equals the sum of the numbers of the houses following it.",
+      "answer": "Using Sₓ₋₁ = S₄₉ - Sₓ and Sₙ = n(n + 1) / 2, we get (x - 1)x / 2 = (49 × 50) / 2 - x(x + 1) / 2, which simplifies to 2x² = 2450, or x² = 1225, giving x = 35.",
+      "source_ref": "Ch 05 · p.19"
     },
     {
       "id": "n121",
