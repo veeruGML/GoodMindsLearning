@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T10:33:02+00:00",
+  "generated_at": "2027-01-01T10:57:13+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 30,
-    "total_questions": 238,
+    "total_quizzes": 33,
+    "total_questions": 262,
     "blocked_questions": 0,
-    "total_notes": 240
+    "total_notes": 264
   },
   "quizzes": [
     {
@@ -5636,6 +5636,573 @@
           "quote": "\"Sugarcane juice can be used to prepare molasses which is fermented to give alcohol (ethanol). Some countries now use alcohol as an additive in petrol since it is a cleaner fuel which gives rise to only carbon dioxide and water on burning in sufficient air (oxygen).\""
         }
       ]
+    },
+    {
+      "id": "en-science-ch-05-life-processes-easy-39",
+      "title": "Ch 05. Life Processes · Easy (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q39_285",
+          "question": "Which of the following best describes the collective function of essential life processes in living organisms?",
+          "options": [
+            "They provide energy directly from sunlight to all types of plants.",
+            "They perform maintenance tasks to prevent damage and breakdown even during sleep.",
+            "They ensure visible movement occurs continuously in all living beings.",
+            "They convert external waste products into raw materials for growth."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about what keeps an organism functioning when it is not actively moving or eating.",
+          "explanation": "Life processes are the processes that together perform the maintenance job needed to prevent damage and break-down in living organisms, even when they are asleep or not doing anything particular. Essential life processes include nutrition, respiration, transport of materials within the body, and excretion of waste products.",
+          "distractor_reasons": [
+            "Incorrect because life processes convert external energy into usable forms, they do not provide energy directly from sunlight to all organisms.",
+            "",
+            "Incorrect because visible movement is not a requirement for being alive, as organisms can be asleep yet still live.",
+            "Incorrect because life processes manage waste removal rather than converting waste into raw materials."
+          ],
+          "source_ref": "Ch 05 · p.2",
+          "quote": "The processes which together perform this maintenance job are life processes. Since these maintenance processes are needed to prevent damage and break-down"
+        },
+        {
+          "id": "q39_286",
+          "question": "Which statement accurately describes how autotrophs fulfill their carbon and energy requirements?",
+          "options": [
+            "By consuming complex organic substances directly from their environment.",
+            "By converting carbon dioxide and water into carbohydrates using sunlight and chlorophyll.",
+            "By breaking down stored starch reserves without the need for external raw materials.",
+            "By absorbing nitrogen, phosphorus, and iron directly from the air to build energy."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall that autotrophs use simple inorganic materials like CO2 and water, unlike heterotrophs which eat complex food.",
+          "explanation": "Autotrophs are organisms, such as green plants and some bacteria, that use simple inorganic food materials in the form of carbon dioxide and water. They fulfill their carbon and energy requirements through photosynthesis, converting carbon dioxide and water into carbohydrates in the presence of sunlight and chlorophyll.",
+          "distractor_reasons": [
+            "Incorrect because autotrophs do not consume complex organic substances; they synthesize their own from simple inorganic sources.",
+            "",
+            "Incorrect because while plants store starch, they must first convert external CO2 and water into carbohydrates to generate energy.",
+            "Incorrect because nitrogen, phosphorus, and iron are taken up from soil, not air, and are building blocks rather than direct energy sources."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "Carbon and energy requirements of the autotropic organism are fulfilled by photosynthesis. It is the process by which autotrophs take in substances from the outside and convert them into stored forms of energy. This material is taken in the form of carbon dioxide and water which is converted into carbohydrates in the presence of sunlight and chlorophyll."
+        },
+        {
+          "id": "q39_287",
+          "question": "What form is used by both plants and humans to store unused energy derived from food?",
+          "options": [
+            "Starch in plants and glycogen in humans",
+            "Cellulose in plants and fat in humans",
+            "Protein in plants and starch in humans",
+            "Glycogen in plants and starch in humans"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that plants store energy as starch while humans store it as glycogen.",
+          "explanation": "In plants, carbohydrates that are not used immediately are stored in the form of starch as an internal energy reserve. In humans, some of the energy derived from food is stored in the body in the form of glycogen.",
+          "distractor_reasons": [
+            "",
+            "Cellulose is a structural component in plants, not an energy storage form, and fat is not the specific reserve mentioned for humans in this context.",
+            "Protein is used for growth and repair, not primarily as an internal energy reserve for unused food.",
+            "This reverses the actual forms; glycogen is found in humans, while starch is found in plants."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "The carbohydrates which are not used immediately are stored in the form of starch... A somewhat similar situation is seen in us where some of the energy derived from the food we eat is stored in our body in the form of glycogen."
+        },
+        {
+          "id": "q39_288",
+          "question": "Why do heterotrophic organisms require enzymes in their life processes?",
+          "options": [
+            "To convert stored carbohydrates into energy reserves like glycogen for long-term survival.",
+            "To break down complex substances into simpler ones that can be utilized for body upkeep and growth.",
+            "To facilitate the direct absorption of inorganic nitrates or nitrites from the soil environment.",
+            "To perform photosynthesis by converting carbon dioxide and water into carbohydrates using sunlight."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific role enzymes play as bio-catalysts when dealing with complex food materials.",
+          "explanation": "Enzymes are bio-catalysts used by organisms to break down complex substances into simpler ones before they can be used for the upkeep and growth of the body.",
+          "distractor_reasons": [
+            "Incorrect because converting stored carbohydrates into energy reserves is not the primary function of enzymes in heterotrophs.",
+            "",
+            "Incorrect because taking up inorganic nitrates is a process related to nitrogen fixation, not enzyme function in breaking down food.",
+            "Incorrect because photosynthesis is performed by autotrophs, not heterotrophic organisms."
+          ],
+          "source_ref": "Ch 05 · p.3",
+          "quote": "These complex substances have to be broken down into simpler ones before they can be used for the upkeep and growth of the body. To achieve this, organisms use bio-catalysts called enzymes."
+        },
+        {
+          "id": "q39_289",
+          "question": "What is the initial step of cellular respiration across all organisms, and where does it occur?",
+          "options": [
+            "The breakdown of glucose into pyruvate in the cytoplasm",
+            "The conversion of pyruvate into ethanol in the mitochondria",
+            "The splitting of pyruvate into carbon dioxide and water in the cytoplasm",
+            "The synthesis of ATP from ADP and phosphate in the nucleus"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that glucose is a six-carbon molecule that starts the process, and remember where this initial breakdown happens.",
+          "explanation": "a: Correct. Source [2] explicitly states the first step is breaking down glucose into pyruvate in the cytoplasm.\nb: Incorrect. Converting pyruvate to ethanol occurs later during anaerobic respiration in yeast, not as the first step for all organisms.\nc: Incorrect. Splitting pyruvate happens in aerobic respiration within mitochondria, not as the initial step, and it does not occur in the cytoplasm.\nd: Incorrect. ATP synthesis is a result of respiration, not the initial step, and it occurs in mitochondria, not the nucleus.",
+          "distractor_reasons": [
+            "",
+            "This describes a later stage of anaerobic respiration in yeast, not the universal first step.",
+            "Splitting pyruvate is a subsequent step occurring in mitochondria during aerobic respiration.",
+            "ATP synthesis is an outcome of respiration, and it occurs in mitochondria, not the nucleus."
+          ],
+          "source_ref": "Ch 05 · p.9",
+          "quote": "In all cases, the first step is the breakdown of glucose, a six-carbon molecule, into a three-carbon molecule called pyruvate. This process takes place in the cytoplasm."
+        },
+        {
+          "id": "q39_290",
+          "question": "In human beings, which respiratory pigment located in red blood corpuscles has a very high affinity for oxygen?",
+          "options": [
+            "haemoglobin",
+            "myoglobin",
+            "chlorophyll",
+            "hemocyanin"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific name of the oxygen-carrying protein found in human red blood cells.",
+          "explanation": "The respiratory pigment in human beings is haemoglobin, which has a very high affinity for oxygen. It is present in the red blood corpuscles.",
+          "distractor_reasons": [
+            "",
+            "Myoglobin is an oxygen-binding protein found primarily in muscle tissue, not as the main respiratory pigment in red blood corpuscles.",
+            "Chlorophyll is a green pigment involved in photosynthesis in plants and algae, unrelated to human respiration.",
+            "Hemocyanin is the respiratory pigment used by some arthropods and molluscs, but not by humans."
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "In human beings, the respiratory pigment is haemoglobin which has a very high affinity for oxygen. This pigment is present in the red blood corpuscles."
+        },
+        {
+          "id": "q39_291",
+          "question": "Which of the following structures are NOT part of the human excretory system?",
+          "options": [
+            "The urinary bladder",
+            "The urethra",
+            "The lungs",
+            "The kidneys"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the specific list of organs mentioned in the section on human excretion.",
+          "explanation": "a: Correctly identified as a storage organ for urine. b: Correctly identified as the exit pathway for urine. c: Incorrect because lungs are involved in gas exchange (CO2 removal), not the primary urinary excretory process defined here. d: Correctly identified as the site of urine production.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 05 · p.18",
+          "quote": "The excretory system of human beings includes a pair of kidneys, a pair of ureters, a urinary bladder and a urethra."
+        },
+        {
+          "id": "q39_292",
+          "question": "Which of the following accurately describes the two independently organised conducting tubes in plants?",
+          "options": [
+            "The xylem transports water and minerals from the soil, while the phloem moves photosynthetic products from leaves to other parts.",
+            "The xylem moves photosynthetic products from leaves, while the phloem transports water and minerals from the soil.",
+            "The xylem and phloem both transport water and minerals obtained from the soil using physical forces only.",
+            "The xylem and phloem are responsible for moving energy stores from roots to leaves but not raw materials."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that xylem handles water/minerals from soil, while phloem handles food made in leaves.",
+          "explanation": "The two independently organised conducting tubes in plants are xylem, which moves water and minerals obtained from the soil, and phloem, which transports products of photosynthesis from the leaves to other parts of the plant.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because it reverses the specific substances transported by each tissue.",
+            "Incorrect because it ignores the distinct roles of phloem and claims both use only physical forces.",
+            "Incorrect because it misidentifies the direction of flow and the primary materials moved."
+          ],
+          "source_ref": "Ch 05 · p.16",
+          "quote": "One, the xylem moves water and minerals obtained from the soil. The other, phloem transports products of photosynthesis from the leaves where they are synthesised to other parts of the plant."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-05-life-processes-medium-40",
+      "title": "Ch 05. Life Processes · Medium (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q40_293",
+          "question": "What fundamental limitation of simple diffusion prevents it from meeting the needs of all cells in multi-cellular organisms?",
+          "options": [
+            "Cells are too large to absorb nutrients through their surfaces.",
+            "Specialized tissues prevent direct contact with the external environment.",
+            "The body size and complex design prevent all cells from contacting the environment.",
+            "Oxygen levels drop rapidly in deep tissues without active pumping."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Think about how cell access to resources changes as an organism gets bigger and more organized.",
+          "explanation": "In multi-cellular organisms, all cells may not be in direct contact with the surrounding environment due to increased body size and complex body design, so simple diffusion cannot meet the needs of all cells. Furthermore, because food and oxygen are taken up by specialised tissues at one place in the body, a transportation system is needed to carry them to all other parts.",
+          "distractor_reasons": [
+            "Cell size alone does not stop diffusion; many large single-celled organisms still rely on it.",
+            "Specialized tissues actually facilitate uptake, they do not block contact with the environment.",
+            "",
+            "Active pumping is a solution provided by transport systems, not a limitation of diffusion itself."
+          ],
+          "source_ref": "Ch 05 · p.2",
+          "quote": "In multi-cellular organisms, all the cells may not be in direct contact with the surrounding environment. Thus, simple diffusion will not meet the requirements of all the cells."
+        },
+        {
+          "id": "q40_294",
+          "question": "Which of the following accurately describes the key difference between the nutritive strategy of fungi like bread moulds and that of parasitic organisms such as cuscuta?",
+          "options": [
+            "Fungi absorb nutrients after external digestion, whereas parasites derive nutrition from living hosts without killing them.",
+            "Both fungi and parasites break down food material inside their bodies before absorption.",
+            "Fungi kill their food sources to obtain nutrients, while parasites feed on dead organic matter.",
+            "Parasites break down food externally like fungi, but fungi rely solely on internal digestion."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the two distinct methods mentioned: one involves external breakdown followed by absorption, and the other involves feeding without killing the host.",
+          "explanation": "Fungi such as bread moulds, yeast, and mushrooms break down food material outside the body and then absorb it. In contrast, parasitic organisms like cuscuta (amar-bel), ticks, lice, leeches, and tape-worms derive nutrition from plants or animals without killing them.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because fungi perform external digestion, not internal.",
+            "Incorrect because parasites feed on living hosts, not dead matter, and fungi do not kill their food via external digestion in the parasitic sense.",
+            "Incorrect because fungi rely on external digestion, not internal."
+          ],
+          "source_ref": "Ch 05 · p.6",
+          "quote": "Some organisms break-down the food material outside the body and then absorb it. Examples are fungi like bread moulds, yeast and mushrooms. Some other organisms derive nutrition from plants or animals without killing them."
+        },
+        {
+          "id": "q40_295",
+          "question": "During anaerobic conditions, how does pyruvate metabolism differ between yeast and human muscle cells?",
+          "options": [
+            "Yeast converts pyruvate into ethanol and carbon dioxide, while human muscle cells convert it into lactic acid.",
+            "Both yeast and human muscle cells convert pyruvate into ethanol and carbon dioxide under anaerobic conditions.",
+            "Human muscle cells convert pyruvate into ethanol and carbon dioxide, while yeast converts it into lactic acid.",
+            "Yeast converts pyruvate into lactic acid to cause cramps, while human muscle cells produce ethanol."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific end products mentioned for each organism when oxygen is absent.",
+          "explanation": "In yeast during fermentation (in the absence of oxygen), pyruvate is converted into ethanol and carbon dioxide. When there is a lack of oxygen in human muscle cells during sudden activity, pyruvate is converted into lactic acid (a three-carbon molecule), whose build-up causes muscle cramps.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because human muscle cells do not produce ethanol under anaerobic conditions; they produce lactic acid.",
+            "Incorrect because the options are swapped; yeast produces ethanol, not lactic acid.",
+            "Incorrect because yeast produces ethanol, not lactic acid, and human muscles do not produce ethanol."
+          ],
+          "source_ref": "Ch 05 · p.9",
+          "quote": "Further, the pyruvate may be converted into ethanol and carbon dioxide. This process takes place in yeast during fermentation... Here the pyruvate is converted into lactic acid which is also a three-carbon molecule."
+        },
+        {
+          "id": "q40_296",
+          "question": "Which statement best describes the primary gas exchange activity in plants at night?",
+          "options": [
+            "Oxygen is released as photosynthesis consumes carbon dioxide",
+            "Carbon dioxide is eliminated because photosynthesis does not occur",
+            "Both oxygen and carbon dioxide are exchanged simultaneously in equal amounts",
+            "Plants absorb oxygen from the air to support respiration only"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Think about what happens to photosynthesis when there is no sunlight.",
+          "explanation": "During the day, carbon dioxide generated during respiration is used up for photosynthesis, so there is no CO₂ release and oxygen release is the major event. At night, when no photosynthesis occurs, CO₂ elimination is the major exchange activity going on.",
+          "distractor_reasons": [
+            "Incorrect because oxygen release occurs during the day due to photosynthesis, not at night.",
+            "",
+            "Incorrect because simultaneous exchange in equal amounts does not happen; gas direction depends on the process active.",
+            "Incorrect because while respiration happens, the text specifically highlights CO2 elimination as the major exchange event at night."
+          ],
+          "source_ref": "Ch 05 · p.11",
+          "quote": "At night, when there is no photosynthesis occurring, CO₂ elimination is the major exchange activity going on."
+        },
+        {
+          "id": "q40_297",
+          "question": "Which structural feature of the lungs ensures that there is sufficient time for oxygen to be absorbed and carbon dioxide to be released during the breathing cycle?",
+          "options": [
+            "The presence of balloon-like alveoli with thin walls",
+            "The retention of a residual volume of air in the lungs",
+            "The extension of blood vessels into the alveolar walls",
+            "The separation of oxygen-rich and carbon-dioxide rich streams"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Think about what happens inside the lungs when both inhaling and exhaling occur simultaneously.",
+          "explanation": "a: This describes the surface area for exchange but not the timing mechanism. b: Correct; the text states this residual volume ensures sufficient time for gas exchange. c: This supports the exchange process but does not address the duration of the cycle. d: This refers to heart function, not lung structure.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "During the breathing cycle, when air is taken in and let out, the lungs always contain a residual volume of air so that there is sufficient time for oxygen to be absorbed and for the carbon dioxide to be released."
+        },
+        {
+          "id": "q40_298",
+          "question": "Which statement accurately describes how oxygen and carbon dioxide differ in their transport within human blood?",
+          "options": [
+            "Oxygen is carried by red blood corpuscles while carbon dioxide is mostly transported dissolved in plasma.",
+            "Both gases are primarily transported dissolved in the blood plasma without the aid of specific cells.",
+            "Carbon dioxide is carried exclusively by red blood corpuscles whereas oxygen travels dissolved in the plasma.",
+            "Neither gas is transported effectively; therefore, a pumping organ alone suffices for their delivery."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that haemoglobin in red blood cells handles one gas, while water solubility plays a key role for the other.",
+          "explanation": "Oxygen is carried by the red blood corpuscles. Carbon dioxide is more soluble in water than oxygen and is therefore mostly transported in the dissolved form in our blood plasma.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because oxygen is not primarily transported dissolved; it requires red blood corpuscles.",
+            "Incorrect because carbon dioxide is not carried exclusively by cells but mostly dissolves in plasma.",
+            "Incorrect because both gases are effectively transported via a combination of cellular and dissolved forms."
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "Oxygen is carried by the red blood corpuscles. Carbon dioxide is more soluble in water than oxygen is and hence is mostly transported in the dissolved form in our blood."
+        },
+        {
+          "id": "q40_299",
+          "question": "What are the two primary functions of lymph within the human transport system?",
+          "options": [
+            "Transporting digested and absorbed fats from the intestine and draining excess fluid back into blood vessels",
+            "Delivering oxygen to tissues and removing carbon dioxide from cells",
+            "Carrying glucose for energy and transporting minerals from the soil to roots",
+            "Plugging blood leaks at injury sites and producing hormones for regulation"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that lymph is a colorless fluid derived from plasma but plays a unique role in handling fats and fluid balance.",
+          "explanation": "Lymph carries digested and absorbed fat from the intestine and drains excess fluid from extra-cellular space back into the blood through large lymph vessels that open into larger veins.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because these are functions of red blood cells, not lymph.",
+            "Incorrect because plants absorb minerals from soil via roots; this relates to plant transport, not human lymph.",
+            "Incorrect because platelets plug leaks and hormones are produced by glands, neither is a function of lymph."
+          ],
+          "source_ref": "Ch 05 · p.16",
+          "quote": "Lymph carries digested and absorbed fat from intestine and drains excess fluid from extra cellular space back into the blood."
+        },
+        {
+          "id": "q40_300",
+          "question": "Which of the following is NOT a method plants use for excretion?",
+          "options": [
+            "Storing waste in cellular vacuoles",
+            "Releasing oxygen and carbon dioxide through gas exchange",
+            "Excreting waste substances directly into the surrounding soil",
+            "Filtering nitrogenous wastes using specialized nephrons"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall that plants lack specialized excretory organs found in animals.",
+          "explanation": "a: Correct. Plants store waste in vacuoles as mentioned in the text.\nb: Incorrect. Gas exchange is a valid method for removing gaseous wastes like oxygen and CO₂.\nc: Incorrect. Excreting into soil is explicitly stated as a plant excretion method.\nd: Correct. This option is false because plants do not possess nephrons; those are specialized organs found in animals.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 05 · p.20",
+          "quote": "Plants use completely different strategies for excretion than those of animals."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-05-life-processes-hard-41",
+      "title": "Ch 05. Life Processes · Hard (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q41_301",
+          "question": "Which statement accurately explains why visible movement alone is insufficient to define life and why molecular movement remains critical?",
+          "options": [
+            "Some organisms like plants lack obvious growth movement, yet their internal structures require constant molecular repair against environmental breakdown.",
+            "Only animals exhibit visible movement because plants are fixed in place and cannot move leaves or stems under normal conditions.",
+            "Molecular movement is unnecessary for life since viruses and non-living matter do not show any form of motion at all.",
+            "Visible growth is the primary evidence of life, but it does not apply to single-celled organisms that rely solely on diffusion."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Think about how plants maintain their complex structures over time despite lacking obvious visible growth.",
+          "explanation": "Some living organisms, such as plants, may not show visible growth-related movement at all times, and movements over very small scales (like molecular movements) are invisible to the naked eye. Living organisms have well-organised structures made of tissues, cells, and smaller components that tend to break down over time due to the environment, so they must constantly move molecules to repair and maintain these structures.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because many plants do show visible movement, such as moving leaves, so this is not the defining reason for excluding visible movement as a criterion.",
+            "Incorrect because viruses lack molecular movement and are often debated as non-living, proving that molecular movement IS necessary for life.",
+            "Incorrect because single-celled organisms do exhibit some visible movement, and visible growth is not the sole evidence of life."
+          ],
+          "source_ref": "Ch 05 · p.1",
+          "quote": "Living organisms have well-organised structures made of tissues, cells, and smaller components that tend to break down over time due to the environment, so they must constantly move molecules to repair and maintain these structures."
+        },
+        {
+          "id": "q41_302",
+          "question": "What structural feature distinguishes ventricular walls from atrial walls, and what functional advantage does this provide?",
+          "options": [
+            "Ventricles have thinner walls than atria to reduce pumping effort.",
+            "Ventricles have thicker muscular walls than atria to pump blood out under pressure.",
+            "Atria have thicker walls than ventricles to ensure no backflow occurs during contraction.",
+            "Both atria and ventricles have equally thick walls to facilitate rapid mixing of blood."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that the heart pumps oxygenated blood to organs and deoxygenated blood to lungs without mixing. Which chamber needs more muscle to push blood out?",
+          "explanation": "Ventricles require thicker walls to generate the pressure needed for pumping blood to distant organs and lungs, whereas atria do not need such significant muscular strength.",
+          "distractor_reasons": [
+            "Incorrect because ventricles have thicker, not thinner, walls than atria.",
+            "",
+            "Incorrect because ventricles, not atria, have the thicker walls.",
+            "Incorrect because equal wall thickness would not allow for the necessary pressure differences between pulmonary and systemic circulation."
+          ],
+          "source_ref": "Ch 05 · p.14",
+          "quote": "Since both ventricles have thicker walls than those in Atria they ensure no backflow occurs during contraction"
+        },
+        {
+          "id": "q41_303",
+          "question": "Which factor acts as the primary driving force for water movement through xylem during daylight hours?",
+          "options": [
+            "Root pressure generated by ion uptake",
+            "Transpiration pull created by evaporation",
+            "Osmotic pressure differences in phloem cells",
+            "Active transport of minerals from soil"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Consider the state of stomata during the day and how it affects water vapor loss.",
+          "explanation": "At the roots, cells in contact with the soil actively take up ions, creating a concentration difference that draws water into the root xylem. This ion-driven movement is more important at night, whereas during the day when the stomata are open, transpiration pull becomes the major driving force for water movement in the xylem.",
+          "distractor_reasons": [
+            "Root pressure is explicitly stated to be more important at night, not during the day.",
+            "",
+            "Phloem transports food via translocation, whereas xylem movement relies on physical forces like pressure and pull.",
+            "Mineral uptake initiates root pressure but does not drive the bulk flow of water in xylem during the day."
+          ],
+          "source_ref": "Ch 05 · p.17",
+          "quote": "During the day when the stomata are open, the transpiration pull becomes the major driving force in the movement of water in the xylem."
+        },
+        {
+          "id": "q41_304",
+          "question": "In contrast to the passive physical forces driving water movement in xylem, what specific mechanism enables phloem translocation to move materials both upward and downward?",
+          "options": [
+            "Movement driven solely by gravity pulling sap toward roots",
+            "Active utilization of ATP energy to generate osmotic pressure gradients",
+            "Diffusion facilitated by high concentrations of raw minerals in leaves",
+            "Passive transpiration pull acting uniformly across the entire plant structure"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about how phloem differs from xylem regarding energy requirements and the directionality of transport.",
+          "explanation": "The text explicitly states that unlike xylem's passive forces, phloem translocation utilizes ATP to create pressure differences for bidirectional movement.",
+          "distractor_reasons": [
+            "Incorrect because gravity is not the primary driver; the mechanism relies on osmotic pressure changes.",
+            "",
+            "Incorrect because diffusion alone is insufficient for these distances, requiring an organized transport system.",
+            "Incorrect because transpiration pull primarily affects xylem, not phloem's bidirectional capability."
+          ],
+          "source_ref": "Ch 05 · p.18",
+          "quote": "Material like sucrose is transferred into phloem tissue using energy from ATP. This increases the osmotic pressure of the tissue causing water to move into it."
+        },
+        {
+          "id": "q41_305",
+          "question": "In the process of urine formation within a nephron, what determines the amount of water selectively re-absorbed?",
+          "options": [
+            "the volume of air inhaled by the lungs during breathing",
+            "both the excess water in the body and the amount of dissolved waste to be excreted",
+            "the pressure exerted by the urinary bladder",
+            "the rate of filtration through Bowman's capsule alone"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the sentence describing what the amount of re-absorbed water depends on.",
+          "explanation": "In each nephron, a cluster of very thin-walled blood capillaries filters nitrogenous wastes such as urea or uric acid into Bowman's capsule, which collects the filtrate. As the urine flows along the coiled tube, substances like glucose, amino acids, salts, and a major amount of water are selectively re-absorbed depending on how much excess water is in the body and how much dissolved waste needs to be excreted.",
+          "distractor_reasons": [
+            "Gas exchange in the lungs does not directly govern nephron water re-absorption.",
+            "",
+            "Bladder pressure triggers the urge to urinate, not selective re-absorption in the nephron tubule.",
+            "Selective re-absorption occurs along the tubule based on body water and dissolved waste levels, not Bowman's capsule filtration rate alone."
+          ],
+          "source_ref": "Ch 05 · p.19",
+          "quote": "The amount of water re-absorbed depends on how much excess water there is in the body"
+        },
+        {
+          "id": "q41_306",
+          "question": "Which statement accurately describes the key functional difference between a natural kidney and an artificial kidney during waste removal?",
+          "options": [
+            "A natural kidney reabsorbs most of the initial filtrate, whereas an artificial kidney does not involve any reabsorption process.",
+            "Both kidneys rely on diffusion to move nitrogenous wastes from blood into surrounding fluids without utilizing capillary networks.",
+            "An artificial kidney produces approximately 180 liters of initial filtrate daily, while a natural kidney excretes significantly less volume.",
+            "Natural kidneys filter only one or two liters daily and require external pumps to return purified blood to the patient."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the process of reabsorption in natural kidneys versus the lack thereof in artificial systems.",
+          "explanation": "Option B is incorrect because both systems utilize diffusion for waste removal but differ in structure; Option C is incorrect because the volume produced by a natural kidney is 180L, not the artificial one; Option D is incorrect because natural kidneys excrete only 1-2L due to reabsorption, they do not produce that little initial filtrate.",
+          "distractor_reasons": [
+            "",
+            "Incorrect: Both systems use diffusion for waste removal, but the natural kidney involves selective reabsorption which the artificial one lacks.",
+            "Incorrect: The natural kidney produces about 180L of initial filtrate daily, while the artificial kidney does not produce this volume at all.",
+            "Incorrect: Natural kidneys filter a large volume (approx. 180L) and reabsorb most of it to excrete only a small amount; they do not require external pumps."
+          ],
+          "source_ref": "Ch 05 · p.19",
+          "quote": "This is similar to the function of the kidney, but it is different since there is no re-absorption involved. Normally, in a healthy adult, the initial filtrate in the kidneys is about 180 L daily."
+        },
+        {
+          "id": "q41_307",
+          "question": "Which of the following describes how humans draw air into the alveoli?",
+          "options": [
+            "Lifting the ribs and flattening the diaphragm to expand the chest cavity",
+            "Contracting the heart chambers to push blood directly into the lungs",
+            "Filtering air through mucus in the throat before it reaches the alveoli",
+            "Using cartilage rings in the nostrils to force air into the expanded alveoli"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Think about the physical changes that occur in the chest cavity during inhalation.",
+          "explanation": "When we breathe in, we lift our ribs and flatten our diaphragm, which makes the chest cavity larger. Because of this expansion, air is sucked into the lungs and fills the expanded alveoli.",
+          "distractor_reasons": [
+            "",
+            "The heart pumps blood, not air; it does not draw air into the alveoli.",
+            "Filtering occurs in the nostrils and throat, but this is separate from drawing air into the alveoli.",
+            "Cartilage rings prevent collapse of the air passage but do not actively draw air inward."
+          ],
+          "source_ref": "Ch 05 · p.12",
+          "quote": "When we breathe in, we lift our ribs and flatten our diaphragm, and the chest cavity becomes larger as a result. Because of this, air is sucked into the lungs and fills the expanded alveoli."
+        },
+        {
+          "id": "q41_308",
+          "question": "Why does aerobic respiration yield significantly more energy than anaerobic respiration, and where is the aerobic breakdown of pyruvate localized in eukaryotic cells?",
+          "options": [
+            "Aerobic respiration occurs in the cytoplasm and releases less energy because it lacks oxygen.",
+            "Anaerobic respiration takes place in the mitochondria and produces more energy by fully oxidizing glucose.",
+            "Aerobic respiration breaks down pyruvate in the mitochondria using oxygen to release greater energy compared to anaerobic pathways.",
+            "Respiration occurs exclusively in the cytoplasm regardless of oxygen presence, with energy output depending solely on substrate concentration."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that aerobic processes require oxygen and occur within specific organelles, while anaerobic pathways lack oxygen and happen in a different cellular location.",
+          "explanation": "Option A is incorrect because aerobic respiration occurs in the mitochondria, not the cytoplasm, and releases more energy. Option B is incorrect because anaerobic respiration lacks oxygen and occurs in the cytoplasm, not the mitochondria. Option D is incorrect because respiration locations differ based on oxygen availability (mitochondria vs cytoplasm).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because anaerobic respiration occurs in the cytoplasm and releases less energy than aerobic processes.",
+            "",
+            "Incorrect because respiration takes place in different locations (cytoplasm vs mitochondria) depending on whether oxygen is present."
+          ],
+          "source_ref": "Ch 05 · p.10",
+          "quote": "Since this process takes place in the presence of air (oxygen), it is called aerobic respiration. The release of energy in this aerobic process is a lot greater than in the anaerobic process."
+        }
+      ]
     }
   ],
   "notes": [
@@ -8230,6 +8797,294 @@
       "question": "How is ethanol produced from sugarcane, and why is it used as a petrol additive?",
       "answer": "Sugarcane juice is used to prepare molasses, which is fermented to produce ethanol. Some countries use it as an additive in petrol because it is a cleaner fuel that produces only carbon dioxide and water when burned in sufficient air (oxygen).",
       "source_ref": "Ch 04 · p.20"
+    },
+    {
+      "id": "n265",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are life processes?",
+      "answer": "Life processes are the processes that together perform the maintenance job needed to prevent damage and break-down in living organisms, even when they are asleep or not doing anything particular. Essential life processes include nutrition, respiration, transport of materials within the body, and excretion of waste products.",
+      "source_ref": "Ch 05 · p.2"
+    },
+    {
+      "id": "n266",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are autotrophs, and how do they fulfill their carbon and energy requirements?",
+      "answer": "Autotrophs are organisms, such as green plants and some bacteria, that use simple inorganic food materials in the form of carbon dioxide and water. They fulfill their carbon and energy requirements through photosynthesis, converting carbon dioxide and water into carbohydrates in the presence of sunlight and chlorophyll.",
+      "source_ref": "Ch 05 · p.3"
+    },
+    {
+      "id": "n267",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In what form do plants and humans store unused energy derived from food?",
+      "answer": "In plants, carbohydrates that are not used immediately are stored in the form of starch as an internal energy reserve. In humans, some of the energy derived from food is stored in the body in the form of glycogen.",
+      "source_ref": "Ch 05 · p.3"
+    },
+    {
+      "id": "n268",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are enzymes, and why do heterotrophic organisms need them?",
+      "answer": "Enzymes are bio-catalysts used by organisms to break down complex substances into simpler ones before they can be used for the upkeep and growth of the body.",
+      "source_ref": "Ch 05 · p.3"
+    },
+    {
+      "id": "n269",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the first step in cellular respiration for all organisms, and where does it take place?",
+      "answer": "In all cases, the first step is the breakdown of glucose, a six-carbon molecule, into a three-carbon molecule called pyruvate. This process takes place in the cytoplasm.",
+      "source_ref": "Ch 05 · p.10"
+    },
+    {
+      "id": "n270",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the respiratory pigment in human beings, and where is it located?",
+      "answer": "The respiratory pigment in human beings is haemoglobin, which has a very high affinity for oxygen. It is present in the red blood corpuscles.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n271",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are the main organs of the human excretory system?",
+      "answer": "The excretory system of human beings consists of a pair of kidneys, a pair of ureters, a urinary bladder, and a urethra.",
+      "source_ref": "Ch 05 · p.18"
+    },
+    {
+      "id": "n272",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are the two conducting tissues in plants, and what does each transport?",
+      "answer": "The two independently organised conducting tubes in plants are xylem, which moves water and minerals obtained from the soil, and phloem, which transports products of photosynthesis from the leaves to other parts of the plant.",
+      "source_ref": "Ch 05 · p.17"
+    },
+    {
+      "id": "n273",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why is simple diffusion insufficient to meet the oxygen and food requirements of multi-cellular organisms?",
+      "answer": "In multi-cellular organisms, all cells may not be in direct contact with the surrounding environment due to increased body size and complex body design, so simple diffusion cannot meet the needs of all cells. Furthermore, because food and oxygen are taken up by specialised tissues at one place in the body, a transportation system is needed to carry them to all other parts.",
+      "source_ref": "Ch 05 · p.3"
+    },
+    {
+      "id": "n274",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How does the parasitic nutritive strategy differ from the strategy used by fungi like bread moulds and mushrooms?",
+      "answer": "Fungi such as bread moulds, yeast, and mushrooms break down food material outside the body and then absorb it. In contrast, parasitic organisms like cuscuta (amar-bel), ticks, lice, leeches, and tape-worms derive nutrition from plants or animals without killing them.",
+      "source_ref": "Ch 05 · p.6"
+    },
+    {
+      "id": "n275",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What happens to pyruvate in yeast during fermentation versus in human muscle cells during a lack of oxygen?",
+      "answer": "In yeast during fermentation (in the absence of oxygen), pyruvate is converted into ethanol and carbon dioxide. When there is a lack of oxygen in human muscle cells during sudden activity, pyruvate is converted into lactic acid (a three-carbon molecule), whose build-up causes muscle cramps.",
+      "source_ref": "Ch 05 · p.10"
+    },
+    {
+      "id": "n276",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How does gas exchange in plants differ between day and night?",
+      "answer": "During the day, carbon dioxide generated during respiration is used up for photosynthesis, so there is no CO₂ release and oxygen release is the major event. At night, when no photosynthesis occurs, CO₂ elimination is the major exchange activity going on.",
+      "source_ref": "Ch 05 · p.11"
+    },
+    {
+      "id": "n277",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How are the lungs and alveoli structured to maximise gas exchange in humans?",
+      "answer": "Within the lungs, air passages divide into smaller tubes that terminate in balloon-like alveoli, which provide a surface for gas exchange and have walls containing an extensive network of blood vessels. In addition, the lungs always retain a residual volume of air during the breathing cycle so there is sufficient time for oxygen to be absorbed and carbon dioxide to be released.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n278",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How are oxygen and carbon dioxide transported differently in human blood?",
+      "answer": "Oxygen is carried by the red blood corpuscles. Carbon dioxide is more soluble in water than oxygen and is therefore mostly transported in the dissolved form in our blood plasma.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n279",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the role of lymph in the human transport system?",
+      "answer": "Lymph carries digested and absorbed fat from the intestine and drains excess fluid from extra-cellular space back into the blood through large lymph vessels that open into larger veins.",
+      "source_ref": "Ch 05 · p.16"
+    },
+    {
+      "id": "n280",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are the different methods plants use to get rid of waste products?",
+      "answer": "Plants release oxygen (generated during photosynthesis) and CO₂ through gas exchange, and remove excess water by transpiration. They also store waste products in cellular vacuoles, in leaves that fall off, or as resins and gums (especially in old xylem), and excrete some waste substances into the surrounding soil.",
+      "source_ref": "Ch 05 · p.20"
+    },
+    {
+      "id": "n281",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why is visible movement alone not a sufficient criterion to decide whether something is alive, and why is molecular movement necessary?",
+      "answer": "Some living organisms, such as plants, may not show visible growth-related movement at all times, and movements over very small scales (like molecular movements) are invisible to the naked eye. Living organisms have well-organised structures made of tissues, cells, and smaller components that tend to break down over time due to the environment, so they must constantly move molecules to repair and maintain these structures.",
+      "source_ref": "Ch 05 · p.1"
+    },
+    {
+      "id": "n282",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why does the human heart have separate chambers, and how do the walls of ventricles differ from those of atria?",
+      "answer": "The heart has different chambers to prevent oxygen-rich blood from mixing with blood containing carbon dioxide, ensuring oxygenated blood from the lungs is pumped to body organs while carbon-dioxide-rich blood is sent to the lungs. Both ventricles have thicker muscular walls than the atria so they can pump blood out under pressure to the lungs and body organs, while valves ensure blood does not flow backwards during contraction.",
+      "source_ref": "Ch 05 · p.14"
+    },
+    {
+      "id": "n283",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Compare how water moves through xylem during the day versus at night.",
+      "answer": "At the roots, cells in contact with the soil actively take up ions, creating a concentration difference that draws water into the root xylem. This ion-driven movement is more important at night, whereas during the day when the stomata are open, transpiration pull becomes the major driving force for water movement in the xylem.",
+      "source_ref": "Ch 05 · p.17"
+    },
+    {
+      "id": "n284",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does translocation in phloem differ from water transport in xylem in terms of energy use and direction?",
+      "answer": "Unlike xylem transport, which can largely be explained by simple physical forces, translocation in phloem requires energy from ATP to transfer materials like sucrose into phloem tissue. This increases osmotic pressure, causing water to move in and push materials toward tissues with less pressure, allowing phloem to transport food and amino acids both upward and downward according to the plant's needs.",
+      "source_ref": "Ch 05 · p.18"
+    },
+    {
+      "id": "n285",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does a nephron produce urine, and what determines the amount of water re-absorbed?",
+      "answer": "In each nephron, a cluster of very thin-walled blood capillaries filters nitrogenous wastes such as urea or uric acid into Bowman's capsule, which collects the filtrate. As the urine flows along the coiled tube, substances like glucose, amino acids, salts, and a major amount of water are selectively re-absorbed depending on how much excess water is in the body and how much dissolved waste needs to be excreted.",
+      "source_ref": "Ch 05 · p.19"
+    },
+    {
+      "id": "n286",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does an artificial kidney (hemodialysis) work, and how does its function differ from a natural kidney?",
+      "answer": "An artificial kidney passes the patient's blood through tubes with a semi-permeable lining suspended in dialysing fluid that has the same osmotic pressure as blood but lacks nitrogenous wastes, allowing wastes to diffuse out before purified blood is pumped back. Unlike a natural kidney—which produces about 180 L of initial filtrate daily and reabsorbs most of it to excrete only one or two litres—an artificial kidney involves no re-absorption.",
+      "source_ref": "Ch 05 · p.19"
+    },
+    {
+      "id": "n287",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How do breathing mechanics in humans draw air into the alveoli?",
+      "answer": "When we breathe in, we lift our ribs and flatten our diaphragm, which makes the chest cavity larger. Because of this expansion, air is sucked into the lungs and fills the expanded alveoli.",
+      "source_ref": "Ch 05 · p.12"
+    },
+    {
+      "id": "n288",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 05. Life Processes",
+      "chapter_slug": "ch-05-life-processes",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why is aerobic respiration more advantageous for energy production than anaerobic respiration, and where does the aerobic breakdown of pyruvate occur?",
+      "answer": "Aerobic respiration breaks down three-carbon pyruvate using oxygen in the mitochondria to give three molecules of carbon dioxide and water, releasing a lot more energy than anaerobic respiration. In contrast, anaerobic pathways—such as converting pyruvate to ethanol and carbon dioxide in yeast or to lactic acid in oxygen-deprived muscles—occur without oxygen and release much less energy.",
+      "source_ref": "Ch 05 · p.10"
     },
     {
       "id": "n1",
