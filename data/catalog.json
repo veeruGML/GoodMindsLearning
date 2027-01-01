@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T10:00:02+00:00",
+  "generated_at": "2027-01-01T10:33:02+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 27,
-    "total_questions": 214,
+    "total_quizzes": 30,
+    "total_questions": 238,
     "blocked_questions": 0,
-    "total_notes": 216
+    "total_notes": 240
   },
   "quizzes": [
     {
@@ -5069,6 +5069,573 @@
           "quote": "But it is never used in its pure state. This is because pure iron is very soft and stretches easily when hot."
         }
       ]
+    },
+    {
+      "id": "en-science-ch-04-carbon-and-its-compounds-easy-36",
+      "title": "Ch 04. Carbon and its Compounds · Easy (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q36_261",
+          "question": "What is the atomic number of carbon, and how many valence electrons does it possess?",
+          "options": [
+            "Atomic number 6 with four valence electrons",
+            "Atomic number 4 with six valence electrons",
+            "Atomic number 8 with two valence electrons",
+            "Atomic number 12 with eight valence electrons"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific atomic number mentioned for carbon in the text and its ability to form four bonds.",
+          "explanation": "a: Correct. Source [SOURCE 1] explicitly states 'The atomic number of carbon is 6' and discusses its valency of four implying four valence electrons.\nb: Incorrect. These numbers correspond to different elements, not carbon.\nc: Incorrect. Atomic number 8 refers to oxygen, which has six valence electrons.\nd: Incorrect. Atomic number 12 refers to magnesium, not carbon.",
+          "distractor_reasons": [
+            "",
+            "Incorrect atomic number and valence count for carbon.",
+            "Describes oxygen's properties, not carbon.",
+            "Describes magnesium's properties, not carbon."
+          ],
+          "source_ref": "Ch 04 · p.2",
+          "quote": "The atomic number of carbon is 6."
+        },
+        {
+          "id": "q36_262",
+          "question": "Why are most carbon compounds poor conductors of electricity?",
+          "options": [
+            "Because they contain free-moving ions that carry electric charge.",
+            "Because the electrons are shared between atoms and no charged particles are formed.",
+            "Because they possess high melting points similar to ionic compounds.",
+            "Because the carbon-carbon bonds in these molecules are weak and unstable."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about how electrons behave in covalent bonds compared to ions.",
+          "explanation": "The bonding in carbon compounds involves sharing electrons rather than forming ions, so no charged particles are produced.",
+          "distractor_reasons": [
+            "Incorrect because carbon compounds do not contain free-moving ions; they are non-ionic.",
+            "",
+            "Incorrect because carbon compounds generally have low melting points, not high ones.",
+            "Incorrect because the text states that carbon-carbon bonds are strong and stable."
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "Since the electrons are shared between atoms and no charged particles are formed, such covalent compounds are generally poor conductors of electricity."
+        },
+        {
+          "id": "q36_263",
+          "question": "Which two properties of carbon allow it to form a vast number of compounds?",
+          "options": [
+            "The ability to form four bonds and the capacity to link with other carbon atoms",
+            "The formation of strong ionic bonds and the presence of multiple shells",
+            "The high reactivity with oxygen and the small atomic size only",
+            "The ability to form double bonds exclusively and the large number of valence electrons"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that carbon can bond with four different atoms and also link to itself.",
+          "explanation": "The two properties are catenation (forming bonds with other carbon atoms) and tetravalency (having a valency of four).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because carbon primarily forms covalent bonds, not ionic ones, and does not have multiple shells in its valence configuration relevant here.",
+            "Incorrect because while reactivity and size are mentioned, they do not fully explain the formation of a vast number of compounds compared to tetravalency and catenation.",
+            "Incorrect because carbon can form single, double, and triple bonds, not just double ones, and has four valence electrons, not a large number."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "The two characteristic features seen in carbon, that is, tetravalency and catenation put together give rise to a large number of compounds"
+        },
+        {
+          "id": "q36_264",
+          "question": "How do saturated carbon compounds differ from unsaturated carbon compounds?",
+          "options": [
+            "Saturated compounds contain only single bonds, while unsaturated compounds contain double or triple bonds.",
+            "Unsaturated compounds contain only single bonds, while saturated compounds contain double or triple bonds.",
+            "Both types of compounds contain exclusively double bonds between their carbon atoms.",
+            "Saturated compounds are formed by silicon atoms, whereas unsaturated compounds are formed by carbon atoms."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the bond types associated with each category mentioned in the text regarding carbon's bonding capabilities.",
+          "explanation": "a: Correctly states that saturated compounds have single bonds and unsaturated have double/triple bonds as per Source [3]. b: Incorrect because it reverses the definitions of saturated and unsaturated. c: Incorrect because both types do not exclusively contain double bonds; saturated contains only single bonds. d: Incorrect because silicon does not form stable saturated or unsaturated carbon compounds in this context.",
+          "distractor_reasons": [
+            "",
+            "Incorrectly swaps the bond types for saturated and unsaturated compounds.",
+            "Incorrectly claims both types contain exclusively double bonds, ignoring single bonds.",
+            "Incorrectly attributes these compound types to silicon instead of carbon."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "Compounds of carbon, which are linked by only single bonds between the carbon atoms are called saturated compounds. Compounds of carbon having double or triple bonds between their carbon atoms are called unsaturated compounds."
+        },
+        {
+          "id": "q36_265",
+          "question": "Which of the following correctly pairs a hydrocarbon name with its molecular formula?",
+          "options": [
+            "Methane is C₃H₈",
+            "Ethane is CH₄",
+            "Propane is C₂H₆",
+            "Butane is C₄H₁₀"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall the number of carbon atoms in each name and apply the general pattern for saturated hydrocarbons.",
+          "explanation": "Methane is CH₄, ethane is C₂H₆, and propane is C₃H₈.",
+          "distractor_reasons": [
+            "Methane has only one carbon atom, so its formula is CH₄, not C₃H₈.",
+            "Ethane contains two carbon atoms, resulting in the formula C₂H₆, not CH₄.",
+            "Propane consists of three carbon atoms, giving it the formula C₃H₈, not C₂H₆.",
+            ""
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "Table 4.2 Formulae and structures of saturated compounds of carbon and hydrogen | 4 | Butane | $C_4H_{10}$ |"
+        },
+        {
+          "id": "q36_266",
+          "question": "Which statement accurately describes a homologous series?",
+          "options": [
+            "A group of compounds where the same functional group replaces hydrogen atoms in carbon chains of varying lengths.",
+            "A collection of molecules that differ only by the number of heteroatoms present in their structure.",
+            "A set of organic substances where chemical properties change drastically as the carbon chain length increases.",
+            "A sequence of compounds linked solely by physical similarities without any consistent functional group pattern."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the definition provided in Section 4.2.4 regarding how functional groups relate to hydrogen atoms in a carbon chain.",
+          "explanation": "A homologous series is a series of compounds in which the same functional group substitutes for hydrogen in a carbon chain.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because homologous series are defined by the replacement of hydrogen, not by varying heteroatoms.",
+            "Incorrect because the chemical properties remain similar due to the constant functional group, regardless of chain length.",
+            "Incorrect because a homologous series requires a consistent functional group pattern, not just physical similarities."
+          ],
+          "source_ref": "Ch 04 · p.8",
+          "quote": "Hence, such a series of compounds in which the same functional group substitutes for hydrogen in a carbon chain is called a homologous series."
+        },
+        {
+          "id": "q36_267",
+          "question": "Which of the following best describes vinegar and its primary culinary application?",
+          "options": [
+            "A 5–8% acetic acid solution used as a preservative in pickles",
+            "A strong mineral acid that completely ionizes in water",
+            "An organic compound with a melting point of 290 K used for fuel",
+            "A detergent designed to remove scum from hard water"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific concentration range and the food item mentioned in the text regarding acetic acid solutions.",
+          "explanation": "Vinegar is a 5–8% solution of acetic acid in water, and it is widely used as a preservative in pickles.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because vinegar is a weak carboxylic acid, not a mineral acid that completely ionizes.",
+            "Incorrect because ethanol (alcohol) is the compound used as fuel, not acetic acid or vinegar.",
+            "Incorrect because detergents are sodium salts of sulphonic acids, not solutions of acetic acid."
+          ],
+          "source_ref": "Ch 04 · p.20",
+          "quote": "\"5-8% solution of acetic acid in water is called vinegar and is used widely as a preservative in pickles.\""
+        },
+        {
+          "id": "q36_268",
+          "question": "Which statement accurately describes the two ends of a soap molecule and their respective interactions?",
+          "options": [
+            "A hydrophilic end that interacts with water and a hydrophobic end that interacts with hydrocarbons",
+            "A hydrophobic end that interacts with water and a hydrophilic end that interacts with hydrocarbons",
+            "A polar end that interacts with oil and a non-polar end that interacts with water",
+            "A hydrocarbon tail that repels water and an ionic head that attracts dirt"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the definitions of 'hydrophilic' (water-loving) and 'hydrophobic' (water-fearing) from the text.",
+          "explanation": "A soap molecule has a hydrophilic (ionic) end that interacts with water and a hydrophobic (hydrocarbon) end that interacts with hydrocarbons.",
+          "distractor_reasons": [
+            "",
+            "This option reverses the correct interactions; hydrophobic means water-fearing, not water-attracting.",
+            "The options swap polar/non-polar with oil/water incorrectly; hydrophilic interacts with water, not oil.",
+            "While partially true regarding attraction, it lacks the specific terminology (hydrophilic/hydrophobic) requested by the fact."
+          ],
+          "source_ref": "Ch 04 · p.21",
+          "quote": "one is hydrophilic (that is, it interacts with water), while the other end is hydrophobic (that is, it interacts with hydrocarbons)"
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-04-carbon-and-its-compounds-medium-37",
+      "title": "Ch 04. Carbon and its Compounds · Medium (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q37_269",
+          "question": "Why does a carbon atom fail to form either a C⁴⁻ anion or a C⁴⁺ cation?",
+          "options": [
+            "The nucleus cannot attract ten electrons, and removing four electrons requires excessive energy.",
+            "Carbon has only two valence electrons available for bonding with other atoms.",
+            "The carbon atom lacks the ability to share electrons with neighboring hydrogen molecules.",
+            "Forming ionic bonds is energetically favorable compared to covalent sharing in all elements."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that gaining or losing electrons involves energy changes. Gaining too many electrons creates repulsion issues, while losing many requires high energy input.",
+          "explanation": "Forming a C⁴⁻ anion would require a nucleus with six protons to hold on to ten electrons (four extra electrons), which is difficult. Forming a C⁴⁺ cation would require a large amount of energy to remove four electrons, leaving a carbon cation with six protons holding on to only two electrons.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because carbon has four valence electrons, not two.",
+            "Incorrect because the inability to form ions is due to electron count and energy, not a lack of sharing ability with hydrogen specifically.",
+            "Incorrect because forming ionic bonds for carbon is actually unfavorable due to the high energy cost."
+          ],
+          "source_ref": "Ch 04 · p.3",
+          "quote": "It would be difficult for the nucleus with six protons to hold on to ten electrons... But it would require a large amount of energy to remove four electrons"
+        },
+        {
+          "id": "q37_270",
+          "question": "Which statement correctly describes the structural arrangement and physical properties of diamond compared to graphite?",
+          "options": [
+            "Diamond consists of carbon atoms bonded in a rigid three-dimensional structure, making it the hardest known substance, whereas graphite forms layered hexagonal arrays that are smooth and slippery.",
+            "Both diamond and graphite consist of carbon atoms bonded in identical three-dimensional structures, resulting in them having the same hardness and electrical conductivity.",
+            "Diamond consists of carbon atoms bonded in flat layers with double bonds, making it soft and a good conductor of electricity, while graphite forms a rigid three-dimensional structure that is hard.",
+            "Both diamond and graphite have high melting points and are excellent conductors of electricity due to their strong covalent bonding networks."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific bonding geometry (3D vs layers) and key physical traits (hardness vs conductivity) mentioned for each allotrope.",
+          "explanation": "In diamond, each carbon atom is bonded to four other carbon atoms in a rigid three-dimensional structure, making it the hardest substance known. In graphite, each carbon atom is bonded to three other carbon atoms in the same plane (with one double bond) to form hexagonal arrays arranged in layers, making it smooth, slippery, and a very good conductor of electricity.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because diamond has a 3D structure while graphite has layered structures, and they differ significantly in hardness and conductivity.",
+            "Incorrect because these properties describe graphite, not diamond; diamond is hard and an insulator.",
+            "Incorrect because graphite conducts electricity due to delocalized electrons, and diamond does not."
+          ],
+          "source_ref": "Ch 04 · p.4",
+          "quote": "Diamond is the hardest substance known while graphite is smooth and slippery. Graphite is also a very good conductor of electricity unlike other non-metals that you studied in the previous Chapter."
+        },
+        {
+          "id": "q37_271",
+          "question": "Why was the first identified fullerene named 'fullerene'?",
+          "options": [
+            "It resembles the geodesic dome designed by architect Buckminster Fuller.",
+            "It has a carbon atom count of exactly sixty.",
+            "Its structure is identical to that of diamond.",
+            "It was discovered during the synthesis of synthetic diamonds."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Think about the shape of C-60 and which famous architect designed a similar dome structure.",
+          "explanation": "Fullerenes are a class of carbon allotropes, the first of which was C-60 with carbon atoms arranged in the shape of a football. It was named fullerene because it looked like the geodesic dome designed by US architect Buckminster Fuller.",
+          "distractor_reasons": [
+            "",
+            "The molecule has sixty carbon atoms, but this number alone did not determine its name; the name comes from its visual resemblance to a specific architectural design.",
+            "Fullerenes have a hollow cage structure (soccer ball shape), whereas diamond consists of tightly packed carbon atoms in a rigid crystal lattice.",
+            "The text mentions synthetic diamonds as a separate class of carbon compounds, not the origin or naming context for fullerenes."
+          ],
+          "source_ref": "Ch 04 · p.5",
+          "quote": "Since this looked like the geodesic dome designed by the US architect Buckminster Fuller, the molecule was named fullerene."
+        },
+        {
+          "id": "q37_272",
+          "question": "In a homologous series, how do physical and chemical properties behave as molecular mass increases?",
+          "options": [
+            "Physical properties show a gradation while chemical properties remain similar",
+            "Both physical and chemical properties show a significant gradation",
+            "Physical properties remain constant while chemical properties show a gradation",
+            "Both physical and chemical properties remain constant regardless of mass"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that the functional group dictates chemical behavior, but molecular mass affects boiling points.",
+          "explanation": "In a homologous series, physical properties show a gradation—such as melting and boiling points increasing with increasing molecular mass—while chemical properties remain similar because they are determined solely by the functional group.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because chemical properties remain similar due to the constant functional group.",
+            "Incorrect because physical properties like melting and boiling points increase with molecular mass.",
+            "Incorrect because both types of properties change; physical properties vary while chemical ones stay consistent."
+          ],
+          "source_ref": "Ch 04 · p.9",
+          "quote": "As the molecular mass increases in any homologous series, a gradation in physical properties is seen... But the chemical properties, which are determined solely by the functional group, remain similar in a homologous series."
+        },
+        {
+          "id": "q37_273",
+          "question": "In the homologous series of alkenes, what is the general formula and by which structural unit do successive members differ?",
+          "options": [
+            "CnH2n-1 differing by a -CH3- unit",
+            "CnH2n differing by a -CH2- unit",
+            "CnH2n+2 differing by a -CH2- unit",
+            "CnH2n-2 differing by a -CH3- unit"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the pattern where carbon atoms double and hydrogen follows a specific ratio, noting that adding one carbon adds two hydrogens.",
+          "explanation": "The general formula for alkenes is CₙH₂ₙ (where n = 2, 3, 4…). Successive compounds in a homologous series differ by a -CH₂- unit (14 u).",
+          "distractor_reasons": [
+            "Incorrect because alkenes follow CnH2n, not CnH2n-1, and differ by -CH2-, not -CH3-.",
+            "",
+            "Incorrect because CnH2n+2 is the formula for alkanes, not alkenes.",
+            "Incorrect because alkenes have fewer hydrogens than alkynes, and the unit added is -CH2-, not -CH3-."
+          ],
+          "source_ref": "Ch 04 · p.9",
+          "quote": "The general formula for alkenes can be written as CnH2n ... Do these also differ by a -CH2- unit?"
+        },
+        {
+          "id": "q37_274",
+          "question": "When naming a three-carbon ketone as propanone, which specific modification is made to the base name 'propane'?",
+          "options": [
+            "The final 'e' is replaced by 'i'",
+            "The final 'e' is deleted before adding the suffix",
+            "The prefix 'prop-' is added to 'ketone'",
+            "The suffix '-ane' is changed to '-one'"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the rule about vowels in functional group suffixes and how they interact with the end of the parent alkane name.",
+          "explanation": "Source [1] explicitly states that if the suffix begins with a vowel, the final 'e' of the carbon chain is deleted before adding the suffix.",
+          "distractor_reasons": [
+            "Incorrect because the rule specifies deletion of the 'e', not replacement with 'i'.",
+            "",
+            "Incorrect because prefixes are used for substituents, while ketones use a suffix.",
+            "Incorrect because the suffix '-ane' is part of the alkane name which loses its 'e', not replaced by '-one'."
+          ],
+          "source_ref": "Ch 04 · p.10",
+          "quote": "then the name of the carbon chain is modified by deleting the final ‘e’and adding the appropriate suffix."
+        },
+        {
+          "id": "q37_275",
+          "question": "Which chemical equation correctly represents the substitution reaction of methane with chlorine in sunlight?",
+          "options": [
+            "CH₄ + Cl₂ → CH₃Cl + HCl",
+            "CH₄ + Cl₂ → C + 2H₂ + Cl₂",
+            "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "CH₄ + Cl₂ → CH₄Cl₂"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that in a substitution reaction, one atom replaces another to form new compounds.",
+          "explanation": "a: This is the correct equation showing hydrogen replaced by chlorine. b: This suggests decomposition into elements, not substitution. c: This is a combustion reaction involving oxygen. d: The product formula is chemically incorrect for the first step of this specific reaction.",
+          "distractor_reasons": [
+            "",
+            "This option describes decomposition rather than substitution.",
+            "This represents combustion with oxygen, not chlorination.",
+            "The product formula is chemically incorrect for the initial substitution step."
+          ],
+          "source_ref": "Ch 04 · p.13",
+          "quote": "CH$_4$ + Cl$_2 \\rightarrow$ CH$_3$Cl + HCl (in the presence of sunlight)"
+        },
+        {
+          "id": "q37_276",
+          "question": "Which of the following statements correctly explains why pure ethanoic acid is named 'glacial acetic acid' and describes its acidity relative to mineral acids?",
+          "options": [
+            "Pure ethanoic acid freezes at 290 K, forming ice-like crystals, whereas it is a weak acid unlike completely ionised mineral acids such as HCl.",
+            "Pure ethanoic acid has a high melting point above 300 K and acts as a strong acid that fully ionises in solution like hydrochloric acid.",
+            "Glacial acetic acid remains liquid at room temperature because its molecules are held together by very strong ionic bonds similar to those in salt.",
+            "Ethanoic acid is called glacial acetic acid due to its low boiling point of 391 K and is considered a stronger acid than mineral acids."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific melting point mentioned for pure ethanoic acid and how it behaves in cold climates. Also, remember the difference between carboxylic and mineral acids regarding ionisation.",
+          "explanation": "Pure ethanoic acid has a melting point of 290 K and often freezes during winter in cold climates, giving it the name glacial acetic acid. Unlike mineral acids such as HCl that are completely ionised, carboxylic acids like ethanoic acid are weak acids.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the melting point is 290 K, not above 300 K, and it is a weak acid, not strong.",
+            "Incorrect because glacial acetic acid freezes at 290 K and is held together by intermolecular forces, not ionic bonds.",
+            "Incorrect because the name comes from its freezing point (low melting point), not boiling point, and it is a weak acid."
+          ],
+          "source_ref": "Ch 04 · p.20",
+          "quote": "The melting point of pure ethanoic acid is 290 K and hence it often freezes during winter in cold climates. This gave rise to its name glacial acetic acid."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-04-carbon-and-its-compounds-hard-38",
+      "title": "Ch 04. Carbon and its Compounds · Hard (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q38_277",
+          "question": "Which factor primarily accounts for the exceptional strength and stability of carbon-carbon bonds compared to the weaker, reactive bonds formed by elements with larger atomic sizes?",
+          "options": [
+            "The small atomic size allowing the nucleus to hold shared electron pairs strongly",
+            "The ability to form double or triple bonds exclusively in carbon chains",
+            "The presence of four valencies enabling bonding with multiple different elements simultaneously",
+            "The fact that carbon atoms are linked only by single bonds resulting in saturated compounds"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the relationship between atomic size and the nucleus's ability to attract shared electrons.",
+          "explanation": "Carbon's small size allows its nucleus to hold shared electron pairs strongly. Option B is incorrect because carbon forms strong bonds via single, double, and triple bonds; the strength isn't due to exclusivity. Option C describes tetravalency but not the specific reason for bond strength relative to larger atoms. Option D is incorrect because single-bonded compounds are saturated but this does not explain the superior strength compared to weaker bonds in larger elements.",
+          "distractor_reasons": [
+            "",
+            "Incorrect: Carbon forms strong bonds through single, double, and triple bonds; strength is not due to exclusivity.",
+            "Incorrect: Tetravalency explains bonding capacity, not the specific reason for bond strength relative to larger atoms.",
+            "Incorrect: Single-bonded compounds are saturated but this does not explain why carbon bonds are stronger than those of larger elements."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "One reason for the formation of strong bonds by carbon is its small size. This enables the nucleus to hold on to the shared pairs of electrons strongly."
+        },
+        {
+          "id": "q38_278",
+          "question": "Which scientific achievement in 1828 demonstrated that organic compounds could be synthesized without a 'vital force'?",
+          "options": [
+            "Friedrich Wöhler's synthesis of urea from ammonium cyanate",
+            "The isolation of glucose from sugarcane juice to produce ethanol",
+            "The hydrogenation of vegetable oils using a nickel catalyst",
+            "The ionization of ethanoic acid in water to form vinegar"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific year 1828 and the key scientist mentioned in the text who challenged the theory about living systems.",
+          "explanation": "The text explicitly states that Friedrich Wöhler disproved the vital force theory in 1828 by preparing urea from ammonium cyanate. Option A is correct as it matches this fact exactly.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because sugarcane juice fermentation to ethanol was discussed later in the text and does not relate to disproving the vital force theory.",
+            "Incorrect because hydrogenating vegetable oils is a modern application of addition reactions unrelated to the 1828 discovery.",
+            "Incorrect because the ionization of ethanoic acid describes its acidic properties, not the synthesis of organic compounds."
+          ],
+          "source_ref": "Ch 04 · p.6",
+          "quote": "Friedrich Wöhler disproved this 1828 by preparing urea ammonium cyanate"
+        },
+        {
+          "id": "q38_279",
+          "question": "Which statement accurately describes the fundamental difference between cyclohexane and benzene?",
+          "options": [
+            "Cyclohexane possesses the molecular formula C₆H₁₂ while benzene has the formula C₆H₆, reflecting their saturation levels.",
+            "Both compounds share the same molecular formula but differ in their carbon skeleton arrangements.",
+            "Benzene contains a ring of six carbon atoms bonded only by single bonds, whereas cyclohexane has double bonds between its carbons.",
+            "Cyclohexane is an unsaturated hydrocarbon with one triple bond, while benzene is a saturated hydrocarbon."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that compounds with identical carbon counts can have different hydrogen counts depending on whether they are saturated or unsaturated.",
+          "explanation": "a: Correct. Cyclohexane (C₆H₁₂) is saturated and benzene (C₆H₆) is unsaturated, as stated in the text.",
+          "distractor_reasons": [
+            "",
+            "Incorrect. The text explicitly states they have different molecular formulas (C₆H₁₂ vs C₆H₆), not identical ones.",
+            "Incorrect. Benzene is unsaturated (contains double bonds) and cyclohexane is saturated (contains only single bonds).",
+            "Incorrect. Cyclohexane is saturated, not unsaturated with a triple bond, and benzene is unsaturated, not saturated."
+          ],
+          "source_ref": "Ch 04 · p.7",
+          "quote": "cyclohexane has the formula C₆H₁₂ ... For example, benzene, C₆H₆"
+        },
+        {
+          "id": "q38_280",
+          "question": "In the conversion of ethanol to ethanoic acid, alkaline potassium permanganate and acidified potassium dichromate function as oxidising agents by:",
+          "options": [
+            "Removing hydrogen atoms from the alcohol molecule",
+            "Adding oxygen atoms to the starting material",
+            "Breaking carbon-carbon bonds in the chain",
+            "Neutralizing the acidic protons present"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the definition of an oxidising agent provided in the text regarding its action on the starting material.",
+          "explanation": "\"Alkaline potassium permanganate or acidified potassium dichromate are oxidising alcohols to acids, that is, adding oxygen to the starting material.\"",
+          "distractor_reasons": [
+            "The text states these agents add oxygen, not remove hydrogen.",
+            "",
+            "The reaction does not involve breaking carbon-carbon bonds; it converts an alcohol group to an acid group.",
+            "While they interact with protons, their primary role as oxidising agents in this context is adding oxygen."
+          ],
+          "source_ref": "Ch 04 · p.13",
+          "quote": "\"Alkaline potassium permanganate or acidified potassium dichromate are oxidising alcohols to acids, that is, adding oxygen to the starting material.\""
+        },
+        {
+          "id": "q38_281",
+          "question": "Which statement accurately describes the addition reaction of unsaturated hydrocarbons and its health relevance?",
+          "options": [
+            "Saturated fats are preferred for cooking because they are more stable and less prone to oxidation than their unsaturated counterparts.",
+            "The hydrogenation of vegetable oils using nickel converts them into saturated fats to improve their shelf life and nutritional profile.",
+            "Unsaturated fatty acids found in animal fats are considered healthier than the saturated chains typically present in vegetable oils.",
+            "Catalysts like palladium or nickel are required to remove hydrogen from unsaturated hydrocarbons to create more reactive saturated compounds for food preservation."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that adding hydrogen makes molecules saturated and use this process with vegetable oils. Consider the health difference between animal fats (saturated) and vegetable oils (unsaturated).",
+          "explanation": "Unsaturated hydrocarbons add hydrogen in the presence of catalysts such as palladium or nickel to form saturated hydrocarbons, a process commonly used in the hydrogenation of vegetable oils with a nickel catalyst. Vegetable oils generally have long unsaturated carbon chains, whereas animal fats contain saturated fatty acids, which are said to be harmful for health.",
+          "distractor_reasons": [
+            "Incorrect because saturated fats are generally considered less healthy and more prone to oxidation issues over time compared to unsaturated fats, not preferred for that reason.",
+            "",
+            "Incorrect because the text explicitly states animal fats contain saturated fatty acids which are said to be harmful, whereas oils with unsaturated fatty acids should be chosen.",
+            "Incorrect because the reaction involves adding hydrogen (hydrogenation), not removing it, and the goal is to saturate the oil, not create more reactive compounds."
+          ],
+          "source_ref": "Ch 04 · p.13",
+          "quote": "Unsaturated hydrocarbons add hydrogen in the presence of catalysts such as palladium or nickel to give saturated hydrocarbons. This reaction is commonly used in the hydrogenation of vegetable oils using a nickel catalyst. Vegetable oils generally have long unsaturated carbon chains while animal fats have saturated carbon chains."
+        },
+        {
+          "id": "q38_282",
+          "question": "Which of the following accurately describes the outcome when ethanoic acid reacts with absolute ethanol in the presence of an acid catalyst?",
+          "options": [
+            "Ethanol is converted back into alcohol and sodium salt of the carboxylic acid upon treatment with alkali",
+            "A sweet-smelling ester and water are formed through a reversible reaction",
+            "The mixture turns blue litmus paper red due to strong acidic properties",
+            "Sodium hydroxide acts as the catalyst to produce soap directly from ethanol"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the specific reactants (ethanoic acid + ethanol) and products (ester + water) mentioned in the text.",
+          "explanation": "In esterification, ethanoic acid reacts with absolute ethanol in the presence of an acid catalyst to form a sweet-smelling ester and water (CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O). In saponification, treating the ester with an alkali such as sodium hydroxide converts it back to alcohol and the sodium salt of the carboxylic acid, which is used in preparing soaps.",
+          "distractor_reasons": [
+            "This option describes saponification, which requires an alkali catalyst acting on an ester, not ethanoic acid reacting with ethanol.",
+            "",
+            "While the reactants are acidic, the primary outcome described is ester formation, not just a litmus test result.",
+            "Sodium hydroxide is an alkali used in saponification of esters, not as an acid catalyst for esterification."
+          ],
+          "source_ref": "Ch 04 · p.20",
+          "quote": "Ethanoic acid reacts with absolute ethanol in the presence of an acid catalyst to give an ester"
+        },
+        {
+          "id": "q38_283",
+          "question": "In a soap solution, what structural feature allows micelles to trap oily dirt while remaining stable in water?",
+          "options": [
+            "A molecule possesses a hydrophobic interior and hydrophilic exterior that encases oil droplets",
+            "The presence of multiple ionic charges causes the molecules to rapidly aggregate into large precipitates",
+            "Hydrocarbons align exclusively at the surface of the water to repel any incoming oily dirt particles",
+            "A uniform distribution of hydrophilic groups throughout the entire molecule prevents interaction with oil"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that micelles form clusters where the tails are inside and the heads are outside. Why does this structure prevent precipitation?",
+          "explanation": "Option A correctly describes the amphiphilic nature of soap molecules forming micelles to trap oil. Option B is incorrect because ion-ion repulsion prevents aggregation, not causes it. Option C is wrong as hydrophobic tails are internal, not surface-exposed. Option D is false since hydrophilic groups are on the exterior, not uniformly distributed throughout.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because ion-ion repulsion prevents aggregation rather than causing rapid precipitation.",
+            "Incorrect because hydrophobic tails are located in the interior, not at the surface.",
+            "Incorrect because hydrophilic groups are on the exterior, not uniformly distributed throughout the molecule."
+          ],
+          "source_ref": "Ch 04 · p.21",
+          "quote": "Soap in the form of a micelle is able to clean since oily dirt will be collected in the centre of the micelle. The micelles stay in solution as a colloid and will not come together to precipitate because of ion-ion repulsion."
+        },
+        {
+          "id": "q38_284",
+          "question": "Which statement best describes the production of ethanol from sugarcane and its role as a petrol additive?",
+          "options": [
+            "Sugarcane juice is fermented into molasses to create ethanol, which serves as a cleaner fuel producing only carbon dioxide and water.",
+            "Ethanol is extracted directly from sugarcane leaves using distillation to reduce atmospheric pollution levels significantly.",
+            "Molasses derived from sugarcane is distilled into ethanol, acting as an additive that generates harmful byproducts when burned in oxygen.",
+            "Sugarcane plants convert sunlight into chemical energy, but the resulting alcohol creates toxic residues unlike other fossil fuels."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that sugarcane juice becomes molasses, which ferments into ethanol. The key benefit mentioned is its clean combustion producing only CO2 and water.",
+          "explanation": "a: Correctly states the production process (juice to molasses to ethanol) and the environmental benefit (clean fuel, CO2 + H2O). b: Incorrect because it mentions leaves instead of juice and does not specify the clean combustion property. c: Incorrect because it claims ethanol generates harmful byproducts, contradicting the source's description of it being a cleaner fuel. d: Incorrect because it falsely states ethanol creates toxic residues rather than clean combustion products.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because ethanol is produced from juice to molasses, not directly from leaves, and the primary benefit cited is clean combustion.",
+            "Incorrect because the source explicitly describes ethanol as a cleaner fuel that produces only carbon dioxide and water, not harmful byproducts.",
+            "Incorrect because the source states ethanol burns cleanly without toxic residues, unlike the claim in this option."
+          ],
+          "source_ref": "Ch 04 · p.20",
+          "quote": "\"Sugarcane juice can be used to prepare molasses which is fermented to give alcohol (ethanol). Some countries now use alcohol as an additive in petrol since it is a cleaner fuel which gives rise to only carbon dioxide and water on burning in sufficient air (oxygen).\""
+        }
+      ]
     }
   ],
   "notes": [
@@ -7375,6 +7942,294 @@
       "question": "How does alloying change the properties of pure iron and lead/tin, and what makes the Iron Pillar near Qutub Minar notable?",
       "answer": "Pure iron is very soft and stretches easily when hot, but mixing it with about 0.05% carbon makes it hard and strong, and mixing it with nickel and chromium produces stainless steel, which is hard and rust-resistant. Solder, an alloy of lead and tin (Pb and Sn), has a low melting point and is used to weld electrical wires together. The Iron Pillar near Qutub Minar in Delhi—8 m high, weighing 6 tonnes (6000 kg), and built over 1600 years ago—is notable because ancient Indian iron workers developed a process that prevented it from rusting.",
       "source_ref": "Ch 03 · p.16"
+    },
+    {
+      "id": "n241",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the atomic number of carbon, and how many valence electrons does it have?",
+      "answer": "Carbon has an atomic number of 6 and possesses 4 electrons in its outermost (valence) shell.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n242",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Why are most carbon compounds poor conductors of electricity?",
+      "answer": "The bonding in carbon compounds involves sharing electrons rather than forming ions, so no charged particles are produced.",
+      "source_ref": "Ch 04 · p.2"
+    },
+    {
+      "id": "n243",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Name the two properties of carbon that enable it to form a very large number of compounds.",
+      "answer": "The two properties are catenation (forming bonds with other carbon atoms) and tetravalency (having a valency of four).",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n244",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the difference between saturated and unsaturated carbon compounds?",
+      "answer": "Saturated carbon compounds have only single bonds between carbon atoms, whereas unsaturated carbon compounds contain double or triple bonds between their carbon atoms.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n245",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Write the molecular formulas for methane, ethane, and propane.",
+      "answer": "Methane is CH₄, ethane is C₂H₆, and propane is C₃H₈.",
+      "source_ref": "Ch 04 · p.7"
+    },
+    {
+      "id": "n246",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a homologous series?",
+      "answer": "A homologous series is a series of compounds in which the same functional group substitutes for hydrogen in a carbon chain.",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n247",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is vinegar, and how is it commonly used?",
+      "answer": "Vinegar is a 5–8% solution of acetic acid in water, and it is widely used as a preservative in pickles.",
+      "source_ref": "Ch 04 · p.20"
+    },
+    {
+      "id": "n248",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Name the two ends of a soap molecule and state what each interacts with.",
+      "answer": "A soap molecule has a hydrophilic (ionic) end that interacts with water and a hydrophobic (hydrocarbon) end that interacts with hydrocarbons.",
+      "source_ref": "Ch 04 · p.21"
+    },
+    {
+      "id": "n249",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why does carbon neither form a C⁴⁻ anion nor a C⁴⁺ cation?",
+      "answer": "Forming a C⁴⁻ anion would require a nucleus with six protons to hold on to ten electrons (four extra electrons), which is difficult. Forming a C⁴⁺ cation would require a large amount of energy to remove four electrons, leaving a carbon cation with six protons holding on to only two electrons.",
+      "source_ref": "Ch 04 · p.3"
+    },
+    {
+      "id": "n250",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Compare the structures and physical properties of diamond and graphite.",
+      "answer": "In diamond, each carbon atom is bonded to four other carbon atoms in a rigid three-dimensional structure, making it the hardest substance known. In graphite, each carbon atom is bonded to three other carbon atoms in the same plane (with one double bond) to form hexagonal arrays arranged in layers, making it smooth, slippery, and a very good conductor of electricity.",
+      "source_ref": "Ch 04 · p.4"
+    },
+    {
+      "id": "n251",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are fullerenes, and how did the first identified fullerene get its name?",
+      "answer": "Fullerenes are a class of carbon allotropes, the first of which was C-60 with carbon atoms arranged in the shape of a football. It was named fullerene because it looked like the geodesic dome designed by US architect Buckminster Fuller.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n252",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How do physical and chemical properties behave across a homologous series?",
+      "answer": "In a homologous series, physical properties show a gradation—such as melting and boiling points increasing with increasing molecular mass—while chemical properties remain similar because they are determined solely by the functional group.",
+      "source_ref": "Ch 04 · p.9"
+    },
+    {
+      "id": "n253",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the general formula for alkenes, and by what unit do successive members of a homologous series differ?",
+      "answer": "The general formula for alkenes is CₙH₂ₙ (where n = 2, 3, 4…). Successive compounds in a homologous series differ by a -CH₂- unit (14 u).",
+      "source_ref": "Ch 04 · p.8"
+    },
+    {
+      "id": "n254",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Explain how a carbon compound is named when its functional group suffix begins with a vowel, using a three-carbon ketone as an example.",
+      "answer": "When a functional group suffix begins with a vowel (a, e, i, o, u), the final 'e' of the carbon chain's name is deleted before adding the suffix. For a three-carbon chain (propane) with a ketone group (suffix -one), removing the 'e' gives propan + one = propanone.",
+      "source_ref": "Ch 04 · p.10"
+    },
+    {
+      "id": "n255",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is a substitution reaction? Give the equation for the reaction of methane with chlorine in sunlight.",
+      "answer": "A substitution reaction is one in which one type of atom or group of atoms takes the place of another. In the presence of sunlight, chlorine replaces hydrogen in methane: CH₄ + Cl₂ → CH₃Cl + HCl.",
+      "source_ref": "Ch 04 · p.13"
+    },
+    {
+      "id": "n256",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why is pure ethanoic acid called glacial acetic acid, and how does its acid strength compare to mineral acids like HCl?",
+      "answer": "Pure ethanoic acid has a melting point of 290 K and often freezes during winter in cold climates, giving it the name glacial acetic acid. Unlike mineral acids such as HCl that are completely ionised, carboxylic acids like ethanoic acid are weak acids.",
+      "source_ref": "Ch 04 · p.20"
+    },
+    {
+      "id": "n257",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Explain why carbon forms unusually strong, stable bonds compared to elements with larger atoms, and contrast carbon's catenation with that of silicon.",
+      "answer": "Carbon's small atomic size enables its nucleus to hold on to shared pairs of electrons strongly, making its bonds with carbon and other elements very strong and stable. While silicon forms chains with hydrogen of up to seven or eight atoms, those compounds are very reactive, whereas carbon-carbon bonds are very strong and stable.",
+      "source_ref": "Ch 04 · p.5"
+    },
+    {
+      "id": "n258",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Who disproved the \"vital force\" theory of organic compounds, in what year, and how?",
+      "answer": "Friedrich Wöhler disproved the vital force theory in 1828 by preparing urea from ammonium cyanate.",
+      "source_ref": "Ch 04 · p.6"
+    },
+    {
+      "id": "n259",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Compare cyclohexane and benzene in terms of their molecular formulas and carbon arrangement.",
+      "answer": "Both have six-carbon ring structures, but cyclohexane has the molecular formula C₆H₁₂ whereas benzene has the molecular formula C₆H₆, illustrating that cyclic carbon compounds may be either saturated or unsaturated.",
+      "source_ref": "Ch 04 · p.7"
+    },
+    {
+      "id": "n260",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Describe the oxidation of ethanol to ethanoic acid, including the reagents used and their chemical role.",
+      "answer": "Ethanol (CH₃CH₂OH) is oxidised to ethanoic acid (CH₃COOH) using alkaline potassium permanganate (KMnO₄) with heat or acidified potassium dichromate (K₂Cr₂O₇) with heat. These reagents are called oxidising agents because they are capable of adding oxygen to the starting material.",
+      "source_ref": "Ch 04 · p.13"
+    },
+    {
+      "id": "n261",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Explain the addition reaction of unsaturated hydrocarbons and its industrial and health relevance.",
+      "answer": "Unsaturated hydrocarbons add hydrogen in the presence of catalysts such as palladium or nickel to form saturated hydrocarbons, a process commonly used in the hydrogenation of vegetable oils with a nickel catalyst. Vegetable oils generally have long unsaturated carbon chains, whereas animal fats contain saturated fatty acids, which are said to be harmful for health.",
+      "source_ref": "Ch 04 · p.13"
+    },
+    {
+      "id": "n262",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Compare esterification and saponification using ethanoic acid and ethanol.",
+      "answer": "In esterification, ethanoic acid reacts with absolute ethanol in the presence of an acid catalyst to form a sweet-smelling ester and water (CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O). In saponification, treating the ester with an alkali such as sodium hydroxide converts it back to alcohol and the sodium salt of the carboxylic acid, which is used in preparing soaps.",
+      "source_ref": "Ch 04 · p.20"
+    },
+    {
+      "id": "n263",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Explain how micelles clean oily dirt and why they remain suspended in water without precipitating.",
+      "answer": "Inside water, soap molecules cluster into micelles with their hydrophobic tails in the interior—collecting oily dirt at the centre—and their ionic ends on the surface. The micelles stay in solution as a colloid and do not come together to precipitate because of ion-ion repulsion, allowing the suspended dirt to be easily rinsed away.",
+      "source_ref": "Ch 04 · p.21"
+    },
+    {
+      "id": "n264",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 04. Carbon and its Compounds",
+      "chapter_slug": "ch-04-carbon-and-its-compounds",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How is ethanol produced from sugarcane, and why is it used as a petrol additive?",
+      "answer": "Sugarcane juice is used to prepare molasses, which is fermented to produce ethanol. Some countries use it as an additive in petrol because it is a cleaner fuel that produces only carbon dioxide and water when burned in sufficient air (oxygen).",
+      "source_ref": "Ch 04 · p.20"
     },
     {
       "id": "n1",
