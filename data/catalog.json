@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T11:24:48+00:00",
+  "generated_at": "2027-01-01T11:44:44+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 36,
-    "total_questions": 286,
+    "total_quizzes": 39,
+    "total_questions": 310,
     "blocked_questions": 0,
-    "total_notes": 288
+    "total_notes": 312
   },
   "quizzes": [
     {
@@ -6227,6 +6227,573 @@
       ]
     },
     {
+      "id": "en-social-science-ch02-the-extension-of-the-british-rule-easy-45",
+      "title": "Ch02. The Extension of the British Rule · Easy (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q45_333",
+          "question": "Which two battles enabled the English to secure complete political control over Bengal?",
+          "options": [
+            "The Battle of Plassey and the Battle of Buxar",
+            "The First Anglo-Maratha War and the Battle of Plassey",
+            "The Battle of Buxar and the Second Anglo-Mysore War",
+            "The Battle of Plassey and the Treaty of Allahabad"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific battles mentioned in the text that led to full control over Bengal.",
+          "explanation": "The English gained complete political control over Bengal through the Battle of Plassey and the Battle of Buxar.",
+          "distractor_reasons": [
+            "",
+            "The First Anglo-Maratha War occurred after the Buxar defeat and did not grant control over Bengal.",
+            "The Second Anglo-Mysore War was fought against Mysore, not related to Bengal's political control.",
+            "The Treaty of Allahabad followed the Battle of Plassey but is an agreement, not a battle."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "They gained complete political control over Bengal through Plassey and Buxar battles."
+        },
+        {
+          "id": "q45_334",
+          "question": "Which agreement concluded the First Anglo-Maratha War and designated Madhav Rao II as Peshwa?",
+          "options": [
+            "The Salbai Agreement",
+            "The Lahore Agreement",
+            "The Subsidiary Alliance",
+            "The Treaty of 1809"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "The war lasted from 1775 to 1782 and ended with a specific treaty where Madhav Rao II was reinstated.",
+          "explanation": "The Salbai Agreement ended the First Anglo-Maratha War, and Madhav Rao II was named as the Peshwa.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because this agreement ended the Second Anglo-Sikh War in 1846.",
+            "Incorrect because this was a policy introduced by Lord Wellesley in 1798, not an end to the First Anglo-Maratha War.",
+            "Incorrect because this treaty established friendship rather than ending a war."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "The Maratha federation was unable to sustain the war with the British and finally entered into 'Salbai Agreement' and ended the war. Madhav Rao II was named as the Peshwa."
+        },
+        {
+          "id": "q45_335",
+          "question": "Which Governor General implemented the Subsidiary Alliance policy in 1798?",
+          "options": [
+            "Lord Dalhousie",
+            "Lord Wellesley",
+            "Lord Canning",
+            "Lord Curzon"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about who served as Governor General starting in 1798 and is associated with the Subsidiary Alliance.",
+          "explanation": "Lord Wellesley brought the Subsidiary Alliance policy into effect in 1798.",
+          "distractor_reasons": [
+            "Incorrect because Lord Dalhousie implemented the Doctrine of Lapse much later, in 1848.",
+            "",
+            "Incorrect because Lord Canning served after Wellesley and is not linked to this specific policy's inception.",
+            "Incorrect because Lord Curzon served even later, during the British Raj's final decades."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "Lord Wellesley brought this policy into effect in 1798 in order to bring the local kings under control."
+        },
+        {
+          "id": "q45_336",
+          "question": "Which Indian state was the first to sign the Subsidiary Alliance agreement?",
+          "options": [
+            "Hyderabad",
+            "Mysore",
+            "Awadh",
+            "Tanjur"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific state mentioned as the pioneer in this military protection agreement.",
+          "explanation": "Hyderabad was the first state to enter into the Subsidiary Alliance agreement.",
+          "distractor_reasons": [
+            "",
+            "Mysore entered into the agreement later after Hyderabad.",
+            "Awadh was among the states that joined after the initial one.",
+            "Tanjur followed other states in signing the treaty."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "Hyderabad was the first state to enter into this agreement."
+        },
+        {
+          "id": "q45_337",
+          "question": "Which treaty did the Peshwa accept to join the Subsidiary Alliance system?",
+          "options": [
+            "The Treaty of Salbai",
+            "The Treaty of Bassein",
+            "The Treaty of Amritsar",
+            "The Treaty of Lahore"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific year (1802) and location associated with the Peshwa's appeal to Lord Wellesley.",
+          "explanation": "The Peshwa entered the Subsidiary Alliance system by accepting the Treaty of Bassein.",
+          "distractor_reasons": [
+            "The Treaty of Salbai ended an earlier war between Marathas and the British, not the Subsidiary Alliance entry.",
+            "",
+            "The Treaty of Amritsar was signed much later in 1846 between India and Britain.",
+            "The Treaty of Lahore was signed in 1842, long after the events described in the text."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "The Peshwa entered the Subsidiary Alliance system by accepting the Treaty of Bassein."
+        },
+        {
+          "id": "q45_338",
+          "question": "Following the Third Anglo-Maratha War in 1818, who did the British install as the ruler of Satara?",
+          "options": [
+            "Pratapa Simha",
+            "Baji Rao II",
+            "Narayanrao",
+            "Shah Alam-II"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "The text mentions a descendant of Shivaji was installed after the Peshwa surrendered.",
+          "explanation": "The British installed Pratapa Simha, a descendant of Shivaji, as the ruler of Satara and named him the traditional leader of the Marathas.",
+          "distractor_reasons": [
+            "",
+            "Baji Rao II was the Peshwa who surrendered to the British, not the ruler of Satara.",
+            "Narayanrao was a Maratha leader whose brother became Peshwa before the Third War.",
+            "Shah Alam-II was the Mughal Emperor installed by the British earlier."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "They installed Pratapa Simha, the descendant of Shivaji as the ruler of Satara"
+        },
+        {
+          "id": "q45_339",
+          "question": "Which Governor General arrived in India in 1848 and implemented the Doctrine of Lapse?",
+          "options": [
+            "Lord Wellesley",
+            "Lord Dalhousie",
+            "Lord Canning",
+            "Lord Ripon"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about who took over as Governor General right after the events in Punjab around 1846-1848.",
+          "explanation": "Lord Dalhousie implemented the Doctrine of Lapse after arriving in India as Governor General in 1848.",
+          "distractor_reasons": [
+            "Lord Wellesley was the Governor General who implemented the Subsidiary Alliance, not the Doctrine of Lapse.",
+            "",
+            "Lord Canning served later as Governor General during the Indian Rebellion of 1857.",
+            "Lord Ripon was a Governor General much later, known for administrative reforms in the late 19th century."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "Lord Dalhousie who arrived in India as the Governor General in 1848 made a final attempt to integrate Indian princely states with the British Empire. He adopted the Doctrine of Lapse policy"
+        },
+        {
+          "id": "q45_340",
+          "question": "Which year marked Ranjit Singh's birth and the end of his reign as an independent king?",
+          "options": [
+            "1780 and 1839",
+            "1785 and 1842",
+            "1790 and 1835",
+            "1775 and 1845"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Ranjit Singh was born in the late 1700s and ruled until his death in the early 1840s.",
+          "explanation": "Ranjit Singh was born in 1780 and ruled as an independent king until his death in 1839.",
+          "distractor_reasons": [
+            "",
+            "Incorrect birth year; he was born in 1780, not 1785.",
+            "Incorrect dates for both birth and death; he died in 1839, not 1835.",
+            "Incorrect dates for both birth and death; he was born in 1780, not 1775."
+          ],
+          "source_ref": "Ch 02 · p.5",
+          "quote": "In a nutshell, Ranjit Singh founded an independent Sikh state and ruled it as an independent king till his death in 1839."
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch02-the-extension-of-the-british-rule-medium-46",
+      "title": "Ch02. The Extension of the British Rule · Medium (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q46_341",
+          "question": "Which political entities were primarily responsible for limiting the British Empire's territorial control to just Bengal and Bombay around 1765?",
+          "options": [
+            "The Maratha confederacy and the Kingdom of Mysore",
+            "The Mughal Emperor and the Sikh Chieftains",
+            "The Nizam of Hyderabad and the Nawab of Awadh",
+            "The French East India Company and the Danish traders"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The text explicitly names two dominant groups in the south and west that blocked British expansion at that specific time.",
+          "explanation": "Option A is correct because the source states the Marathas and Mysore were dominant in the southern and western parts. Option B is incorrect as the Mughal Emperor had no significant power by 1765, and Sikhs were noted only for the northern region later. Option C is incorrect because while Hyderabad entered alliances later, they were not the primary blockers in 1765. Option D is incorrect as the French were rivals but not the dominant states restricting British hold to those two regions.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the Mughal Emperor held no real power by 1765, and Sikhs were only a threat in the northwest later.",
+            "Incorrect because Hyderabad and Awadh entered subsidiary alliances much later than 1765.",
+            "Incorrect as foreign traders like the French were rivals but not the dominant states restricting British expansion."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "Since the Marathas and Mysore states were dominant in the southern and western part of India, the hold of the British was restricted to Bengal and Bombay regions only."
+        },
+        {
+          "id": "q46_342",
+          "question": "Why did Raghobha (Ragunatha Rao) seek British support before the First Anglo-Maratha War?",
+          "options": [
+            "He was dissatisfied with the Maratha federation's decision to make Madhav Rao II the Peshwa.",
+            "He wanted to reclaim the territories of Koara and Allahabad from the Mughal Emperor.",
+            "He believed that his brother Narayanrao should have been made the Peshwa instead of Madhav Rao II.",
+            "He sought aid because Lord Wellesley promised him military dominance over other Maratha families."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific event that upset Raghobha regarding the selection of the new Peshwa after Narayanrao's death.",
+          "explanation": "{a: Correct. The text states Raghobha was 'Upset with this development' referring to Madhav Rao II being made Peshwa.\n\nb: Incorrect. Koara and Allahabad were given to the Marathas by the Emperor, not taken from him by Raghobha.\n\nc: Incorrect. While he wanted Narayanrao back, his primary stated grievance was the federation's choice of Madhav Rao II.\n\nd: Incorrect. The text mentions Lord Wellesley meddled later in the Third War, not as a reason for the First War.",
+          "distractor_reasons": [
+            "",
+            "The text states the Emperor gave these territories to the Marathas, not that Raghobha wanted them back from the Mughal.",
+            "Raghobha's specific grievance was the federation choosing Madhav Rao II over his brother Narayanrao.",
+            "Lord Wellesley's involvement is described in the context of the Third Anglo-Maratha War, not the First."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "\"Upset with this development, Raghobha approached the British for support.\""
+        },
+        {
+          "id": "q46_343",
+          "question": "Which of the following accurately describes the three policies Lord Wellesley followed to expand the British Empire in India?",
+          "options": [
+            "The Subsidiary Alliance, waging war against new states, and direct administration of controlled states",
+            "The Doctrine of Lapse, maintaining a balance of power among Indian rulers, and economic monopolies",
+            "Direct taxation on all peasants, forming alliances with European powers, and suppressing local trade",
+            "The Subsidiary Alliance, waging peace treaties with new states, and indirect administration of controlled states"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific three actions mentioned in relation to Lord Wellesley's expansion strategy.",
+          "explanation": "Lord Wellesley followed three policies: Subsidiary Alliance, waging war against new states, and administering directly the states that were under British control.",
+          "distractor_reasons": [
+            "",
+            "The Doctrine of Lapse was a later policy, and maintaining a balance of power contradicts Wellesley's aggressive expansion.",
+            "Direct taxation on peasants and suppressing local trade were not among the three specific policies listed for Wellesley.",
+            "Waging peace treaties is incorrect; Wellesley focused on waging war against new states to facilitate annexation."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "Lord Wellesley followed three policies to expand the British Empire in India. They were: Subsidiary Alliance, Waging war against new states and administering the states directly that were under the control of the British."
+        },
+        {
+          "id": "q46_344",
+          "question": "Under the Subsidiary Alliance, what financial or military obligation was required of an Indian king?",
+          "options": [
+            "To maintain a British Army in their kingdom and fund its expenses",
+            "To provide food supplies to all British soldiers stationed abroad",
+            "To pay a fixed annual tax regardless of their army's size",
+            "To cede all land owned by the state to the British East India Company"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific conditions regarding the presence and funding of troops mentioned in the text.",
+          "explanation": "The other options are incorrect because the obligation was specifically about a British Army within the kingdom (not abroad), involved soldier wages rather than a fixed annual tax, and required ceding revenue lands only if the king chose not to fund the army directly.",
+          "distractor_reasons": [
+            "",
+            "The text does not mention providing food supplies to soldiers stationed abroad.",
+            "The obligation was to pay soldier wages or cede land, not a fixed annual tax regardless of army size.",
+            "The king had to cede certain revenue lands, not all land owned by the state."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "\"The Indian Kings had to keep the British Army in their kingdom.\""
+        },
+        {
+          "id": "q46_345",
+          "question": "Which of the following was NOT a restriction imposed on Indian rulers under the Subsidiary Alliance?",
+          "options": [
+            "The ruler had to maintain a British Resident in his court.",
+            "The ruler required mandatory permission from the Governor General to form agreements with other states.",
+            "The ruler could appoint any European official without seeking British approval.",
+            "The ruler was forbidden from entering into pacts with foreign powers unless authorized."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall that the policy required the consent of the Governor General for diplomatic actions and appointments.",
+          "explanation": "a: Correct as per Source [1] which states the King had to have a British Resident. b: Correct as per Source [1] regarding mandatory permission for agreements. c: Incorrect because the text explicitly states the King could not appoint any European without permission. d: Correct as this is synonymous with the restriction on entering pacts mentioned in the text.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "4. The King could not appoint any other European without the permission of the British."
+        },
+        {
+          "id": "q46_346",
+          "question": "What was the primary reason for Lord Wellesley's resignation from his post after defeating Maratha armies between 1803 and 1805?",
+          "options": [
+            "He was criticized for increasing the financial burden on the Company due to his battle-thirstiness.",
+            "He refused to accept the Treaty of Bassein signed by the Peshwa.",
+            "He faced a rebellion from Appa Saheb of Nagpur and Malhar Rao Holkar.",
+            "The Maratha federation was unable to sustain any further war with the British."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the consequence of his military campaigns regarding the Company's finances and the reaction he received.",
+          "explanation": "a: Correct; The text explicitly states his battle-thirstiness increased financial burden leading to criticism and resignation. b: Incorrect; Refers to the Treaty of Bassein which was signed by the Peshwa, not Wellesley's reason for leaving. c: Incorrect; Appa Saheb and Holkar rebelled later in 1817 during the Third War, not as a cause for Wellesley's earlier resignation. d: Incorrect; This describes the end of the First Anglo-Maratha War via the Salbai Agreement, unrelated to Wellesley's departure.",
+          "distractor_reasons": [
+            "",
+            "Refers to an event involving the Peshwa and is not the cause of Wellesley's resignation.",
+            "Describes events from the Third Anglo-Maratha War (1817), occurring much later than Wellesley's resignation.",
+            "Describes the conclusion of the First Anglo-Maratha War, which ended before Wellesley resigned."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "On being criticised for this policy, Lord Wellesley resigned from his post and returned to England."
+        },
+        {
+          "id": "q46_347",
+          "question": "What was the result of the 1848 Sikh opposition led by Chattar Singh Attariwala and Moolraj against British rule in Punjab?",
+          "options": [
+            "The Sikhs successfully drove the British out of Punjab.",
+            "The people of Punjab were defeated, leading to Punjab's merger with the British Empire.",
+            "Lord Dalhousie installed a new Sikh king on the throne.",
+            "The Lahore Agreement was signed in 1848 instead of 1846."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that despite the opposition led by specific leaders in 1848, the outcome involved defeat and integration into the Empire.",
+          "explanation": "The opposition was led by Chattar Singh Attariwala in Lahore and Moolraj in Multan. The people of Punjab were defeated again, and Lord Dalhousie merged Punjab with the British Empire.",
+          "distractor_reasons": [
+            "Incorrect because the text states the people were defeated again, not successful.",
+            "",
+            "Incorrect because no new Sikh king was installed; instead, Punjab became a dependent state.",
+            "Incorrect because the Lahore Agreement was signed in 1846, not 1848."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "In 1848, the Sikh opposed the attempts by the British to rule Punjab directly. The opposition was led by 'Chattar Singh Attariwala' in Lahore and 'Moolraj' in Multan. Again the people of Punjab were defeated. Finally, Lord Dalhousie merged the state of Punjab with the British Empire."
+        },
+        {
+          "id": "q46_348",
+          "question": "Which six princely states are historically recorded as having come under the Doctrine of Lapse?",
+          "options": [
+            "Satara, Nagpur, Sambalpur, Udaipur, Jhansi, and Jaitpur",
+            "Punjab, Sindh, Awadh, Satara, Nagpur, and Jhansi",
+            "Satara, Nagpur, Sambalpur, Udaipur, Jhansi, and Mysore",
+            "Sambalpur, Udaipur, Jhansi, Jaitpur, Hyderabad, and Travancore"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific list of states mentioned in the text regarding Lord Dalhousie's policy.",
+          "explanation": "The princely states that came under the Doctrine of Lapse were Satara, Nagpur, Sambalpur, Udaipur, Jhansi, and Jaitpur.",
+          "distractor_reasons": [
+            "",
+            "Punjab and Sindh were annexed through other means or wars, not specifically listed as part of the Doctrine of Lapse six states.",
+            "Mysore is not included in the list of states that came under the Doctrine of Lapse.",
+            "Hyderabad and Travancore are not among the six states explicitly named in the source text for this policy."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "Princely states like, Satara, Nagpur, Sambalpur, Udaipur, Jhansi, Jaitpur came under this"
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch02-the-extension-of-the-british-rule-hard-47",
+      "title": "Ch02. The Extension of the British Rule · Hard (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q47_349",
+          "question": "Which specific action taken by Emperor Shah Alam-II after his reinstatement to the Mughal throne intensified the conflict between the Marathas and the British?",
+          "options": [
+            "He transferred the territories of Kohla and Allahabad from the British to the Maratha forces.",
+            "He demanded the immediate execution of Madhav Rao Peshwa following the Battle of Buxar.",
+            "He refused to grant any pension to his son, Narayanrao, despite their military victories.",
+            "He withdrew all Mughal troops from the battlefield to prevent further British expansion."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that Shah Alam-II was initially under British control and had previously handed over specific regions to them after Buxar. What did he do differently once the Marathas helped him regain his throne?",
+          "explanation": "The text confirms that after being defeated at Buxar, Shah Alam gave Kohla and Allahabad to the British; when reinstated by the Marathas, he gave these same territories to them, causing enmity.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text does not mention Shah Alam demanding execution; it focuses on territorial shifts.",
+            "Incorrect because the text highlights territorial disputes, not financial demands regarding a pension for Narayanrao.",
+            "Incorrect because the text describes a shift in loyalty regarding specific lands, not a withdrawal of Mughal troops."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "\"The Emperor gave Koara and Allahabad to Marathas, which he had earlier given to the British. This resulted in the enmity between the Marathas and the British.\""
+        },
+        {
+          "id": "q47_350",
+          "question": "Which sequence of events directly precipitated the Second Anglo-Maratha War?",
+          "options": [
+            "Enmity between Holkar and Scindia led to Holkar's victory, prompting the Peshwa to seek British aid via the Treaty of Bassein, which unified rival Maratha families against the new arrangement.",
+            "Internal disputes among Maratha leaders caused a civil war that weakened them enough for the British to intervene without signing any formal treaties.",
+            "The Peshwa's desire for independence led him to reject all foreign alliances, resulting in a surprise attack by Lord Wellesley without prior conflict or negotiation.",
+            "An alliance formed between Holkar, Gwalior, and Bhonsle before 1802 caused the British to intervene early, leading to the defeat of Scindia and the Peshwa through diplomatic means."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that internal rivalry between Holkar and Scindia sparked a conflict in 1802, after which the Peshwa turned to the British for help.",
+          "explanation": "Option A correctly sequences the enmity, Holkar's victory, the Peshwa's appeal, and the subsequent alliance against the treaty. Option B omits the critical role of treaties and external intervention. Option C incorrectly states the Peshwa rejected foreign alliances. Option D wrongly places the alliance before 1802 and suggests a non-violent British intervention.",
+          "distractor_reasons": [
+            "",
+            "This option is incorrect because it omits the pivotal event of the Treaty of Bassein and ignores the direct British intervention triggered by the Peshwa's appeal.",
+            "This option is incorrect because the historical record shows the Peshwa actively sought British help through the Treaty of Bassein rather than rejecting foreign alliances.",
+            "This option is incorrect because the alliance formed after Holkar's victory in 1802, not before, and the conflict was resolved through war, not just diplomatic means."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "\"In 1802, the army of Holkar defeated the armies of Scindia and the Peshwa. The Peshwa appealed to the British for help. Lord Wellesley finally got an opportunity to meddle in the affairs of the Marathas. The Peshwa entered the Subsidiary Alliance system by accepting the Treaty of Bassein.\""
+        },
+        {
+          "id": "q47_351",
+          "question": "What sequence of events led to the final end of Maratha resistance in 1818?",
+          "options": [
+            "The burning of the Poona Residency by the Peshwa, followed by the suppression of Appa Saheb and Holkar, culminating in Baji Rao II's surrender.",
+            "The signing of the Treaty of Bassein which forced all Maratha families to accept British rule immediately.",
+            "A unified Maratha army invading Punjab after the death of King Ranjith Singh in 1839.",
+            "The establishment of a new Peshwa post under direct British control after the war ended."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific actions taken by the Peshwa in 1817 that triggered the final conflict and the subsequent fate of Baji Rao II.",
+          "explanation": "{a}: Correct. The text explicitly states the Peshwa burnt the Residency, Appa Saheb and Holkar were suppressed, and Baji Rao II surrendered in 1818.\n{b}: Incorrect. The Treaty of Bassein was signed earlier (1802) and did not immediately end all resistance.\n{c}: Incorrect. This refers to the Anglo-Sikh Wars in Punjab starting in 1845, unrelated to the Maratha conflict.\n{d}: Incorrect. The text states the British abolished the Peshwa post and installed Pratapa Simha instead.",
+          "distractor_reasons": [
+            "",
+            "The Treaty of Bassein was signed earlier in 1802 and did not immediately end all Maratha resistance.",
+            "This event refers to the Anglo-Sikh Wars in Punjab starting in 1845, which is unrelated to the Maratha conflict.",
+            "The text explicitly states that the British abolished the Peshwa post and installed Pratapa Simha instead of keeping the position."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "In 1817 the Peshwa attacked the British Residency in Poona and burnt it down. Appa Saheb of Nagpur and Malhar Rao Holkar rebelled against the British and were suppressed ruthlessly."
+        },
+        {
+          "id": "q47_352",
+          "question": "Which of the following factors led to the defeat of the united Sikh, Hindu, and Muslim forces in Punjab during the Second Anglo-Sikh War?",
+          "options": [
+            "The successful implementation of a unified command structure across all religious groups",
+            "The presence of traitor leaders who undermined the resistance efforts",
+            "The superior training and equipment of the combined army compared to British forces",
+            "A timely intervention from international powers supporting the Sikh kingdom"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about the internal divisions mentioned in the text regarding leadership during the conflict.",
+          "explanation": "The text explicitly states that despite a united front, the forces accepted defeat due to a few traitor leaders.",
+          "distractor_reasons": [
+            "The text mentions unity but does not state it was successful or led to victory; instead, they were defeated.",
+            "",
+            "The text describes the Sikh army as superior at that time, not inferior to British forces.",
+            "There is no mention of international powers intervening in favor of Punjab during this period."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "They had to accept defeat due to a few traitor leaders."
+        },
+        {
+          "id": "q47_353",
+          "question": "Which statement accurately describes how the Doctrine of Lapse contributed to the First War of Indian Independence?",
+          "options": [
+            "By granting adopted heirs legal rights to the throne, it secured loyalty among princely families.",
+            "It merged childless states with the British Empire, thereby angering both rulers and their sympathetic subjects.",
+            "It established a treaty-based alliance that prevented any conflict between Indian kings and the British.",
+            "By refusing pensions to all deceased monarchs regardless of heirs, it isolated the government from local support."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the consequence of denying adopted children their right when a ruler died childless and the resulting reaction.",
+          "explanation": "Under the Doctrine of Lapse, if any Indian ruler died childless, his adopted male child had no legal right to the throne, and the state was merged with the British Empire. Its severe implementation angered not only princely families but also ordinary people sympathetic to their kings, whose love and loyalty fuelled a rebellion that resulted in the First War of Indian Independence of 1857.",
+          "distractor_reasons": [
+            "Incorrect because the policy denied, not granted, rights to adopted heirs.",
+            "",
+            "Incorrect because the policy was based on annexation without treaties, often violating existing agreements.",
+            "Incorrect because the policy did not involve a general refusal of pensions; its core mechanism was about succession."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "\"If any Indian ruler died childless, his adopted male child had no legal right over the throne\". Such a state was merged with the British Empire."
+        },
+        {
+          "id": "q47_354",
+          "question": "Which combination of organizational strategies did Ranjit Singh employ to build his military force?",
+          "options": [
+            "He recruited exclusively from Sikh communities and relied on local fortifications for defense.",
+            "He structured his army along European lines by integrating troops from Gorkhas, Biharis, Pathans, and Muslims alongside Sikhs.",
+            "He formed a secret society to fund his campaigns and avoided direct interaction with foreign powers.",
+            "He focused solely on infantry formations and rejected the use of heavy artillery due to lack of resources."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about how he structured his troops beyond just his own community and where he manufactured weapons.",
+          "explanation": "The text explicitly states that Ranjit Singh organized his army on European lines and included Gorkhas, Biharis, Pathans, and Muslims in addition to Sikhs.",
+          "distractor_reasons": [
+            "Incorrect because the text mentions he recruited from multiple communities including Gorkhas, Biharis, Pathans, and Muslims, not exclusively Sikhs.",
+            "",
+            "Incorrect because the text describes his recruitment of diverse groups rather than forming a secret society or avoiding foreign interaction.",
+            "Incorrect because the text notes he established a foundry at Lahore to manufacture cannons, indicating he did use and value heavy artillery."
+          ],
+          "source_ref": "Ch 02 · p.5",
+          "quote": "He organised his army on the lines of European armies. His army included Gorkhas, Biharis, Pathans and even Muslims apart from Sikhs."
+        },
+        {
+          "id": "q47_355",
+          "question": "Which aspect best characterizes how Ranjit Singh's governance style and diplomatic actions ensured the survival of his Sikh kingdom during the early 19th century?",
+          "options": [
+            "He adopted a secular approach by employing leaders from all faiths and avoided conflict with the British.",
+            "He relied solely on military conquest to expand his territory and ignored religious diversity.",
+            "He signed the Treaty of Friendship in 1809 but immediately declared war against the British forces.",
+            "He restricted high government offices exclusively to Sikhs while maintaining a close alliance with Hindu rulers."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on his religious inclusivity and the specific diplomatic relationship he forged with the British to avoid enmity.",
+          "explanation": "Ranjit Singh was secular in temperament, supported both Hindu and Muslim spiritual leaders, and appointed people from all religions to high offices. He protected his state by avoiding enmity with the British and signing the 1809 Treaty of Friendship at Amritsar, while the British also valued his kingdom as a strong buffer state against invasions from the North West.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because Ranjit Singh actively employed leaders from Hindu, Muslim, and other backgrounds in high offices, not just Sikhs.",
+            "Incorrect because he signed the 1809 Treaty of Friendship to avoid enmity, rather than declaring war immediately.",
+            "Incorrect because his regime was secular, appointing people from all religions to high offices instead of restricting them."
+          ],
+          "source_ref": "Ch 02 · p.5",
+          "quote": "He was secular in temperament and supported both Hindu and Muslim spiritual leaders. People from all religions held high offices in his regime."
+        },
+        {
+          "id": "q47_356",
+          "question": "Which of the following accurately describes the trade-off between the conditions imposed by the Subsidiary Alliance and the benefits provided to Indian states?",
+          "options": [
+            "Indian states retained full sovereignty but were exempt from paying army maintenance costs.",
+            "The British offered unrestricted freedom for Indian rulers to appoint foreign diplomats.",
+            "States accepted military funding obligations in exchange for guaranteed protection against aggression.",
+            "Rulers could enter into independent treaties with other powers without requiring permission."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Focus on the specific conditions regarding army expenses and the corresponding promise made by the Company.",
+          "explanation": "Through the Subsidiary Alliance, the British placed Indian states under their control, made army maintenance easy for themselves, and subjected the Indian states to severe economic exploitation. In return for the states' military, financial, and diplomatic concessions, the East India Company offered protection from internal or external aggression.",
+          "distractor_reasons": [
+            "Incorrect because sovereignty was explicitly reduced through forced compliance with British terms.",
+            "Incorrect because appointing foreign diplomats required explicit permission from the Governor General.",
+            "",
+            "Incorrect because entering agreements with other states mandated prior approval from the British."
+          ],
+          "source_ref": "Ch 02 · p.3",
+          "quote": "In return for all these services, the Company would offer protection to the state from any internal or external aggression."
+        }
+      ]
+    },
+    {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-easy-8",
       "title": "Ch17. 1857 Revolt · Easy (8 Qs)",
       "subject": "Social Science",
@@ -9940,6 +10507,294 @@
       "question": "What were the decisive events at Wandiwash and Pondicherry during the Third Carnatic War (1756–1763)?",
       "answer": "In 1760, when French commander Count de Lally attempted to besiege Fort Wandiwash, Sir Eyre Coote of the English army defeated the French and imprisoned Bussy. Lally escaped to Pondicherry, where Eyre Coote attacked and forced him to surrender unconditionally in 1761, costing the French all their bases in India.",
       "source_ref": "Ch 01 · p.7"
+    },
+    {
+      "id": "n313",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Through which two battles did the English gain complete political control over Bengal?",
+      "answer": "The English gained complete political control over Bengal through the Battle of Plassey and the Battle of Buxar.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n314",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which agreement ended the First Anglo-Maratha War, and who was named as the Peshwa under it?",
+      "answer": "The Salbai Agreement ended the First Anglo-Maratha War, and Madhav Rao II was named as the Peshwa.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n315",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who introduced the Subsidiary Alliance policy, and in which year was it brought into effect?",
+      "answer": "Lord Wellesley brought the Subsidiary Alliance policy into effect in 1798.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n316",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which Indian state was the first to enter into the Subsidiary Alliance agreement?",
+      "answer": "Hyderabad was the first state to enter into the Subsidiary Alliance agreement.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n317",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which treaty did the Peshwa accept to enter the Subsidiary Alliance system during the Second Anglo-Maratha War?",
+      "answer": "The Peshwa entered the Subsidiary Alliance system by accepting the Treaty of Bassein.",
+      "source_ref": "Ch 02 · p.3"
+    },
+    {
+      "id": "n318",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who was installed by the British as the ruler of Satara after the Third Anglo-Maratha War?",
+      "answer": "The British installed Pratapa Simha, a descendant of Shivaji, as the ruler of Satara and named him the traditional leader of the Marathas.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n319",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who was the Governor General that implemented the Doctrine of Lapse, and in which year did he arrive in India?",
+      "answer": "Lord Dalhousie implemented the Doctrine of Lapse after arriving in India as Governor General in 1848.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n320",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In which year was Ranjit Singh born, and until which year did he rule as an independent king?",
+      "answer": "Ranjit Singh was born in 1780 and ruled as an independent king until his death in 1839.",
+      "source_ref": "Ch 02 · p.5"
+    },
+    {
+      "id": "n321",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why was the British hold in India initially restricted to the Bengal and Bombay regions by 1765?",
+      "answer": "Although the British had gained control over most of eastern India by 1765, the Marathas and Mysore states were dominant in the southern and western parts of India, restricting British hold to Bengal and Bombay.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n322",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What internal conflict among the Marathas led Raghobha (Ragunatha Rao) to approach the British for support before the First Anglo-Maratha War?",
+      "answer": "After the death of Madhav Rao Peshwa, his brother Narayanrao came to power but was murdered by his uncle Raghobha. When the Maratha federation instead made Narayanrao's minor son Madhav Rao II the Peshwa, Raghobha became upset and sought British support.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n323",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What were the three policies followed by Lord Wellesley to expand the British Empire in India?",
+      "answer": "Lord Wellesley followed three policies: Subsidiary Alliance, waging war against new states, and administering directly the states that were under British control.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n324",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What military and financial obligations did an Indian king have to accept under the Subsidiary Alliance?",
+      "answer": "The king had to keep the British Army in his kingdom and bear the expenses of the army and soldiers' wages, or cede certain revenue lands for that purpose.",
+      "source_ref": "Ch 02 · p.3"
+    },
+    {
+      "id": "n325",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What political and diplomatic restrictions were placed on Indian rulers under the Subsidiary Alliance?",
+      "answer": "The king had to keep a British Resident in his court, could not appoint any other European without British permission, and needed the Governor General's mandatory permission to enter into any agreement or pact with another Indian state.",
+      "source_ref": "Ch 02 · p.3"
+    },
+    {
+      "id": "n326",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why did Lord Wellesley resign from his post and return to England after the Second Anglo-Maratha War?",
+      "answer": "Although Lord Wellesley defeated several Maratha armies between 1803 and 1805, his battle-thirstiness increased the financial burden on the Company, and he resigned after being criticised for this policy.",
+      "source_ref": "Ch 02 · p.3"
+    },
+    {
+      "id": "n327",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Who led the Sikh opposition in 1848 against the British attempt to rule Punjab directly, and what was the outcome?",
+      "answer": "The opposition was led by Chattar Singh Attariwala in Lahore and Moolraj in Multan. The people of Punjab were defeated again, and Lord Dalhousie merged Punjab with the British Empire.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n328",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Which six princely states are listed as having come under the Doctrine of Lapse?",
+      "answer": "The princely states that came under the Doctrine of Lapse were Satara, Nagpur, Sambalpur, Udaipur, Jhansi, and Jaitpur.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n329",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the Mughal Emperor Shah Alam-II's actions contribute to the enmity between the Marathas and the British prior to the First Anglo-Maratha War?",
+      "answer": "After being defeated in the Buxar war, Shah Alam-II had been under British control, and he had earlier given Koara and Allahabad to the British. Once the Marathas installed him back on the Mughal throne in Delhi, he gave Koara and Allahabad to the Marathas instead, which created enmity between the Marathas and the British.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n330",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Explain the chain of events in 1802–1803 that triggered the Second Anglo-Maratha War.",
+      "answer": "Enmity grew between Yeshwanth Rao of the Holkar family and Daulath Rao of the Scindia family as both sought control over Peshwa Baji Rao II. In 1802, Holkar's army defeated the combined armies of Scindia and the Peshwa, prompting the Peshwa to appeal to the British for help and accept the Treaty of Bassein. In response, Maratha families including Holkar, Gwalior, and Bhonsle formed an alliance opposing the treaty, leading to the war.",
+      "source_ref": "Ch 02 · p.3"
+    },
+    {
+      "id": "n331",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the British finally end Maratha resistance during and after the Third Anglo-Maratha War (1817–1818)?",
+      "answer": "After the Peshwa attacked and burnt down the British Residency in Poona in 1817, rebellions by Appa Saheb of Nagpur and Malhar Rao Holkar were ruthlessly suppressed. In 1818, Peshwa Baji Rao II fought at Koregaon and Ashti before surrendering, after which the British abolished the Peshwa post, granted him a pension, and installed Pratapa Simha as the ruler of the mini state of Satara.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n332",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the British take control of Punjab between 1839 and 1846, despite an earlier treaty?",
+      "answer": "After King Ranjit Singh's death in 1839, political anarchy broke out in Punjab, and the British attempted to invade it in violation of the 1809 Treaty of Friendship. Although Hindus, Sikhs, and Muslims united to fight the British in December 1845, they were defeated due to a few traitor leaders and had to sign the humiliating Lahore Agreement in 1846, making the British Resident the de facto ruler of Punjab.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n333",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What was the core rule of the Doctrine of Lapse, and how did its severe implementation contribute to the First War of Indian Independence of 1857?",
+      "answer": "Under the Doctrine of Lapse, if any Indian ruler died childless, his adopted male child had no legal right to the throne, and the state was merged with the British Empire. Its severe implementation angered not only princely families but also ordinary people sympathetic to their kings, whose love and loyalty fuelled a rebellion that resulted in the First War of Indian Independence of 1857.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n334",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did Ranjit Singh rise to power in Punjab and organize his military?",
+      "answer": "Born to Sardar Maha Singh of the Sukerchakia misl, Ranjit Singh lost his father at age ten and later offered his services to Shah Zaman of Kabul, who made him governor of Lahore with the title 'Raja' at age nineteen. He then took control of all Sikh Misls west of the Sutlej, organized his army along European lines with Sikhs, Gorkhas, Biharis, Pathans, and Muslims, and established a foundry at Lahore to manufacture cannons.",
+      "source_ref": "Ch 02 · p.5"
+    },
+    {
+      "id": "n335",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did Ranjit Singh maintain an independent Sikh state in relation to both religious diversity and the British?",
+      "answer": "Ranjit Singh was secular in temperament, supported both Hindu and Muslim spiritual leaders, and appointed people from all religions to high offices. He protected his state by avoiding enmity with the British and signing the 1809 Treaty of Friendship at Amritsar, while the British also valued his kingdom as a strong buffer state against invasions from the North West.",
+      "source_ref": "Ch 02 · p.5"
+    },
+    {
+      "id": "n336",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch02. The Extension of the British Rule",
+      "chapter_slug": "ch02-the-extension-of-the-british-rule",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What were the broader economic and political effects of the Subsidiary Alliance on Indian states, and what did the British offer in return?",
+      "answer": "Through the Subsidiary Alliance, the British placed Indian states under their control, made army maintenance easy for themselves, and subjected the Indian states to severe economic exploitation. In return for the states' military, financial, and diplomatic concessions, the East India Company offered protection from internal or external aggression.",
+      "source_ref": "Ch 02 · p.2"
     },
     {
       "id": "n1",
