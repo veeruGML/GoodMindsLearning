@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T08:43:23+00:00",
+  "generated_at": "2027-01-01T09:23:35+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 21,
-    "total_questions": 166,
+    "total_quizzes": 24,
+    "total_questions": 190,
     "blocked_questions": 0,
-    "total_notes": 168
+    "total_notes": 192
   },
   "quizzes": [
     {
@@ -3935,6 +3935,573 @@
           "quote": "The houses of a row are numbered consecutively from 1 to 49. Show that there is a value of x such that the sum of the numbers of the houses preceding the house numbered x is equal to the sum of the numbers of the houses following it."
         }
       ]
+    },
+    {
+      "id": "en-science-ch-02-acids-bases-and-salts-easy-30",
+      "title": "Ch 02. Acids, Bases and Salts · Easy (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q30_213",
+          "question": "Which statement accurately describes the difference between acids and bases regarding their taste and litmus reaction?",
+          "options": [
+            "Acids are sour and turn blue litmus red, while bases are bitter and turn red litmus blue.",
+            "Acids are bitter and turn red litmus blue, while bases are sour and turn blue litmus red.",
+            "Both acids and bases are sour in taste and turn blue litmus red.",
+            "Both acids and bases are bitter in taste and turn red litmus blue."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific taste associated with each and the color change direction for both types of indicators.",
+          "explanation": "Acids are sour in taste and turn blue litmus red, whereas bases are bitter in taste and turn red litmus blue.",
+          "distractor_reasons": [
+            "",
+            "This option reverses the tastes and litmus reactions; acids are sour, not bitter, and bases turn red litmus blue, not red.",
+            "Incorrect because both do not share these properties; only acids are sour and change blue litmus to red.",
+            "Incorrect because neither is bitter nor does either turn blue litmus red; the descriptions are swapped."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "acids are sour in taste and change the colour of blue litmus to red, whereas, bases are bitter and change the colour of the red litmus to blue"
+        },
+        {
+          "id": "q30_214",
+          "question": "What is the natural source of litmus dye, and what colour does it exhibit in a neutral solution?",
+          "options": [
+            "It is extracted from turmeric and turns blue in neutral conditions.",
+            "It is derived from lichen and appears purple when neither acidic nor basic.",
+            "It comes from red cabbage leaves and changes to green in neutral states.",
+            "It originates from flower petals and shows yellow colour at neutrality."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific plant division mentioned for litmus extraction and its characteristic colour when pH is balanced.",
+          "explanation": "Litmus solution is a purple dye extracted from lichen, a plant belonging to the division Thallophyta, and its colour is purple when the solution is neither acidic nor basic.",
+          "distractor_reasons": [
+            "Incorrect because turmeric is a different natural indicator that turns red in acid, not the source of litmus.",
+            "",
+            "Incorrect because red cabbage leaves are another indicator mentioned, but they do not produce litmus dye.",
+            "Incorrect because flower petals like Hydrangea are listed as other indicators, not the source of litmus."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "Litmus solution is a purple dye, which is extracted from lichen, a plant belonging to the division Thallophyta, and is commonly used as an indicator. When the litmus solution is neither acidic nor basic, its colour is purple."
+        },
+        {
+          "id": "q30_215",
+          "question": "Which of the following lists correctly identifies two natural and two synthetic acid-base indicators?",
+          "options": [
+            "Turmeric, red cabbage leaves, methyl orange, phenolphthalein",
+            "Red cabbage leaves, turmeric, litmus, methyl orange",
+            "Hydrangea petals, Petunia petals, red cabbage leaves, phenolphthalein",
+            "Methyl orange, phenolphthalein, red cabbage leaves, Hydrangea petals"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific examples of natural materials like turmeric and plant parts, alongside synthetic chemicals like methyl orange.",
+          "explanation": "Natural indicators include turmeric, red cabbage leaves, and the coloured petals of flowers such as Hydrangea, Petunia, and Geranium, while synthetic indicators include methyl orange and phenolphthalein.",
+          "distractor_reasons": [
+            "",
+            "Litmus is a natural indicator, not synthetic.",
+            "Hydrangea petals are natural but the list mixes categories incorrectly.",
+            "Methyl orange and phenolphthalein are synthetic, but red cabbage leaves are natural, making this mixed."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "There are many other natural materials like red cabbage leaves, turmeric... You can also use synthetic indicators such as methyl orange and phenolphthalein"
+        },
+        {
+          "id": "q30_216",
+          "question": "Which of the following substances is NOT an olfactory indicator because it changes colour instead of odour?",
+          "options": [
+            "Onion",
+            "Vanilla essence",
+            "Clove oil",
+            "Red litmus solution"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall that olfactory indicators rely on a change in smell, not colour.",
+          "explanation": "a: Onion changes odour and is an olfactory indicator. b: Vanilla essence changes odour and is an olfactory indicator. c: Clove oil changes odour and is an olfactory indicator. d: Red litmus solution changes colour, which defines it as a standard acid-base indicator, not an olfactory one.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "There are some substances whose odour changes in acidic or basic media. These are called olfactory indicators."
+        },
+        {
+          "id": "q30_217",
+          "question": "Which statement best describes a neutralisation reaction?",
+          "options": [
+            "A chemical process where an acid and a base react to form a salt and water",
+            "A reaction that occurs when metallic oxides dissolve in dilute acids",
+            "The mixing of concentrated acids with water which releases heat",
+            "A test used to measure the hydrogen ion concentration in a solution"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the general word equation provided in the text: Base + Acid → Salt + Water.",
+          "explanation": "A neutralisation reaction is a reaction between an acid and a base to produce a salt and water, where the effect of a base is nullified by an acid and vice-versa. Its general equation is: Base + Acid → Salt + Water.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because this describes the reaction of metallic oxides with acids, not the general definition of neutralisation involving bases and acids.",
+            "Incorrect because mixing concentrated acids with water is an exothermic process, not a neutralisation reaction.",
+            "Incorrect because measuring hydrogen ion concentration is the function of the pH scale, not a chemical reaction type."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "The reaction between an acid and a base to give a salt and water is known as a neutralisation reaction."
+        },
+        {
+          "id": "q30_218",
+          "question": "On the standard pH scale ranging from 0 to 14, how are neutral, acidic, and basic solutions distinguished?",
+          "options": [
+            "A neutral solution has a pH of exactly 7, while acidic solutions have a pH less than 7 and basic solutions have a pH greater than 7.",
+            "A neutral solution has a pH of exactly 7, while acidic solutions have a pH greater than 7 and basic solutions have a pH less than 7.",
+            "A neutral solution has a pH of exactly 14, while acidic solutions have a pH between 0 and 7 and basic solutions have a pH between 7 and 14.",
+            "A neutral solution has a pH of exactly 7, while acidic solutions have a pH equal to 7 and basic solutions have a pH greater than 7."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that 7 is the midpoint representing neutrality, with values dropping below it for acids and rising above it for bases.",
+          "explanation": "On the pH scale (generally from 0 to 14), a neutral solution has a pH of exactly 7, an acidic solution has a pH less than 7, and a basic solution has a pH more than 7.",
+          "distractor_reasons": [
+            "",
+            "This option reverses the definitions of acidic and basic solutions.",
+            "This option incorrectly states that a neutral solution has a pH of 14 instead of 7.",
+            "This option incorrectly claims that an acidic solution has a pH equal to 7, which is actually neutral."
+          ],
+          "source_ref": "Ch 02 · p.14",
+          "quote": "A neutral solution has a pH of exactly 7, while an acidic solution has a pH less than 7 and a basic solution a pH more than 7."
+        },
+        {
+          "id": "q30_219",
+          "question": "Which of the following correctly identifies the chemical name and formula of baking soda along with the hydrated formula of washing soda?",
+          "options": [
+            "Sodium carbonate (Na₂CO₃) and Sodium hydrogencarbonate (NaHCO₃)",
+            "Sodium hydrogencarbonate (NaHCO₃) and Washing soda (Na₂CO₃·10H₂O)",
+            "Sodium bicarbonate (Na₂CO₃) and Soda ash (NaHCO₃·7H₂O)",
+            "Potassium hydrogen carbonate (KHCO₃) and Potassium carbonate (K₂CO₃)"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall that baking soda is a basic salt derived from sodium chloride and releases carbon dioxide when heated.",
+          "explanation": "Baking soda is sodium hydrogencarbonate (NaHCO₃), and washing soda is Na₂CO₃·10H₂O.",
+          "distractor_reasons": [
+            "Incorrect because it swaps the names; baking soda is hydrogencarbonate, not carbonate.",
+            "",
+            "Incorrect due to wrong metal ion (potassium instead of sodium) and incorrect formulas.",
+            "Incorrect because baking soda contains sodium, not potassium."
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "The chemical name of the compound is sodium hydrogencarbonate (NaHCO₃)."
+        },
+        {
+          "id": "q30_220",
+          "question": "Which statement accurately describes 'water of crystallisation'?",
+          "options": [
+            "The variable amount of water that evaporates when a salt is heated",
+            "The fixed number of water molecules present in one formula unit of a salt",
+            "The liquid water used to dissolve a salt before it forms crystals",
+            "The total mass of water required to convert a hydrated salt into its anhydrous form"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the definition provided regarding the specific count of water molecules associated with a single unit of a salt.",
+          "explanation": "a: Incorrect because water of crystallisation is fixed, not variable. b: Correct as it matches the definition exactly. c: Incorrect because this refers to dissolution, not the structural water in crystals. d: Incorrect because the definition focuses on the count per formula unit, not the total mass for conversion.",
+          "distractor_reasons": [
+            "Incorrect because water of crystallisation is a fixed number, not a variable amount.",
+            "",
+            "Incorrect because this refers to the process of dissolving, not the structural water within crystals.",
+            "Incorrect because the definition specifies the count per formula unit, not the total mass for conversion."
+          ],
+          "source_ref": "Ch 02 · p.14",
+          "quote": "Water of crystallisation is the fixed number of water molecules present in one formula unit of a salt."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-02-acids-bases-and-salts-medium-31",
+      "title": "Ch 02. Acids, Bases and Salts · Medium (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q31_221",
+          "question": "When a curry stain on white cloth turns reddish-brown upon scrubbing with soap and reverts to yellow after washing with water, what explains this behavior?",
+          "options": [
+            "Turmeric acts as an indicator that changes color in basic solutions like soap",
+            "Soap contains turmeric which reacts with water to form a red compound",
+            "Washing soda removes the stain by chemically altering the fabric fibers",
+            "The heat generated during scrubbing causes the natural dye to oxidize into brown"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that turmeric is a natural substance used to detect acids and bases.",
+          "explanation": "Option A is correct because turmeric acts as an acid-base indicator turning red in basic conditions. Option B is incorrect because soap does not contain turmeric; the stain itself does. Option C is incorrect because washing soda affects water hardness, not fabric fibers or dye color reversibility in this context. Option D is incorrect because oxidation by heat is not the mechanism described for the color change.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because soap does not contain turmeric; the curry stain itself contains the indicator.",
+            "Incorrect because washing soda's primary role here is removing soap, not chemically altering fabric fibers to remove stains.",
+            "Incorrect because the color change is due to pH interaction with an indicator, not thermal oxidation."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "There are many other natural materials like red cabbage leaves, turmeric... which indicate the presence of acid or base in a solution. These are called acid-base indicators"
+        },
+        {
+          "id": "q31_222",
+          "question": "Which of the following statements accurately describes alkalis based on their chemical behavior?",
+          "options": [
+            "Alkalis are bases that do not dissolve in water.",
+            "Alkalis are bases that dissolve in water and generate hydroxide ions.",
+            "Alkalis are substances that turn red litmus paper blue but do not conduct electricity.",
+            "Alkalis are only found in concentrated forms and never exist as solutions."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the definition of an alkali given in the text regarding solubility and ion generation.",
+          "explanation": "a: Incorrect because the text explicitly states that alkalis are bases that dissolve in water.\nb: Correct as it matches the text's definition of alkalis generating OH- ions when dissolved.\nc: Incorrect because while they turn red litmus blue, the defining characteristic mentioned is solubility and ion generation, not just litmus response.\nd: Incorrect because the text implies they exist as solutions (e.g., NaOH(aq)).",
+          "distractor_reasons": [
+            "",
+            "",
+            "Incorrect because the text defines alkalis primarily by their solubility and ion generation, not just litmus response.",
+            "Incorrect because the text discusses them as solutions (e.g., NaOH(aq))."
+          ],
+          "source_ref": "Ch 02 · p.6",
+          "quote": "Bases which are soluble in water are called alkalis."
+        },
+        {
+          "id": "q31_223",
+          "question": "What occurs when excess carbon dioxide gas is passed through lime water?",
+          "options": [
+            "A white precipitate forms and the solution remains cloudy.",
+            "The initial white precipitate dissolves to form a clear solution.",
+            "No reaction takes place and the liquid stays colourless.",
+            "A black solid deposits at the bottom of the test tube."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that calcium carbonate is insoluble but reacts further with excess CO₂ to form a soluble compound.",
+          "explanation": "Passing CO₂ through lime water (Ca(OH)₂) produces a white precipitate of calcium carbonate (CaCO₃) and water. Passing excess CO₂ converts it into soluble calcium hydrogencarbonate (Ca(HCO₃)₂).",
+          "distractor_reasons": [
+            "Incorrect because the initial precipitate forms first, but excess CO₂ causes it to dissolve.",
+            "",
+            "Incorrect because a reaction definitely occurs between CO₂ and lime water.",
+            "Incorrect because the product is colourless, not black."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "On passing excess carbon dioxide the following reaction takes place: CaCO3(s) + H2O(l) + CO2(g) → Ca(HCO3)2(aq) (Soluble in water)"
+        },
+        {
+          "id": "q31_224",
+          "question": "What observation occurs when dilute hydrochloric acid is added slowly to copper oxide, and what defines metallic oxides as basic?",
+          "options": [
+            "The solution turns blue-green due to salt formation, and they are called basic because they react with acids like bases do.",
+            "The solution turns red due to heat generation, and they are called basic because they dissolve in water.",
+            "The solution remains colourless as no reaction occurs, and they are called basic because they contain hydrogen ions.",
+            "The solution bubbles vigorously releasing oxygen, and they are called basic because they neutralize all acids."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific color change mentioned in the text and the analogy used to define 'basic' behavior.",
+          "explanation": "The copper oxide dissolves and the solution turns blue-green due to the formation of copper(II) chloride. Metallic oxides are called basic oxides because they react with acids to form salts and water, similar to how a base reacts with an acid.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the solution turns blue-green, not red, and metallic oxides do not dissolve in water themselves.",
+            "Incorrect because a reaction does occur forming copper(II) chloride, and basic oxides do not contain hydrogen ions.",
+            "Incorrect because oxygen is not evolved and the reaction produces salt and water, not just neutralization."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "The blue-green colour of the solution is due to the formation of copper(II) chloride in the reaction... Since metallic oxides react with acids to give salts and water, similar to the reaction of a base with an acid, metallic oxides are said to be basic oxides."
+        },
+        {
+          "id": "q31_225",
+          "question": "What conclusion can be drawn about the nature of non-metallic oxides based on their reaction with bases?",
+          "options": [
+            "They are acidic in nature because they react with bases to form a salt and water.",
+            "They are basic in nature because they dissolve readily in water to release hydroxide ions.",
+            "They are neutral substances that do not change the color of litmus paper.",
+            "They generate hydronium ions when dissolved in water to act as acids."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Think about the similarity between this reaction and the standard acid-base reaction pattern mentioned in the text.",
+          "explanation": "a: Correct. The text explicitly states that because non-metallic oxides react with bases to produce a salt and water (similar to an acid), they are considered acidic.",
+          "distractor_reasons": [
+            "",
+            "Incorrect. Metallic oxides are described as basic, not non-metallic ones, and the text does not claim non-metallic oxides release hydroxide ions.",
+            "Incorrect. The text implies they act as acids by reacting with bases, which contradicts them being neutral.",
+            "Incorrect. The text associates acid generation (H+ ions) with acids themselves, not non-metallic oxides."
+          ],
+          "source_ref": "Ch 02 · p.5",
+          "quote": "Since this is similar to the reaction between a base and an acid, we can conclude that non-metallic oxides are acidic in nature."
+        },
+        {
+          "id": "q31_226",
+          "question": "Which mechanism described in the text explains how toothpastes prevent tooth decay?",
+          "options": [
+            "They act as antacids to neutralise excess acid produced by bacteria",
+            "They increase the concentration of hydroxide ions in the mouth",
+            "They dissolve calcium hydroxyapatite to strengthen enamel structure",
+            "They lower the pH level below 5.5 to kill remaining food particles"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that tooth decay occurs when pH drops below 5.5 due to bacterial acid production.",
+          "explanation": "a: Correct; the text states toothpastes are generally basic and neutralise excess acid.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; while toothpastes contain bases, the specific mechanism described is neutralising acid rather than just increasing OH- concentration.",
+            "Incorrect; the text states enamel is corroded by low pH, not strengthened by dissolving.",
+            "Incorrect; lowering the pH would cause decay, whereas preventing it requires raising or neutralising the pH."
+          ],
+          "source_ref": "Ch 02 · p.9",
+          "quote": "Using toothpastes, which are generally basic, for cleaning the teeth can neutralise the excess acid and prevent tooth decay."
+        },
+        {
+          "id": "q31_227",
+          "question": "Which statement accurately describes the formation of products in the chlor-alkali process?",
+          "options": [
+            "Chlorine gas is released at the anode, while hydrogen gas and sodium hydroxide form near the cathode.",
+            "Sodium hydroxide is produced at the anode, and chlorine gas forms near the cathode.",
+            "Hydrogen ions are generated directly from dry HCl gas without the presence of water.",
+            "All three products—chlorine, hydrogen, and sodium hydroxide—are formed exclusively at the anode."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that electricity splits brine into specific gases at different electrodes and a solution near one electrode.",
+          "explanation": "a: Correct. The text explicitly states chlorine forms at the anode, while hydrogen and sodium hydroxide form near the cathode.\nb: Incorrect. Sodium hydroxide forms near the cathode, not the anode, and chlorine forms at the anode, not the cathode.\nc: Incorrect. The text notes that hydrogen ions cannot exist alone and require water to form hydronium ions; dry HCl gas does not produce them on its own.\nd: Incorrect. Hydrogen gas is produced at the cathode, not the anode, so not all products form exclusively at the anode.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because sodium hydroxide forms near the cathode, while chlorine forms at the anode.",
+            "Incorrect because hydrogen ions require water to exist as hydronium ions; dry HCl gas does not produce them alone.",
+            "Incorrect because hydrogen gas is produced at the cathode, meaning not all products form exclusively at the anode."
+          ],
+          "source_ref": "Ch 02 · p.11",
+          "quote": "Chlorine gas is given off at the anode, and hydrogen gas at the cathode. Sodium hydroxide solution is formed near the cathode."
+        },
+        {
+          "id": "q31_228",
+          "question": "Which of the following statements correctly describes the manufacture of bleaching powder and one of its applications?",
+          "options": [
+            "It is made by reacting chlorine with dry slaked lime to bleach cotton and linen.",
+            "It is formed when chlorine gas reacts with wet calcium hydroxide to produce paper pulp.",
+            "It is synthesized from sodium chloride and used as a mild acid for cooking.",
+            "It is produced by heating baking soda to remove water molecules from gypsum."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific reactants mentioned in the chlor-alkali process section and match them with the textile industry uses listed.",
+          "explanation": "Bleaching powder (CaOCl₂) is produced by the action of chlorine on dry slaked lime (Ca(OH)₂). It is used for bleaching cotton and linen in the textile industry (or wood pulp in paper factories and washed clothes in laundry), as an oxidising agent in chemical industries, and to make drinking water free from germs.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because bleaching powder is made from dry slaked lime, not wet calcium hydroxide, and its primary use listed is for cotton/linen, not paper pulp specifically in that context.",
+            "Incorrect because the compound is formed from chlorine and calcium compounds, not sodium chloride directly, and it acts as a bleaching agent rather than a mild acid.",
+            "Incorrect because this describes baking soda (sodium hydrogencarbonate), which decomposes to form carbon dioxide, whereas bleaching powder involves chlorine."
+          ],
+          "source_ref": "Ch 02 · p.11",
+          "quote": "Bleaching powder is produced by the action of chlorine on dry slaked lime [Ca(OH)2]."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-02-acids-bases-and-salts-hard-32",
+      "title": "Ch 02. Acids, Bases and Salts · Hard (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q32_229",
+          "question": "Which statement accurately describes the relationship between the parent acid/base strength and the pH of a salt solution?",
+          "options": [
+            "Salts formed from a strong acid and weak base are neutral with pH 7.",
+            "Salts formed from a strong base and weak acid are acidic with pH less than 7.",
+            "Salts formed from a weak acid and weak base have a pH value of exactly 7.",
+            "Salts formed from a strong acid and weak base are acidic with pH value less than 7."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Recall the specific rule regarding salts made from a strong acid paired with a weak base.",
+          "explanation": "The text explicitly states that salts of a strong acid and weak base are acidic with pH less than 7, making option 3 correct. Option 1 is incorrect because such salts are acidic, not neutral. Option 2 is incorrect because salts of a strong base and weak acid are basic, not acidic. Option 4 is incorrect because the text does not mention weak acid/weak base combinations resulting in pH 7.",
+          "distractor_reasons": [
+            "The text states that salts of a strong acid and weak base are acidic with pH less than 7, not neutral.",
+            "The text indicates that salts of a strong base and weak acid are basic with pH more than 7, not acidic.",
+            "The provided excerpts do not state that salts formed from weak acid and weak base have a pH of exactly 7.",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.10",
+          "quote": "salts of a strong acid and weak base are acidic with pH value less than 7"
+        },
+        {
+          "id": "q32_230",
+          "question": "When comparing two acid solutions of identical molar concentration, how does the hydronium ion concentration determine whether an acid is classified as strong or weak?",
+          "options": [
+            "An acid is strong if it generates a higher hydronium ion concentration and results in a lower pH value.",
+            "An acid is strong if it generates a lower hydronium ion concentration and results in a higher pH value.",
+            "An acid is strong if it generates equal hydronium ion concentrations regardless of its molecular structure.",
+            "An acid is strong if it produces fewer hydronium ions compared to the number of molecules dissolved."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that 'strong' implies a greater release of ions and 'lower pH' corresponds to higher acidity.",
+          "explanation": "At the same concentration (such as one molar), strong acids like hydrochloric acid give rise to more H⁺ ions, whereas weak acids like acetic acid produce fewer H⁺ ions. The higher the hydronium ion concentration in a solution, the lower is its pH value.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because strong acids produce more H⁺ ions, not fewer, leading to a lower, not higher, pH.",
+            "Incorrect because the classification depends on the relative number of ions produced, not equal concentrations from all acids.",
+            "Incorrect because producing 'fewer' ions is the definition of a weak acid, not a strong one."
+          ],
+          "source_ref": "Ch 02 · p.7",
+          "quote": "\"Higher the hydronium ion concentration, lower is the pH value.\""
+        },
+        {
+          "id": "q32_231",
+          "question": "Which statement accurately explains why aqueous acid solutions conduct electricity and what specific safety precaution must be observed when mixing concentrated acids with water?",
+          "options": [
+            "Acidic solutions conduct electricity because they contain H⁺ ions, and during mixing, the acid should always be added to water slowly with constant stirring due to heat generation.",
+            "The presence of OH⁻ ions causes conductivity in bases, so both acids and bases must be diluted by adding water slowly to them to prevent splashing.",
+            "Electricity is conducted by electrons moving freely in the solution, which means concentrated acids can be mixed with water without any special care as long as stirring is used.",
+            "Dissolving salts creates H⁺ ions that allow conductivity, so the only safety rule for dilution is to add the acid to the beaker while keeping the container away from direct sunlight."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that conductivity requires mobile charged particles and that dissolving concentrated acids releases significant heat.",
+          "explanation": "a: Correct; it correctly identifies H⁺ ions as the cause of conductivity and the 'acid to water' rule due to exothermicity.\nb: Incorrect; while bases do have OH⁻ ions, the primary safety risk described is specific to the exothermic nature of concentrated acid dilution, not a general rule for both regarding adding water slowly.\nc: Incorrect; electrical conduction in solutions is carried by ions, not electrons, and mixing concentrated acids requires strict precautions.\nd: Incorrect; conductivity involves ions (H⁺), not just salts, and direct sunlight is irrelevant to the primary safety hazard of heat generation.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text emphasizes that acids produce H⁺ ions for conductivity, whereas bases produce OH⁻ ions.",
+            "Incorrect because electrical current in solutions is carried by ions, not electrons, and concentrated acids require careful handling.",
+            "Incorrect because the text states that dry HCl gas does not conduct electricity and the main safety concern is heat from exothermic mixing."
+          ],
+          "source_ref": "Ch 02 · p.5",
+          "quote": "The electric current is carried through the acidic solution by ions. Since the cation present in acids is H⁺, this suggests that acids produce hydrogen ions, H⁺(aq), in solution..."
+        },
+        {
+          "id": "q32_232",
+          "question": "Which of the following statements accurately describes the role of pH or acidity in the scenarios involving acid rain, stomach indigestion, bee stings, and nettle stings?",
+          "options": [
+            "When rainwater with a pH below 5.6 flows into rivers and lowers their pH, causing difficulty for aquatic life, while excess hydrochloric acid in the stomach during indigestion is neutralized by mild bases like magnesium hydroxide.",
+            "A bee sting injects methanoic acid which is relieved by rubbing with nettle leaves, whereas a nettle sting releases baking soda that causes burning pain requiring antacids for relief.",
+            "Both bee stings and nettle stings inject an excess of hydrochloric acid into the skin, which can be treated using strong bases like concentrated sodium hydroxide to achieve rapid neutralization.",
+            "Acid rain with a pH above 5.6 makes river water more alkaline, helping aquatic life, while stomach indigestion is caused by a lack of acid that requires acidic remedies for pain relief."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific pH threshold for 'acid rain' (<5.6) and identify the chemical nature (acid vs base) injected by bees versus nettles.",
+          "explanation": "(a) When rainwater has a pH below 5.6, it is called acid rain, and flowing into rivers lowers the river water's pH, making the survival of aquatic life difficult. (b) During indigestion, the stomach produces excess hydrochloric acid causing pain and irritation, which is neutralised using mild basic antacids like magnesium hydroxide (Milk of magnesia). (c) A honey-bee sting leaves an acid that can be relieved with a mild base like baking soda, whereas the stinging hair of nettle leaves injects methanoic acid causing burning pain.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because bee stings inject acid relieved by a base (baking soda), not nettle leaves, and nettle stings inject methanoic acid causing pain, not relieving it with baking soda.",
+            "Incorrect because bee stings inject acid requiring mild bases for relief, not strong ones like sodium hydroxide, and nettles do not inject hydrochloric acid.",
+            "Incorrect because acid rain has a pH below 5.6 which lowers river water pH making life difficult, not above 5.6 which would help."
+          ],
+          "source_ref": "Ch 02 · p.8",
+          "quote": "When rainwater is less than 5.6, it is called acid rain... The survival of aquatic life in such rivers becomes difficult."
+        },
+        {
+          "id": "q32_233",
+          "question": "Which chemical equation correctly represents the decomposition of baking soda (sodium hydrogencarbonate) when it is heated during cooking?",
+          "options": [
+            "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂",
+            "NaHCO₃ + H⁺ → CO₂ + H₂O + Sodium salt of acid",
+            "2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂",
+            "Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the reaction where sodium hydrogencarbonate breaks down into a carbonate, water, and carbon dioxide upon application of heat.",
+          "explanation": "Option 1 is the exact decomposition reaction stated in the text. Option 2 describes baking powder reacting with an acid. Option 3 is the chlor-alkali process for making sodium hydroxide. Option 4 shows washing soda formation from anhydrous carbonate.",
+          "distractor_reasons": [
+            "",
+            "This equation shows baking soda reacting with an acid to form carbon dioxide, not its thermal decomposition.",
+            "This is the chlor-alkali process equation for producing sodium hydroxide from brine.",
+            "This equation describes the formation of washing soda (decahydrate) from anhydrous sodium carbonate."
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "2NaHCO₃ —(Heat)→ Na₂CO₃ + H₂O + CO₂"
+        },
+        {
+          "id": "q32_234",
+          "question": "Which statement accurately describes the composition of baking powder and the chemical change that occurs when it interacts with water or heat?",
+          "options": [
+            "Baking powder consists only of sodium hydrogencarbonate, which decomposes to form hydrogen gas.",
+            "Baking powder is a mixture of sodium hydrogencarbonate and an edible acid, reacting to release carbon dioxide.",
+            "Baking powder contains washing soda and ammonia, reacting to produce oxygen gas upon heating.",
+            "Baking powder is a pure substance made from sodium chloride, which dissolves in water without changing chemically."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that baking powder is not a single compound but a combination of ingredients used to create bubbles in baked goods.",
+          "explanation": "Baking powder is a mixture of baking soda (sodium hydrogencarbonate) and a mild edible acid such as tartaric acid. When heated or mixed in water, the reaction is NaHCO₃ + H⁺ → CO₂ + H₂O + Sodium salt of acid.",
+          "distractor_reasons": [
+            "Incorrect because baking powder contains an acid component and produces carbon dioxide, not hydrogen gas upon decomposition alone.",
+            "",
+            "Incorrect because washing soda and ammonia are related to sodium carbonate production, not baking powder's definition or reaction products.",
+            "Incorrect because baking powder is a mixture, not a pure substance derived solely from sodium chloride."
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "\"Baking powder is a mixture of baking soda (sodium hydrogencarbonate) and a mild edible acid such as tartaric acid.\""
+        },
+        {
+          "id": "q32_235",
+          "question": "Which of the following accurately describes the preparation method and primary industrial application of washing soda?",
+          "options": [
+            "Recrystallisation of sodium carbonate obtained by heating baking soda; used in glass, soap, and paper industries",
+            "Direct crystallisation from seawater; used for bleaching cotton and linen",
+            "Heating of sodium hydroxide solution; used as a mild non-corrosive basic salt for cooking",
+            "Precipitation using calcium chloride; used to remove temporary hardness of water"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that washing soda is the decahydrate form of sodium carbonate produced by recrystallisation, and baking soda (sodium hydrogencarbonate) must be heated first to obtain anhydrous sodium carbonate.",
+          "explanation": "a: Correctly combines the preparation via recrystallisation from heated baking soda with the specific industrial uses listed in the source. b: Incorrect because bleaching is a use of bleaching powder, and washing soda is not obtained directly from seawater crystallisation in this context. c: Incorrect because heating sodium hydroxide does not yield washing soda; baking soda is heated to get sodium carbonate first. d: Incorrect because washing soda removes permanent hardness, not temporary, and the preparation method described is wrong.",
+          "distractor_reasons": [
+            "",
+            "Bleaching cotton is a use of bleaching powder, not washing soda, and the preparation method cited does not match the recrystallisation process from heated baking soda.",
+            "Heating sodium hydroxide does not produce washing soda; washing soda is formed by recrystallising anhydrous sodium carbonate obtained by heating baking soda.",
+            "Washing soda removes permanent hardness, whereas temporary hardness is removed by boiling or adding soap, and the described precipitation method is inaccurate."
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "\"Sodium carbonate (washing soda) is used in glass, soap and paper industries.\""
+        },
+        {
+          "id": "q32_236",
+          "question": "When hydrated copper sulphate crystals (CuSO₄·5H₂O) are heated, what change occurs to their appearance, and how does the salt formed in the reaction between a metal and a base differ from that formed with an acid?",
+          "options": [
+            "The crystals turn white due to loss of water of crystallisation, and metal-base salts have a negative ion made of the metal and oxygen (e.g. Na₂ZnO₂).",
+            "The crystals remain blue because heating only removes surface moisture, while metal-acid salts are always soluble in water.",
+            "The crystals dissolve into a clear liquid upon heating, and both metal-acid and metal-base reactions produce hydrogen gas as a byproduct.",
+            "Heating causes the salt to turn white by gaining new molecules, and metal-base reactions do not evolve any gas during the process."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that heating hydrated salts removes their crystal water, changing color, and remember the specific product formed when zinc reacts with sodium hydroxide.",
+          "explanation": "Option A is correct because heating removes the five water molecules per formula unit, turning the blue crystals white, and metal-base reactions form salts where the anion includes the metal and oxygen (e.g., sodium zincate), unlike acid reactions which produce hydrogen gas.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because heating removes crystal water causing a color change to white, not just removing surface moisture, and metal-acid salts do not always contain hydrogen in their structure.",
+            "Incorrect because heating causes dehydration (color loss), not dissolution, and metal-base reactions like Zn + NaOH produce hydrogen gas.",
+            "Incorrect because heating removes water molecules causing the color to change from blue to white, and metal-base reactions do evolve hydrogen gas."
+          ],
+          "source_ref": "Ch 02 · p.13",
+          "quote": "On heating gypsum at 373 K, it loses water molecules... Five water molecules are present in one formula unit of copper sulphate."
+        }
+      ]
     }
   ],
   "notes": [
@@ -5665,6 +6232,294 @@
       "question": "In the reaction \\\\(2\\text{PbO(s)} + \\text{C(s)} \\rightarrow 2\\text{Pb(s)} + \\text{CO}_2\\text{(g)}\\\\), which substance is reduced and which is oxidised?",
       "answer": "Lead oxide (\\\\(\\text{PbO}\\\\)) is reduced to lead (\\\\(\\text{Pb}\\\\)), and carbon (\\\\(\\text{C}\\\\)) is oxidised to carbon dioxide (\\\\(\\text{CO}_2\\\\)).",
       "source_ref": "Ch 01 · p.14"
+    },
+    {
+      "id": "n193",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How do acids and bases differ in taste and in their effect on litmus?",
+      "answer": "Acids are sour in taste and turn blue litmus red, whereas bases are bitter in taste and turn red litmus blue.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n194",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "From what source is litmus extracted, and what is its colour in a neutral solution?",
+      "answer": "Litmus solution is a purple dye extracted from lichen, a plant belonging to the division Thallophyta, and its colour is purple when the solution is neither acidic nor basic.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n195",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Name two natural indicators other than litmus and two synthetic acid-base indicators.",
+      "answer": "Natural indicators include turmeric, red cabbage leaves, and the coloured petals of flowers such as Hydrangea, Petunia, and Geranium, while synthetic indicators include methyl orange and phenolphthalein.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n196",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are olfactory indicators? Give two examples.",
+      "answer": "Olfactory indicators are substances whose odour changes in acidic or basic media. Examples include onion, vanilla essence, and clove oil.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n197",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is a neutralisation reaction? Write its general word equation.",
+      "answer": "A neutralisation reaction is a reaction between an acid and a base to produce a salt and water, where the effect of a base is nullified by an acid and vice-versa. Its general equation is: Base + Acid → Salt + Water.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n198",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "On the pH scale, what values represent neutral, acidic, and basic solutions?",
+      "answer": "On the pH scale (generally from 0 to 14), a neutral solution has a pH of exactly 7, an acidic solution has a pH less than 7, and a basic solution has a pH more than 7.",
+      "source_ref": "Ch 02 · p.8"
+    },
+    {
+      "id": "n199",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the chemical name and formula of baking soda, and what is the chemical formula of washing soda?",
+      "answer": "Baking soda is sodium hydrogencarbonate (NaHCO₃), and washing soda is Na₂CO₃·10H₂O.",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n200",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is meant by \"water of crystallisation\"?",
+      "answer": "Water of crystallisation is the fixed number of water molecules present in one formula unit of a salt.",
+      "source_ref": "Ch 02 · p.13"
+    },
+    {
+      "id": "n201",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why does a curry stain on a white cloth turn reddish-brown when scrubbed with soap, and turn yellow again when washed with plenty of water?",
+      "answer": "Curry contains turmeric (a natural indicator), and soap is basic in nature, which turns the stain reddish-brown; washing with plenty of water removes the soap so the stain returns to yellow.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n202",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is an alkali, and what are its general properties? Give two examples.",
+      "answer": "An alkali is a base that dissolves in water; alkalis are soapy to touch, bitter, and corrosive. Examples include potassium hydroxide (KOH) and magnesium hydroxide (Mg(OH)₂) (as well as sodium hydroxide, calcium hydroxide, and ammonium hydroxide).",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n203",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What happens when carbon dioxide gas is passed through lime water, and what happens if excess carbon dioxide is passed?",
+      "answer": "Passing CO₂ through lime water (Ca(OH)₂) produces a white precipitate of calcium carbonate (CaCO₃) and water. Passing excess CO₂ converts it into soluble calcium hydrogencarbonate (Ca(HCO₃)₂).",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n204",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is observed when dilute hydrochloric acid is added slowly to copper oxide, and why are metallic oxides classified as basic oxides?",
+      "answer": "The copper oxide dissolves and the solution turns blue-green due to the formation of copper(II) chloride. Metallic oxides are called basic oxides because they react with acids to form salts and water, similar to how a base reacts with an acid.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n205",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why are non-metallic oxides considered acidic in nature?",
+      "answer": "Non-metallic oxides react with a base (such as carbon dioxide reacting with calcium hydroxide) to produce a salt and water, which is similar to the reaction between an acid and a base.",
+      "source_ref": "Ch 02 · p.5"
+    },
+    {
+      "id": "n206",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What causes tooth decay in terms of pH, and how does toothpaste help prevent it?",
+      "answer": "Tooth decay starts when the pH of the mouth drops below 5.5, as bacteria produce acids by degrading sugar and food particles, which corrodes tooth enamel (calcium hydroxyapatite). Toothpastes are generally basic and neutralise the excess acid to prevent tooth decay.",
+      "source_ref": "Ch 02 · p.9"
+    },
+    {
+      "id": "n207",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the chlor-alkali process, and where are its products formed?",
+      "answer": "In the chlor-alkali process, electricity is passed through an aqueous solution of sodium chloride (brine), decomposing it to form sodium hydroxide, chlorine gas, and hydrogen gas. Chlorine gas is given off at the anode, hydrogen gas is given off at the cathode, and sodium hydroxide solution is formed near the cathode.",
+      "source_ref": "Ch 02 · p.11"
+    },
+    {
+      "id": "n208",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How is bleaching powder manufactured, and what are two of its uses?",
+      "answer": "Bleaching powder (CaOCl₂) is produced by the action of chlorine on dry slaked lime (Ca(OH)₂). It is used for bleaching cotton and linen in the textile industry (or wood pulp in paper factories and washed clothes in laundry), as an oxidising agent in chemical industries, and to make drinking water free from germs.",
+      "source_ref": "Ch 02 · p.11"
+    },
+    {
+      "id": "n209",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does the pH of a salt solution depend on the strengths of the acid and base used to form it?",
+      "answer": "Salts of a strong acid and a strong base are neutral with a pH of 7; salts of a strong acid and a weak base are acidic with a pH less than 7; and salts of a strong base and a weak acid are basic with a pH more than 7.",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n210",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What distinguishes a strong acid from a weak acid, and how does hydronium ion concentration relate to pH?",
+      "answer": "At the same concentration (such as one molar), strong acids like hydrochloric acid give rise to more H⁺ ions, whereas weak acids like acetic acid produce fewer H⁺ ions. The higher the hydronium ion concentration in a solution, the lower is its pH value.",
+      "source_ref": "Ch 02 · p.7"
+    },
+    {
+      "id": "n211",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why do aqueous solutions of acids and bases conduct electricity, and why must concentrated acids or bases be mixed with water carefully?",
+      "answer": "Acidic and basic solutions in water conduct electricity because they produce hydrogen (H⁺(aq)) and hydroxide (OH⁻(aq)) ions, respectively. Mixing concentrated acids or bases with water is a highly exothermic process, so acid must always be added slowly to water with constant stirring.",
+      "source_ref": "Ch 02 · p.5"
+    },
+    {
+      "id": "n212",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Describe how pH is involved in (a) acid rain and aquatic life, (b) stomach indigestion, and (c) bee stings and nettle stings.",
+      "answer": "(a) When rainwater has a pH below 5.6, it is called acid rain, and flowing into rivers lowers the river water's pH, making the survival of aquatic life difficult. (b) During indigestion, the stomach produces excess hydrochloric acid causing pain and irritation, which is neutralised using mild basic antacids like magnesium hydroxide (Milk of magnesia). (c) A honey-bee sting leaves an acid that can be relieved with a mild base like baking soda, whereas the stinging hair of nettle leaves injects methanoic acid causing burning pain.",
+      "source_ref": "Ch 02 · p.9"
+    },
+    {
+      "id": "n213",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Write the chemical equation for producing baking soda from sodium chloride, and show what happens when baking soda is heated during cooking.",
+      "answer": "Baking soda is produced via NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃. When heated during cooking, it decomposes as 2NaHCO₃ --(Heat)--> Na₂CO₃ + H₂O + CO₂.",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n214",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is baking powder, and what reaction takes place when it is heated or mixed in water?",
+      "answer": "Baking powder is a mixture of baking soda (sodium hydrogencarbonate) and a mild edible acid such as tartaric acid. When heated or mixed in water, the reaction is NaHCO₃ + H⁺ → CO₂ + H₂O + Sodium salt of acid.",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n215",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How is washing soda prepared from sodium carbonate, and what are its four main uses?",
+      "answer": "Recrystallisation of sodium carbonate (obtained by heating baking soda) yields washing soda: Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O. It is used: (i) in glass, soap, and paper industries; (ii) in manufacturing sodium compounds such as borax; (iii) as a domestic cleaning agent; and (iv) for removing permanent hardness of water.",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n216",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 02. Acids, Bases and Salts",
+      "chapter_slug": "ch-02-acids-bases-and-salts",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What happens when hydrated copper sulphate crystals are heated, and how does the salt formed when a metal reacts with an acid differ from that formed when a metal reacts with a base?",
+      "answer": "Heating blue hydrated copper sulphate crystals (CuSO₄·5H₂O) removes their water of crystallisation, causing the salt to turn white. When an acid reacts with a metal, the metal displaces hydrogen as hydrogen gas and forms a salt; when a base reacts with a metal, hydrogen gas is evolved alongside a salt whose negative ion is composed of the metal and oxygen (for example, 2NaOH + Zn → Na₂ZnO₂ + H₂).",
+      "source_ref": "Ch 02 · p.13"
     },
     {
       "id": "n1",
