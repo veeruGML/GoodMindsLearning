@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T09:23:35+00:00",
+  "generated_at": "2027-01-01T10:00:02+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 24,
-    "total_questions": 190,
+    "total_quizzes": 27,
+    "total_questions": 214,
     "blocked_questions": 0,
-    "total_notes": 192
+    "total_notes": 216
   },
   "quizzes": [
     {
@@ -4502,6 +4502,573 @@
           "quote": "On heating gypsum at 373 K, it loses water molecules... Five water molecules are present in one formula unit of copper sulphate."
         }
       ]
+    },
+    {
+      "id": "en-science-ch-03-metals-and-non-metals-easy-33",
+      "title": "Ch 03. Metals and Non metals · Easy (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q33_237",
+          "question": "Which metal can be drawn into thin wires to form a wire approximately 2 km long from just one gram?",
+          "options": [
+            "Silver",
+            "Gold",
+            "Copper",
+            "Iron"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the most ductile metal mentioned in relation to drawing wires.",
+          "explanation": "Malleability is the property of metals by which they can be beaten into thin sheets. Ductility is the ability of metals to be drawn into thin wires, and gold is the most ductile metal—a wire of about 2 km length can be drawn from one gram of gold.",
+          "distractor_reasons": [
+            "Silver is highly malleable but not the most ductile metal capable of forming such a long wire.",
+            "",
+            "Copper is used for electrical circuits but cannot form a 2 km wire from one gram as easily as gold.",
+            "Iron is generally harder and less ductile than gold, making it unsuitable for such fine drawing."
+          ],
+          "source_ref": "Ch 03 · p.1",
+          "quote": "Gold is the most ductile metal. You will be surprised to know that a wire of about 2 km length can be drawn from one gram of gold."
+        },
+        {
+          "id": "q33_238",
+          "question": "Which metals are identified as the best conductors of heat, while lead and mercury are noted as comparatively poor conductors?",
+          "options": [
+            "Iron and zinc",
+            "Silver and copper",
+            "Aluminium and magnesium",
+            "Gold and platinum"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific examples given in the text regarding heat conduction properties.",
+          "explanation": "Silver and copper are the best conductors of heat, whereas lead and mercury are comparatively poor conductors of heat.",
+          "distractor_reasons": [
+            "Iron and zinc are not explicitly cited as the best conductors in the text.",
+            "",
+            "Aluminium and magnesium are mentioned but not as the top conductors compared to silver and copper.",
+            "Gold and platinum are not listed in the text as the primary examples for heat conduction."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "The best conductors of heat are silver and copper. Lead and mercury are comparatively poor conductors of heat."
+        },
+        {
+          "id": "q33_239",
+          "question": "What defines a metal as sonorous?",
+          "options": [
+            "A metal that produces a sound when struck against a hard surface",
+            "A metal that shines brightly under direct sunlight",
+            "A metal that can be drawn into thin wires without breaking",
+            "A metal that conducts electricity efficiently through its structure"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Think about the specific action involving a hard surface and the resulting sound.",
+          "explanation": "a: Correctly defines sonority as producing sound on impact. b: Describes metallic lustre, not sonority. c: Describes ductility, not sonority. d: Describes electrical conductivity, not sonority.",
+          "distractor_reasons": [
+            "",
+            "This describes metallic lustre, which is about shining surfaces.",
+            "This describes ductility, the ability to be drawn into wires.",
+            "This describes electrical conductivity, a different physical property."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "The metals that produce a sound on striking a hard surface are said to be sonorous."
+        },
+        {
+          "id": "q33_240",
+          "question": "Which statement correctly identifies a metal and a non-metal that exist as liquids at room temperature?",
+          "options": [
+            "Mercury is the only liquid metal, while bromine is the only liquid non-metal.",
+            "Bromine is the only liquid metal, while mercury is the only liquid non-metal.",
+            "Both mercury and bromine are solids at room temperature.",
+            "Gallium and caesium are the only metals that exist as liquids at room temperature."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that most metals are solid, but one specific metal melts easily. Also, remember the unique liquid non-metal found in a red-brown bottle.",
+          "explanation": "a: Correctly identifies mercury as the only liquid metal and bromine as the only liquid non-metal. b: Incorrectly swaps the properties of mercury and bromine. c: Incorrect because both elements are liquids at room temperature. d: Incorrect because gallium and caesium are solids at room temperature, though they have low melting points.",
+          "distractor_reasons": [
+            "",
+            "Incorrectly swaps the classification of mercury and bromine regarding their state of matter.",
+            "Incorrect because both mercury and bromine are liquids, not solids, at room temperature.",
+            "Incorrect because gallium and caesium are solids at room temperature despite having low melting points."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "All metals except mercury exist as solids at room temperature."
+        },
+        {
+          "id": "q33_241",
+          "question": "Which of the following statements accurately describes the general physical properties of non-metals compared to metals?",
+          "options": [
+            "They are malleable, ductile, and good conductors of heat.",
+            "They are neither malleable nor ductile and are poor conductors of heat and electricity.",
+            "They are sonorous and have high melting points like most metals.",
+            "They are all gases at room temperature with no exceptions."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the opposite characteristics mentioned in the text regarding malleability, ductility, and conductivity.",
+          "explanation": "Non-metals have properties opposite to metals: they are neither malleable nor ductile, and they are bad conductors of heat and electricity, except for graphite, which conducts electricity.",
+          "distractor_reasons": [
+            "Incorrect because non-metals are generally not malleable or ductile.",
+            "",
+            "Incorrect because non-metals are typically not sonorous and do not share high melting points.",
+            "Incorrect because most non-metals are solids or liquids, not all gases."
+          ],
+          "source_ref": "Ch 03 · p.16",
+          "quote": "Non-metals have properties opposite to that of metals. They are neither malleable nor ductile. They are bad conductors of heat and electricity, except for graphite, which conducts electricity."
+        },
+        {
+          "id": "q33_242",
+          "question": "Which of the following statements accurately describes the relationship between minerals, ores, and gangue?",
+          "options": [
+            "Minerals are naturally occurring elements or compounds in the earth's crust, while ores are specific minerals containing a high percentage of extractable metal.",
+            "Gangue refers to the pure metals found within the earth's crust that require no processing before extraction.",
+            "Ores are impurities such as soil and sand that contaminate naturally occurring elements or compounds in the earth's crust.",
+            "Minerals are large amounts of impurities like soil and sand that must be removed from ores prior to metal extraction."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that minerals are natural occurrences, ores are valuable ones with high metal content, and gangue is the unwanted material.",
+          "explanation": "Option A correctly defines all three terms based on the source text. Option B is incorrect because gangue refers to impurities, not pure metals. Option C incorrectly swaps the definition of ore and gangue. Option D incorrectly defines minerals as impurities.",
+          "distractor_reasons": [
+            "",
+            "Incorrect: Gangue refers to impurities like soil and sand, not pure metals.",
+            "Incorrect: Ores are valuable minerals with high metal content, whereas gangue is the unwanted impurity.",
+            "Incorrect: Minerals are naturally occurring elements or compounds, not impurities."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "The elements or compounds, which occur naturally in the earth's crust, are known as minerals. At some places, minerals contain a very high percentage of a particular metal and the metal can be profitably extracted from it. These minerals are called ores."
+        },
+        {
+          "id": "q33_243",
+          "question": "Which statement accurately describes an amalgam?",
+          "options": [
+            "An alloy containing mercury as one of its components",
+            "A mixture of pure gold and silver used for jewellery",
+            "A compound formed when iron reacts with oxygen in moist air",
+            "A substance created by mixing carbon into pure iron to increase hardness"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific condition mentioned in the text regarding mercury and alloys.",
+          "explanation": "An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal. If one of the metals in an alloy is mercury, it is called an amalgam.",
+          "distractor_reasons": [
+            "",
+            "This describes gold jewellery making, not an amalgam.",
+            "This describes rusting or corrosion of iron.",
+            "This describes the creation of steel, not an amalgam."
+          ],
+          "source_ref": "Ch 03 · p.15",
+          "quote": "If one of the metals is mercury, then the alloy is known as an amalgam."
+        },
+        {
+          "id": "q33_244",
+          "question": "Which of the following is NOT a method used to prevent the rusting of iron?",
+          "options": [
+            "Painting",
+            "Oiling",
+            "Applying a coating of zinc",
+            "Mixing with carbon"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall that mixing iron with carbon creates steel, which is hard but not necessarily rust-proof compared to stainless steel or other specific coatings.",
+          "explanation": "Painting, oiling, and applying a zinc coating are all explicitly listed methods for preventing rust. Mixing with carbon produces standard steel, which can still rust unless further treated (like in stainless steel which uses nickel and chromium).",
+          "distractor_reasons": [
+            "",
+            "Painting is explicitly mentioned as a method to prevent rusting.",
+            "Applying a zinc coating (galvanisation) is explicitly mentioned as a method to prevent rusting.",
+            ""
+          ],
+          "source_ref": "Ch 03 · p.15",
+          "quote": "The rusting of iron can be prevented by painting, oiling, greasing, galvanising, chrome plating, anodising or making alloys."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-03-metals-and-non-metals-medium-34",
+      "title": "Ch 03. Metals and Non metals · Medium (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q34_245",
+          "question": "Which of the following statements accurately describes why physical properties alone are insufficient for classifying elements as metals or non-metals?",
+          "options": [
+            "Most elements with high melting points are non-metals, while those with low melting points are always metals.",
+            "Diamond is a metal because it conducts electricity, whereas graphite is a non-metal that does not conduct electricity.",
+            "Iodine behaves like a metal due to its lustrous appearance, and gallium melts at room temperature making it a non-metal.",
+            "Carbon exists as an allotrope where diamond has high melting points but graphite conducts electricity, showing exceptions in physical properties."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Focus on the specific examples of carbon's allotropes mentioned in the text that contradict general physical property rules.",
+          "explanation": "a: The text states elements can be classified more clearly by chemical properties because physical ones have many exceptions. b: Diamond is a non-metal (carbon) and does not conduct electricity, while graphite is a non-metal that does conduct electricity. c: Iodine is a non-metal that is lustrous, and gallium is a metal that melts on the palm.",
+          "distractor_reasons": [
+            "The text states elements can be classified more clearly by chemical properties because physical ones have many exceptions.",
+            "Diamond is a non-metal (carbon) and does not conduct electricity, while graphite is a non-metal that does conduct electricity.",
+            "Iodine is a non-metal that is lustrous, and gallium is a metal that melts on the palm.",
+            ""
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "Graphite, another allotrope of carbon, is a conductor of electricity."
+        },
+        {
+          "id": "q34_246",
+          "question": "Which of the following metal oxides is described as reacting with both acids and bases to form salts and water?",
+          "options": [
+            "Sodium oxide",
+            "Aluminium oxide",
+            "Copper oxide",
+            "Iron oxide"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that while most metal oxides are basic, a specific group including aluminium and zinc shows dual behaviour.",
+          "explanation": "Amphoteric oxides are metal oxides that show both acidic and basic behaviour, reacting with both acids and bases to form salts and water. Examples are aluminium oxide (Al₂O₃) and zinc oxide (ZnO). Aluminium oxide reacts with hydrochloric acid (Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O) and with sodium hydroxide (Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O).",
+          "distractor_reasons": [
+            "Sodium oxide is a basic oxide that dissolves in water to form alkalis but does not react with acids to form salts in the amphoteric sense.",
+            "",
+            "Copper oxide is a basic oxide that reacts only with acids, not with bases.",
+            "Iron oxide is primarily a basic oxide used in rusting contexts and does not exhibit amphoteric properties."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "Such metal oxides which react with both acids as well as bases to produce salts and water are known as amphoteric oxides."
+        },
+        {
+          "id": "q34_247",
+          "question": "What occurs when potassium or sodium reacts with cold water, and why are these metals stored in kerosene oil?",
+          "options": [
+            "They produce hydrogen gas that ignites immediately due to the heat released, so they are stored in kerosene to prevent accidental fires.",
+            "They form a protective oxide layer on their surface which prevents further reaction with water.",
+            "The heat generated is insufficient to ignite the hydrogen, causing the metal to float without burning.",
+            "They react slowly at ordinary temperatures and can be safely kept open for observation."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific behavior of potassium and sodium with cold water regarding heat and fire, and their storage method.",
+          "explanation": "Option a is correct because the text states the reaction is violent and exothermic, causing hydrogen to catch fire immediately. Option b is incorrect because it describes magnesium or iron, not potassium/sodium. Option c is incorrect because the heat IS sufficient to ignite hydrogen for these metals. Option d is incorrect because they react vigorously, not slowly.",
+          "distractor_reasons": [
+            "",
+            "Incorrect: This describes the behavior of magnesium and iron, not potassium and sodium.",
+            "Incorrect: The text explicitly states the heat evolved IS sufficient for hydrogen to catch fire.",
+            "Incorrect: Potassium and sodium react vigorously with cold water, making them unsafe to keep open."
+          ],
+          "source_ref": "Ch 03 · p.6",
+          "quote": "The reaction of calcium with water is less violent. The heat evolved is not sufficient for the hydrogen to catch fire."
+        },
+        {
+          "id": "q34_248",
+          "question": "Which balanced chemical equation correctly represents the reaction of iron with steam?",
+          "options": [
+            "Fe(s) + H₂O(g) → FeO(s) + H₂(g)",
+            "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)",
+            "2Fe(s) + 3H₂O(g) → Fe₂O₃(s) + 3H₂(g)",
+            "4Fe(s) + 3H₂O(g) → Fe₄O₃(s) + 6H₂(g)"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that iron reacts with steam to produce a specific type of oxide and hydrogen gas.",
+          "explanation": "Aluminium forms aluminium oxide and hydrogen gas (2Al(s) + 3H₂O(g) → Al₂O₃(s) + 3H₂(g)), and iron forms iron oxide and hydrogen gas (3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)).",
+          "distractor_reasons": [
+            "Incorrect because the stoichiometry and product formula do not match the reaction with steam.",
+            "",
+            "Incorrect because Fe₂O₃ is not the primary oxide formed when iron reacts directly with steam.",
+            "Incorrect due to wrong stoichiometric coefficients and an invalid oxide formula."
+          ],
+          "source_ref": "Ch 03 · p.6",
+          "quote": "3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)"
+        },
+        {
+          "id": "q34_249",
+          "question": "Which statement accurately describes the difference in electrical conductivity between copper and brass?",
+          "options": [
+            "Copper has higher electrical conductivity than brass because it is a pure metal, whereas brass is an alloy with lower conductivity.",
+            "Brass has higher electrical conductivity than copper because zinc enhances the flow of electric current in the mixture.",
+            "Both copper and brass have identical electrical conductivity since they are both made from metallic elements.",
+            "Copper is used for insulation while brass is used for wiring because alloys melt at lower temperatures than pure metals."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that pure metals generally conduct electricity better than their alloy counterparts.",
+          "explanation": "a: Correct. The text states copper is a pure metal with high conductivity, while brass (an alloy) has lower conductivity.\nb: Incorrect. The text explicitly states alloys like brass have lower electrical conductivity than pure metals.\nc: Incorrect. The text distinguishes between the two, stating they do not have identical conductivity.\nd: Incorrect. This reverses the actual use; copper is used for wiring (conducting), and insulation prevents current flow.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because alloys generally have lower electrical conductivity than pure metals.",
+            "Incorrect because the text explicitly differentiates between the conductivity of pure copper and brass alloy.",
+            "Incorrect because it reverses the actual application: copper conducts current while insulation prevents it."
+          ],
+          "source_ref": "Ch 03 · p.15",
+          "quote": "The electrical conductivity and melting point of an alloy is less than that of pure metals. For example, brass... are not good conductors of electricity whereas copper is used for making electrical circuits."
+        },
+        {
+          "id": "q34_250",
+          "question": "Which chemical reaction explains why silver articles turn black when kept in air?",
+          "options": [
+            "Silver reacts with sulphur to form silver sulphide",
+            "Silver reacts with oxygen to form silver oxide",
+            "Silver reacts with nitrogen to form silver nitride",
+            "Silver reacts with carbon dioxide to form silver carbonate"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Think about the specific black coating mentioned in the text and what element it forms with.",
+          "explanation": "Silver turns black by reacting with sulphur in the air to form silver sulphide. Copper reacts with moist carbon dioxide in the air to form a green coat of basic copper carbonate. Iron exposed to moist air for a long time develops a brown flaky coating called rust.",
+          "distractor_reasons": [
+            "",
+            "The text states silver reacts with sulphur, not oxygen.",
+            "There is no mention of silver reacting with nitrogen to form a black coating.",
+            "Silver does not react with carbon dioxide to form silver carbonate as described."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "Silver articles become black after some time when exposed to air. This is because it reacts with sulphur in the air to form a coating of silver sulphide."
+        },
+        {
+          "id": "q34_251",
+          "question": "Which of the following best explains why pure 24 carat gold is alloyed with silver or copper before making jewellery?",
+          "options": [
+            "Pure 24 carat gold is extremely soft and lacks the necessary hardness for durable ornaments.",
+            "Alloying increases the electrical conductivity of gold, making it better for circuits.",
+            "Mixing gold with other metals prevents rusting by creating a zinc-based protective layer.",
+            "Alloying lowers the melting point of gold to allow it to be welded easily like solder."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that pure gold is described as very soft in the text, which makes it unsuitable for specific uses like jewellery.",
+          "explanation": "a: Correct. The text explicitly states pure 24 carat gold is very soft and not suitable for making jewellery.\nb: Incorrect. The text notes alloys generally have less electrical conductivity than pure metals; this does not explain the jewellery use.\nc: Incorrect. Galvanisation involves zinc coating iron/steel, not alloying gold with silver or copper.\nd: Incorrect. While some alloys like solder have low melting points, the primary reason for gold alloying is hardness, not melting point reduction.",
+          "distractor_reasons": [
+            "",
+            "The text states alloys generally have less electrical conductivity than pure metals, and this property is unrelated to jewellery making.",
+            "Galvanisation refers to coating iron or steel with zinc, not alloying gold with silver or copper.",
+            "While some alloys like solder have low melting points, the text cites hardness as the reason for alloying gold."
+          ],
+          "source_ref": "Ch 03 · p.15",
+          "quote": "Pure gold, known as 24 carat gold, is very soft. It is, therefore, not suitable for making jewellery. It is alloyed with either silver or copper to make it hard."
+        },
+        {
+          "id": "q34_252",
+          "question": "Which statement accurately describes why ionic compounds exhibit high melting and boiling points?",
+          "options": [
+            "A considerable amount of energy is needed to break the strong inter-ionic attraction between positive and negative ions.",
+            "The rigid structure prevents any movement of particles within the solid state.",
+            "Electrostatic forces are completely overcome by heat, allowing free ion movement at room temperature.",
+            "Ionic compounds dissolve easily in solvents like kerosene and petrol due to their polar nature."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the energy requirement and the type of attraction mentioned when discussing melting and boiling points.",
+          "explanation": "Ionic compounds are formed by the transfer of electrons from a metal to a non-metal. They have high melting and boiling points because a considerable amount of energy is needed to break the strong inter-ionic attraction between their positive and negative ions.",
+          "distractor_reasons": [
+            "",
+            "This explains brittleness rather than high melting/boiling points.",
+            "Forces are only overcome by heat in the molten state, not at room temperature.",
+            "Ionic compounds are generally insoluble in non-polar solvents like kerosene."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "This is because a considerable amount of energy is required to break the strong inter-ionic attraction."
+        }
+      ]
+    },
+    {
+      "id": "en-science-ch-03-metals-and-non-metals-hard-35",
+      "title": "Ch 03. Metals and Non metals · Hard (8 Qs)",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q35_253",
+          "question": "Which mechanism explains how anodising enhances the corrosion resistance of aluminium?",
+          "options": [
+            "It creates a thick, protective oxide layer through electrolysis in dilute sulphuric acid.",
+            "It coats the metal with zinc to prevent oxygen from reaching the surface.",
+            "It uses dry air to form a natural barrier that stops further oxidation.",
+            "It involves heating the aluminium article until it melts and mixes with oil."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific electrolyte used and the reaction occurring at the anode to thicken the layer.",
+          "explanation": "a: Correct. Source [1] states that a clean aluminium article is electrolysed with dilute sulphuric acid to form a thicker protective oxide layer.\nb: Incorrect. This describes galvanisation, not anodising.\nc: Incorrect. Anodising requires an electrolyte and electrical current, not just exposure to dry air.\nd: Incorrect. The process involves electrolysis in acid, not melting the metal in oil.",
+          "distractor_reasons": [
+            "",
+            "This describes galvanisation, which uses a zinc coating, whereas anodising creates an oxide layer.",
+            "Exposure to dry air forms a thin natural layer, but anodising requires electrolysis in dilute sulphuric acid to create a thick layer.",
+            "Anodising involves electrolysis in acid, not heating the metal until it melts."
+          ],
+          "source_ref": "Ch 03 · p.5",
+          "quote": "During anodising, a clean aluminium article is made the anode and is electrolysed with dilute sulphuric acid. The oxygen gas evolved at the anode reacts with aluminium to make a thicker protective oxide layer."
+        },
+        {
+          "id": "q35_254",
+          "question": "Why do displacement reactions offer superior evidence for ranking metal reactivity compared to reactions with oxygen, water, or acids?",
+          "options": [
+            "Because all metals react readily with every reagent listed.",
+            "Because these methods allow precise measurement of heat evolved during the process.",
+            "Because they enable direct comparison where a more reactive metal displaces a less reactive one from its compound.",
+            "Because displacement reactions occur only in the molten state and not in solution."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that metals do not all react with oxygen, water, or acids; this limits their usefulness for ranking. Displacement allows direct comparison of reactivity.",
+          "explanation": "a: Incorrect because the text states 'all metals do not react' with these reagents, making them unsuitable for complete ranking. b: Incorrect because heat evolution is a characteristic of exothermic reactions but not the primary basis for establishing reactivity order in this context. c: Correct because the text explicitly states displacement gives better evidence when metal A displaces metal B, proving A is more reactive. d: Incorrect because displacement can occur in both solution and molten forms.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 03 · p.7",
+          "quote": "But all metals do not react with these reagents. So we were not able to put all the metal samples we had collected in decreasing order of their reactivity."
+        },
+        {
+          "id": "q35_255",
+          "question": "Why are sulphide and carbonate ores converted into oxides before reduction, and how do the conditions for roasting differ from calcination?",
+          "options": [
+            "Oxides are easier to reduce than sulphides or carbonates; roasting uses excess air while calcination uses limited air.",
+            "Sulphides and carbonates are more stable than oxides; roasting involves heating in limited air whereas calcination requires excess air.",
+            "Metals in the middle of the activity series do not react with oxygen; both processes require moderate heating in open flames.",
+            "Reduction cannot occur directly on sulphides or carbonates; both processes generate alkalis when heated."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that oxides are the preferred starting material for reduction and note the specific air requirements for each process.",
+          "explanation": "Oxide is not mentioned as an option.\nExcess air is used for roasting, not limited air.\nModerate heating is not specified for both processes.\nAlkalis are formed from oxide reactions with water, not from these thermal decomposition processes.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because sulphides and carbonates are less stable/easier to convert than oxides, and roasting uses excess air while calcination uses limited air.",
+            "Incorrect because the text states that metals in the middle of the activity series (like zinc) usually exist as sulphides or carbonates, not that they do not react with oxygen.",
+            "Incorrect because both processes involve heating metal compounds to form oxides and gases (SO2 or CO2), not alkalis."
+          ],
+          "source_ref": "Ch 03 · p.12",
+          "quote": "It is easier to obtain a metal from its oxide, as compared to its sulphides and carbonates. Therefore, prior to reduction, the metal sulphides and carbonates must be converted into metal oxides."
+        },
+        {
+          "id": "q35_256",
+          "question": "Which statement accurately describes the outcome of the reaction between iron(III) oxide and aluminium that enables its use in joining railway tracks?",
+          "options": [
+            "The reaction generates immense heat, producing molten iron that fills gaps to fuse metal surfaces.",
+            "The reaction produces a large volume of hydrogen gas which creates pressure to push the pieces together.",
+            "The reaction forms a stable aluminium oxide layer that acts as a permanent seal for the track joints.",
+            "The reaction occurs at room temperature without generating significant heat, allowing cold welding."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that the term 'thermit' implies extreme heat. The key is that the iron is produced in a liquid state to fill cracks.",
+          "explanation": "The thermit reaction is the highly exothermic displacement reaction of iron(III) oxide with aluminium (Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat). The heat evolved is so large that iron is produced in the molten state, allowing it to join railway tracks or cracked machine parts.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because hydrogen gas is not a product of this specific displacement reaction; iron and aluminium oxide are formed instead.",
+            "Incorrect because the primary function is the molten metal filling gaps, not an oxide layer sealing the joint.",
+            "Incorrect because the reaction is defined by its highly exothermic nature, generating enough heat to melt the iron."
+          ],
+          "source_ref": "Ch 03 · p.13",
+          "quote": "The amount of heat evolved is so large that the metals are produced in the molten state."
+        },
+        {
+          "id": "q35_257",
+          "question": "Which of the following accurately describes why carbon cannot reduce the oxides of highly reactive metals like sodium and aluminium?",
+          "options": [
+            "They possess a greater affinity for oxygen than carbon.",
+            "They react violently with carbon to form stable carbides at high temperatures.",
+            "Their oxide layers are too strong to be broken by carbon reduction.",
+            "Carbon is physically unable to reach the surface of their compounds during heating."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Think about the chemical bond strength or preference for oxygen between these specific metals and carbon.",
+          "explanation": "Metals such as sodium, magnesium, calcium, and aluminium have a greater affinity for oxygen than carbon, so carbon cannot reduce their oxides. They are extracted by electrolytic reduction—for example, sodium, magnesium, and calcium are obtained by electrolysing their molten chlorides, where the metal deposits at the cathode (Na⁺ + e⁻ → Na) and chlorine is liberated at the anode (2Cl⁻ → Cl₂ + 2e⁻), while aluminium is obtained by electrolytic reduction of aluminium oxide.",
+          "distractor_reasons": [
+            "",
+            "Carbon reacts with some metals to form carbides, but this does not prevent oxide reduction; it is a different reaction type.",
+            "The strength of the oxide layer itself is not the limiting factor; thermodynamics regarding oxygen affinity is.",
+            "Physical access during heating is irrelevant to the chemical impossibility of the reduction occurring."
+          ],
+          "source_ref": "Ch 03 · p.13",
+          "quote": "This is because these metals have more affinity for oxygen than carbon."
+        },
+        {
+          "id": "q35_258",
+          "question": "Which of the following statements accurately describes the outcome of electrolytic refining regarding impurities?",
+          "options": [
+            "Pure metal dissolves from the anode while insoluble impurities settle as mud at the bottom.",
+            "Insoluble impurities dissolve into the solution while pure metal deposits on the cathode.",
+            "All impurities, both soluble and insoluble, are deposited onto the cathode alongside pure metal.",
+            "The electrolyte remains unchanged because no dissolution or deposition of metals occurs during the process."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall what happens to the impure metal at the anode and where the non-dissolving bits go.",
+          "explanation": "{a: Correctly identifies that insoluble impurities settle as anode mud. b: Incorrect because insoluble impurities do not dissolve; soluble ones do. c: Incorrect because insoluble impurities are left behind, not deposited on the cathode. d: Incorrect because metal dissolution and deposition are central to the process.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because insoluble impurities settle at the bottom and do not dissolve into the solution.",
+            "Incorrect because only soluble impurities enter the solution; insoluble ones remain at the anode as mud.",
+            "Incorrect because the electrolyte changes composition due to metal dissolution and deposition."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "\"The soluble impurities go into the solution, whereas, the insoluble impurities settle down at the bottom of the anode and are known as anode mud.\""
+        },
+        {
+          "id": "q35_259",
+          "question": "Which set of conditions is required for iron to rust, as demonstrated by the three test tubes in Activity 3.14?",
+          "options": [
+            "Air and water both present",
+            "Water only without dissolved air",
+            "Dry air with no moisture",
+            "Water exposed to open air"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Observe which test tube shows rusting and note what substances are present in that specific tube.",
+          "explanation": "Iron nails rust in tube A (exposed to both air and water), but do not rust in tube B (water with no dissolved air) or tube C (dry air only), showing that both air and water are necessary for iron to rust.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the oil layer prevents air from dissolving in the water, so no rusting occurs here.",
+            "Incorrect because anhydrous calcium chloride absorbs moisture, leaving only dry air which cannot cause rusting.",
+            "Incorrect because the experiment specifically isolates variables; open air alone without controlled water exposure does not match the successful rusting condition shown."
+          ],
+          "source_ref": "Ch 03 · p.14",
+          "quote": "\"You will observe that iron nails rust in test tube A, but they do not rust in test tubes B and C. In the test tube A, the nails are exposed to both air and water.\""
+        },
+        {
+          "id": "q35_260",
+          "question": "Which of the following best describes why pure iron is not used directly for construction while the Iron Pillar at Qutub Minar remains rust-free?",
+          "options": [
+            "Pure iron becomes hard and strong when mixed with nickel and chromium, forming a material that resists corrosion.",
+            "Pure iron stretches easily when hot and lacks strength, so it is alloyed to enhance hardness and prevent rusting.",
+            "Pure iron has a very low melting point compared to its alloys, making it ideal for welding electrical circuits like solder.",
+            "Pure iron does not stretch when heated, and adding carbon increases its softness for easier shaping during construction."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the specific limitations of pure iron mentioned in relation to heat and strength, and how alloying addresses these.",
+          "explanation": "Pure iron is very soft and stretches easily when hot, but mixing it with about 0.05% carbon makes it hard and strong, and mixing it with nickel and chromium produces stainless steel, which is hard and rust-resistant. Solder, an alloy of lead and tin (Pb and Sn), has a low melting point and is used to weld electrical wires together. The Iron Pillar near Qutub Minar in Delhi—8 m high, weighing 6 tonnes (6000 kg), and built over 1600 years ago—is notable because ancient Indian iron workers developed a process that prevented it from rusting.",
+          "distractor_reasons": [
+            "This option incorrectly claims that mixing iron with nickel and chromium makes it hard; however, this specific combination produces stainless steel, not the carbon-enhanced iron found in the Pillar.",
+            "",
+            "This option incorrectly attributes low melting point properties to pure iron; solder (an alloy of lead and tin) has the low melting point, not pure iron.",
+            "This option is factually reversed as pure iron stretches easily when hot rather than resisting stretching, and adding carbon increases hardness, not softness."
+          ],
+          "source_ref": "Ch 03 · p.15",
+          "quote": "But it is never used in its pure state. This is because pure iron is very soft and stretches easily when hot."
+        }
+      ]
     }
   ],
   "notes": [
@@ -6520,6 +7087,294 @@
       "question": "What happens when hydrated copper sulphate crystals are heated, and how does the salt formed when a metal reacts with an acid differ from that formed when a metal reacts with a base?",
       "answer": "Heating blue hydrated copper sulphate crystals (CuSO₄·5H₂O) removes their water of crystallisation, causing the salt to turn white. When an acid reacts with a metal, the metal displaces hydrogen as hydrogen gas and forms a salt; when a base reacts with a metal, hydrogen gas is evolved alongside a salt whose negative ion is composed of the metal and oxygen (for example, 2NaOH + Zn → Na₂ZnO₂ + H₂).",
       "source_ref": "Ch 02 · p.13"
+    },
+    {
+      "id": "n217",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are malleability and ductility, and which metal is the most ductile?",
+      "answer": "Malleability is the property of metals by which they can be beaten into thin sheets. Ductility is the ability of metals to be drawn into thin wires, and gold is the most ductile metal—a wire of about 2 km length can be drawn from one gram of gold.",
+      "source_ref": "Ch 03 · p.1"
+    },
+    {
+      "id": "n218",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which metals are the best conductors of heat, and which are comparatively poor conductors of heat?",
+      "answer": "Silver and copper are the best conductors of heat, whereas lead and mercury are comparatively poor conductors of heat.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n219",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What does it mean when a metal is described as sonorous?",
+      "answer": "Metals that produce a sound on striking a hard surface are called sonorous, which is why school bells are made of metals.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n220",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Name one non-metal and one metal that exist as liquids at room temperature.",
+      "answer": "Bromine is a non-metal that exists as a liquid (while other non-metals are solids or gases), and mercury is the only metal that exists as a liquid at room temperature.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n221",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How do the general physical properties of non-metals compare with those of metals?",
+      "answer": "Non-metals have properties opposite to metals: they are neither malleable nor ductile, and they are bad conductors of heat and electricity, except for graphite, which conducts electricity.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n222",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Define the terms mineral, ore, and gangue.",
+      "answer": "Minerals are naturally occurring elements or compounds in the earth's crust. Ores are minerals that contain a very high percentage of a particular metal from which it can be profitably extracted. Gangue refers to large amounts of impurities such as soil and sand that contaminate mined ores.",
+      "source_ref": "Ch 03 · p.11"
+    },
+    {
+      "id": "n223",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is an alloy, and what is an amalgam?",
+      "answer": "An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal. If one of the metals in an alloy is mercury, it is called an amalgam.",
+      "source_ref": "Ch 03 · p.15"
+    },
+    {
+      "id": "n224",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "List four methods used to prevent the rusting of iron.",
+      "answer": "Rusting of iron can be prevented by painting, oiling, greasing, galvanising, chrome plating, anodising, or making alloys.",
+      "source_ref": "Ch 03 · p.15"
+    },
+    {
+      "id": "n225",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why can elements not be classified as metals or non-metals based on physical properties alone? Give three exceptions.",
+      "answer": "Physical properties have many exceptions. For example: (1) gallium and caesium have very low melting points and melt on the palm; (2) iodine is a non-metal yet it is lustrous; and (3) diamond (a carbon allotrope) is the hardest natural substance with very high melting and boiling points, while graphite (another carbon allotrope) conducts electricity.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n226",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are amphoteric oxides? Give two examples and the chemical equations for aluminium oxide reacting with an acid and a base.",
+      "answer": "Amphoteric oxides are metal oxides that show both acidic and basic behaviour, reacting with both acids and bases to form salts and water. Examples are aluminium oxide (Al₂O₃) and zinc oxide (ZnO). Aluminium oxide reacts with hydrochloric acid (Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O) and with sodium hydroxide (Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O).",
+      "source_ref": "Ch 03 · p.4"
+    },
+    {
+      "id": "n227",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why are sodium and potassium stored in kerosene oil, and what happens when they react with cold water?",
+      "answer": "Potassium and sodium react so vigorously with oxygen that they catch fire if kept in the open, so they are immersed in kerosene oil to prevent accidental fires. With cold water, their reaction is so violent and exothermic that the evolved hydrogen gas immediately catches fire.",
+      "source_ref": "Ch 03 · p.4"
+    },
+    {
+      "id": "n228",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Write the balanced chemical equations for the reactions of aluminium and iron with steam.",
+      "answer": "Aluminium forms aluminium oxide and hydrogen gas (2Al(s) + 3H₂O(g) → Al₂O₃(s) + 3H₂(g)), and iron forms iron oxide and hydrogen gas (3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)).",
+      "source_ref": "Ch 03 · p.6"
+    },
+    {
+      "id": "n229",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why are electrical wires coated with PVC or rubber, and why is copper used for electrical circuits instead of brass or bronze?",
+      "answer": "Current-carrying metal wires are coated with polyvinylchloride (PVC) or a rubber-like material for insulation. Copper is used for electrical circuits because pure metals have higher electrical conductivity, whereas alloys like brass (copper and zinc) and bronze (copper and tin) have lower electrical conductivity and are not good conductors of electricity.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n230",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What chemical changes cause silver, copper, and iron to tarnish or corrode in air?",
+      "answer": "Silver turns black by reacting with sulphur in the air to form silver sulphide. Copper reacts with moist carbon dioxide in the air to form a green coat of basic copper carbonate. Iron exposed to moist air for a long time develops a brown flaky coating called rust.",
+      "source_ref": "Ch 03 · p.14"
+    },
+    {
+      "id": "n231",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is galvanisation, and why is 24 carat gold alloyed before making jewellery?",
+      "answer": "Galvanisation is the method of protecting steel and iron from rusting by coating them with a thin layer of zinc. Pure 24 carat gold is very soft and unsuitable for jewellery, so it is alloyed with silver or copper (commonly as 22 carat gold, containing 22 parts pure gold and 2 parts copper or silver) to make it hard.",
+      "source_ref": "Ch 03 · p.15"
+    },
+    {
+      "id": "n232",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How are ionic (electrovalent) compounds formed, and why do they have high melting and boiling points?",
+      "answer": "Ionic compounds are formed by the transfer of electrons from a metal to a non-metal. They have high melting and boiling points because a considerable amount of energy is needed to break the strong inter-ionic attraction between their positive and negative ions.",
+      "source_ref": "Ch 03 · p.10"
+    },
+    {
+      "id": "n233",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Explain the process of anodising and how it protects aluminium.",
+      "answer": "Anodising forms a thick protective oxide layer on aluminium to improve its corrosion resistance. A clean aluminium article is made the anode and electrolysed with dilute sulphuric acid; the oxygen gas evolved at the anode reacts with aluminium to thicken the oxide layer, which can also be dyed for an attractive finish.",
+      "source_ref": "Ch 03 · p.5"
+    },
+    {
+      "id": "n234",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why do displacement reactions provide better evidence for the reactivity series than reactions with oxygen, water, or acids?",
+      "answer": "All metals do not react with oxygen, water, and acids, so those reactions cannot rank every metal in decreasing order of reactivity. Displacement reactions give clearer evidence because a more reactive metal displaces a less reactive metal from its compound in solution or molten form—if metal A displaces metal B from its salt solution, A is more reactive than B.",
+      "source_ref": "Ch 03 · p.7"
+    },
+    {
+      "id": "n235",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Distinguish between roasting and calcination, and explain why sulphide and carbonate ores are converted to oxides before reduction.",
+      "answer": "It is easier to obtain a metal from its oxide than from its sulphides or carbonates, so sulphide and carbonate ores are converted into oxides first. Roasting converts sulphide ores into oxides by heating strongly in excess air, whereas calcination converts carbonate ores into oxides by heating strongly in limited air.",
+      "source_ref": "Ch 03 · p.12"
+    },
+    {
+      "id": "n236",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the thermit reaction, and why is it used to join railway tracks or cracked machine parts?",
+      "answer": "The thermit reaction is the highly exothermic displacement reaction of iron(III) oxide with aluminium (Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + Heat). The heat evolved is so large that iron is produced in the molten state, allowing it to join railway tracks or cracked machine parts.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n237",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why cannot metals at the top of the reactivity series be extracted using carbon, and how are they obtained instead?",
+      "answer": "Metals such as sodium, magnesium, calcium, and aluminium have a greater affinity for oxygen than carbon, so carbon cannot reduce their oxides. They are extracted by electrolytic reduction—for example, sodium, magnesium, and calcium are obtained by electrolysing their molten chlorides, where the metal deposits at the cathode (Na⁺ + e⁻ → Na) and chlorine is liberated at the anode (2Cl⁻ → Cl₂ + 2e⁻), while aluminium is obtained by electrolytic reduction of aluminium oxide.",
+      "source_ref": "Ch 03 · p.13"
+    },
+    {
+      "id": "n238",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Describe how electrolytic refining purifies an impure metal.",
+      "answer": "In electrolytic refining, the impure metal is made the anode, a thin strip of pure metal is made the cathode, and a solution of the metal salt serves as the electrolyte. When electric current is passed through the electrolyte, pure metal from the anode dissolves into the electrolyte and an equivalent amount of pure metal deposits on the cathode (insoluble impurities settle below the anode as anode mud).",
+      "source_ref": "Ch 03 · p.14"
+    },
+    {
+      "id": "n239",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What do the three test tubes in the rusting investigation demonstrate about the conditions required for iron to rust?",
+      "answer": "Iron nails rust in tube A (exposed to both air and water), but do not rust in tube B (water with no dissolved air) or tube C (dry air only), showing that both air and water are necessary for iron to rust.",
+      "source_ref": "Ch 03 · p.14"
+    },
+    {
+      "id": "n240",
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter": "Ch 03. Metals and Non metals",
+      "chapter_slug": "ch-03-metals-and-non-metals",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does alloying change the properties of pure iron and lead/tin, and what makes the Iron Pillar near Qutub Minar notable?",
+      "answer": "Pure iron is very soft and stretches easily when hot, but mixing it with about 0.05% carbon makes it hard and strong, and mixing it with nickel and chromium produces stainless steel, which is hard and rust-resistant. Solder, an alloy of lead and tin (Pb and Sn), has a low melting point and is used to weld electrical wires together. The Iron Pillar near Qutub Minar in Delhi—8 m high, weighing 6 tonnes (6000 kg), and built over 1600 years ago—is notable because ancient Indian iron workers developed a process that prevented it from rusting.",
+      "source_ref": "Ch 03 · p.16"
     },
     {
       "id": "n1",
