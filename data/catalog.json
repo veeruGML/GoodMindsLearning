@@ -2,18 +2,18 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2026-12-31T15:48:41+00:00",
+  "generated_at": "2027-01-01T05:26:28+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 6,
-    "total_questions": 47,
+    "total_quizzes": 9,
+    "total_questions": 70,
     "blocked_questions": 0,
-    "total_notes": 48
+    "total_notes": 72
   },
   "quizzes": [
     {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-easy-8",
-      "title": "Easy (8 Qs)",
+      "title": "Ch17. 1857 Revolt · Easy (8 Qs)",
       "subject": "Social Science",
       "subject_slug": "social-science",
       "chapter": "Ch17. THE FIRST WAR OF INDIAN INDEPENDENCE (1857)",
@@ -202,7 +202,7 @@
     },
     {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-medium-9",
-      "title": "Medium (8 Qs)",
+      "title": "Ch17. 1857 Revolt · Medium (8 Qs)",
       "subject": "Social Science",
       "subject_slug": "social-science",
       "chapter": "Ch17. THE FIRST WAR OF INDIAN INDEPENDENCE (1857)",
@@ -391,7 +391,7 @@
     },
     {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-hard-10",
-      "title": "Hard (7 Qs)",
+      "title": "Ch17. 1857 Revolt · Hard (7 Qs)",
       "subject": "Social Science",
       "subject_slug": "social-science",
       "chapter": "Ch17. THE FIRST WAR OF INDIAN INDEPENDENCE (1857)",
@@ -1122,9 +1122,842 @@
           "quote": "Oxidation is the gain of oxygen or loss of hydrogen. Reduction is the loss of oxygen or gain of hydrogen."
         }
       ]
+    },
+    {
+      "id": "en-mathematics-ch-01-real-numbers-easy-15",
+      "title": "Ch 01. Real Numbers · Easy (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q15_93",
+          "question": "Which statement accurately describes the Fundamental Theorem of Arithmetic?",
+          "options": [
+            "Every composite number can be expressed as a product of primes, and this factorisation is unique except for the order of the prime factors.",
+            "Every composite number can be expressed as a sum of primes, and this summation is unique except for the order of the prime numbers.",
+            "Every prime number can be expressed as a product of composites, and this decomposition is unique except for the order of the composite factors.",
+            "Every natural number can be expressed as a product of integers, and this factorisation is unique except for the magnitude of the integer factors."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that the theorem applies specifically to composite numbers being broken down into prime components.",
+          "explanation": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
+          "distractor_reasons": [
+            "",
+            "The theorem states factorisation into a product of primes, not a sum of primes.",
+            "Primes cannot be expressed as products of composites; the theorem applies to composite numbers being broken down into primes.",
+            "The theorem concerns prime factors, not general integer factors, and uniqueness is tied to primality."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur."
+        },
+        {
+          "id": "q15_94",
+          "question": "Who provided the first correct proof of the Fundamental Theorem of Arithmetic?",
+          "options": [
+            "Euclid",
+            "Carl Friedrich Gauss",
+            "Archimedes",
+            "Newton"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the mathematician who wrote Disquisitiones Arithmeticae.",
+          "explanation": "a: Euclid recorded an equivalent version but did not provide the first correct proof. b: Carl Friedrich Gauss is explicitly credited with giving the first correct proof in his work. c: Archimedes and Newton are mentioned as great mathematicians but are not associated with this specific proof. d: Newton is mentioned as one of the greatest mathematicians but did not provide this proof.",
+          "distractor_reasons": [
+            "Euclid recorded an equivalent version in his Elements, but it was not the first correct proof.",
+            "",
+            "Archimedes is listed as a great mathematician but did not provide this specific proof.",
+            "Newton is listed as a great mathematician but did not provide this specific proof."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "However, the first correct proof was given by Carl Friedrich Gauss in his *Disquisitiones Arithmetica*."
+        },
+        {
+          "id": "q15_95",
+          "question": "Carl Friedrich Gauss is frequently called the 'Prince of Mathematicians' and is ranked alongside which two other figures as one of the three greatest mathematicians?",
+          "options": [
+            "Archimedes, Newton",
+            "Euler, Riemann",
+            "Descartes, Leibniz",
+            "Fermat, Gauss"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the specific names mentioned in the text when describing his ranking among the greatest.",
+          "explanation": "He is often referred to as the \"Prince of Mathematicians\" and is considered one of the three greatest mathematicians of all time alongside Archimedes and Newton.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; Euler and Riemann are not cited as the two figures alongside Gauss in the provided text.",
+            "Incorrect; Descartes and Leibniz are not mentioned in the context of this specific ranking.",
+            "Incorrect; Fermat is not listed as one of the three greatest mathematicians alongside Gauss and Archimedes."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "Carl Friedrich Gauss is often referred to as the 'Prince of Mathematicians' and is considered one of the three greatest mathematicians of all time, along with Archimedes and Newton."
+        },
+        {
+          "id": "q15_96",
+          "question": "How is the prime factorisation of a composite number uniquely determined?",
+          "options": [
+            "The primes are arranged in descending order and combined into powers.",
+            "The primes are arranged in ascending order and identical ones are combined into powers.",
+            "The primes are arranged randomly and combined into powers.",
+            "The primes are arranged in ascending order but kept as individual factors without combining."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall that the uniqueness depends on a specific ordering of primes and how repeated factors are represented.",
+          "explanation": "It is written as x = p₁ p₂ … pₙ with the primes in ascending order (p₁ ≤ p₂ ≤ … ≤ pₙ), combining identical primes into powers of primes.",
+          "distractor_reasons": [
+            "Incorrect because the standard form requires ascending order, not descending.",
+            "",
+            "Incorrect because a random order does not ensure uniqueness.",
+            "Incorrect because keeping factors separate instead of using powers is not the standard unique representation."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "If we combine the same primes, we will get powers of prime... Once we have decided that the order will be ascending, then the way the number is factorised, is unique."
+        },
+        {
+          "id": "q15_97",
+          "question": "Which statement correctly defines an irrational number?",
+          "options": [
+            "A number that can be expressed as a ratio of two integers where the denominator is not zero.",
+            "A number that cannot be written in the form p/q, where p and q are integers and q is not equal to zero.",
+            "A number whose decimal representation terminates or repeats at regular intervals.",
+            "A number that can only be represented as a square root of a prime number."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the condition involving integers p and q that makes a number irrational.",
+          "explanation": "A number s is called irrational if it cannot be written in the form p / q, where p and q are integers and q ≠ 0.",
+          "distractor_reasons": [
+            "This describes a rational number, not an irrational one.",
+            "",
+            "Terminating or repeating decimals are characteristic of rational numbers.",
+            "While square roots of primes are often irrational, this is not the general definition."
+          ],
+          "source_ref": "Ch 01 · p.6",
+          "quote": "\"Recall, a number 's' is called *irrational* if it cannot be written in the form p/q, where p and q are integers and q ≠ 0.\""
+        },
+        {
+          "id": "q15_98",
+          "question": "Which of the following is NOT listed as an example of an irrational number in the provided text?",
+          "options": [
+            "The square root of 15",
+            "Pi",
+            "The square root of a composite prime",
+            "A repeating decimal with a pattern"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the specific list provided in the text. Note that 'prime' is used to describe numbers like 2 and 3, not composites.",
+          "explanation": "a: Correctly listed as an example in the text.\nb: Correctly listed as an example in the text.\nc: Incorrect because the text specifies square roots of prime numbers (like 2, 3, 5), not composite primes. The number 15 is composite but is explicitly listed as an example.\nd: Incorrect phrasing; the text lists a non-repeating decimal pattern, not a standard repeating decimal.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            "The text describes a non-repeating decimal pattern, not a standard repeating decimal."
+          ],
+          "source_ref": "Ch 01 · p.6",
+          "quote": "\\sqrt{2}, \\sqrt{3}, \\sqrt{15}, \\pi, -\\frac{\\sqrt{2}}{\\sqrt{3}}, 0.10110111011110 \\ldots"
+        },
+        {
+          "id": "q15_99",
+          "question": "When finding the LCM of two positive integers using prime factorisation, which power of each prime factor is selected?",
+          "options": [
+            "The smallest power of that prime factor present in both numbers",
+            "The greatest power of that prime factor involved in either number",
+            "The sum of the powers of all common prime factors",
+            "The average power of the prime factors across the two numbers"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the rule for LCM involving 'greatest' versus HCF involving 'smallest'.",
+          "explanation": "The HCF is the product of the smallest power of each common prime factor in the numbers, while the LCM is the product of the greatest power of each prime factor involved in the numbers.",
+          "distractor_reasons": [
+            "This describes the method for finding the HCF, not the LCM.",
+            "",
+            "LCM is a product of powers, not a sum of them.",
+            "There is no mathematical rule involving averaging prime factor powers for LCM."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "Product of the greatest power of each prime factor, involved in the numbers."
+        },
+        {
+          "id": "q15_100",
+          "question": "What is the mathematical relationship between the product of two positive integers a and b, their Highest Common Factor (HCF), and their Least Common Multiple (LCM)?",
+          "options": [
+            "The product of a and b equals the sum of HCF and LCM.",
+            "The product of a and b equals the difference between LCM and HCF.",
+            "The product of a and b equals the product of HCF and LCM.",
+            "The product of a and b is unrelated to the multiplication of HCF and LCM."
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the fundamental property connecting these three values for any pair of integers.",
+          "explanation": "Option A is incorrect because the relationship involves multiplication, not addition. Option B is incorrect because the formula uses multiplication, not subtraction. Option D is incorrect because there is a direct and specific mathematical equality between these terms.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "for any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b"
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-01-real-numbers-medium-16",
+      "title": "Ch 01. Real Numbers · Medium (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q16_101",
+          "question": "How is the number 32760 expressed when written as a product of powers of primes?",
+          "options": [
+            "2³ × 3² × 5 × 7 × 13",
+            "2⁴ × 3² × 5 × 7 × 13",
+            "2³ × 3³ × 5 × 7 × 13",
+            "2³ × 3² × 5² × 7 × 13"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the factor tree breakdown of 32760 into individual primes and then group them by their exponents.",
+          "explanation": "Using a factor tree, 32760 = 2 × 2 × 2 × 3 × 3 × 5 × 7 × 13 = 2³ × 3² × 5 × 7 × 13.",
+          "distractor_reasons": [
+            "",
+            "Incorrect: The exponent for prime 2 is calculated as 3, not 4.",
+            "Incorrect: The exponent for prime 3 is calculated as 2, not 3.",
+            "Incorrect: The exponent for prime 5 is calculated as 1, not 2."
+          ],
+          "source_ref": "Ch 01 · p.3",
+          "quote": "$32760 = 2^3 \\times 3^2 \\times 5 \\times 7 \\times 13$ as a product of powers of primes."
+        },
+        {
+          "id": "q16_102",
+          "question": "When determining the Least Common Multiple (LCM) of two integers using prime factorisation, which rule correctly describes how to select the powers of their prime factors?",
+          "options": [
+            "Take the product of the smallest power of each common prime factor present in both numbers.",
+            "Take the product of the greatest power of each prime factor involved in either number.",
+            "Select only the prime factors that appear in exactly one of the two numbers.",
+            "Multiply all distinct prime factors regardless of their exponents to find a common multiple."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that LCM requires a number divisible by both integers, so you need enough factors to cover the highest requirement from either number.",
+          "explanation": "Since 6 = 2¹ × 3¹ and 20 = 2² × 5¹, we get HCF(6, 20) = 2¹ = 2 and LCM(6, 20) = 2² × 3¹ × 5¹ = 60.",
+          "distractor_reasons": [
+            "This rule describes how to find the Highest Common Factor (HCF), not the LCM.",
+            "",
+            "LCM must include all prime factors present in either number, not just those unique to one.",
+            "Ignoring exponents fails to account for the multiplicity required to make a number divisible by the original integers."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "LCM(6,20)=2^2 × 3^1 × 5^1= Product of the greatest power of each prime factor, involved in the numbers."
+        },
+        {
+          "id": "q16_103",
+          "question": "Using the relationship between HCF and LCM for two positive integers, what is the value of LCM(96, 404) given that HCF(96, 404) = 4?",
+          "options": [
+            "9696",
+            "38784",
+            "2016",
+            "19392"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Apply the formula LCM(a, b) = (a × b) / HCF(a, b) using the given values.",
+          "explanation": "Using LCM(a, b) = (a × b) / (HCF(a, b)), we calculate LCM(96, 404) = (96 × 404) / 4 = 9696.",
+          "distractor_reasons": [
+            "",
+            "This value results from multiplying 96 and 404 without dividing by the HCF.",
+            "This is an incorrect calculation that does not follow the standard LCM formula.",
+            "This appears to be a random number unrelated to the product of 96 and 404 divided by 4."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "for any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b"
+        },
+        {
+          "id": "q16_104",
+          "question": "What is the result of multiplying the Highest Common Factor (HCF) and Least Common Multiple (LCM) of the integers 6, 72, and 120?",
+          "options": [
+            "2160",
+            "360",
+            "4320",
+            "540"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "First find HCF = 6 and LCM = 360, then multiply those two numbers together.",
+          "explanation": "HCF(6, 72, 120) = 6 and LCM(6, 72, 120) = 360. Therefore, HCF × LCM = 6 × 360 = 2160 (note that this differs from the product 6 × 72 × 120 = 51840).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because this value represents only the LCM, not the product of HCF and LCM.",
+            "Incorrect because this number results from multiplying 72 by 60, which ignores the actual HCF of 6.",
+            "Incorrect because this number does not correspond to the mathematical product of the calculated HCF and LCM."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "HCF(6, 72, 120) = 2^1 × 3^1 = 2 × 3 = 6"
+        },
+        {
+          "id": "q16_105",
+          "question": "What is the conclusion of Theorem 1.2 regarding a prime number p, a square a², and a positive integer a?",
+          "options": [
+            "If p divides a², then p must divide a.",
+            "If p divides a², then p must divide a only if a is even.",
+            "If p divides a², then p must divide a unless a is composite.",
+            "If p divides a², then p does not necessarily divide a."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The theorem establishes a direct implication: divisibility of the square implies divisibility of the base number for primes.",
+          "explanation": "Let p be a prime number; if p divides a², then p divides a, where a is a positive integer.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the theorem holds regardless of whether a is even or odd.",
+            "Incorrect because the condition applies to all positive integers, not excluding composites.",
+            "Incorrect because the theorem explicitly states that p must divide a if it divides a²."
+          ],
+          "source_ref": "Ch 01 · p.6",
+          "quote": "If $p$ divides $a^{2}$, then $p$ divides $a$"
+        },
+        {
+          "id": "q16_106",
+          "question": "Why does the Fundamental Theorem of Arithmetic prevent 4ⁿ from ending with the digit zero?",
+          "options": [
+            "The number 4ⁿ contains the prime factor 5, which is required for divisibility by 10.",
+            "The expansion (2)²ⁿ results in a product that includes multiple distinct prime factors beyond just 2.",
+            "The uniqueness of prime factorisation ensures no other primes exist in the decomposition of 4ⁿ.",
+            "Divisibility by 5 requires an odd power of 2, but 4ⁿ always has an even power of 2."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall that for a number to end in zero, it must have both factors 2 and 5. Look at the prime decomposition of 4ⁿ. Which theorem guarantees that no other primes appear besides what is explicitly shown?",
+          "explanation": "The Fundamental Theorem of Arithmetic states that prime factorisation is unique. Since 4ⁿ = (2)²ⁿ, only the prime 2 appears; therefore, the prime 5 cannot be present.",
+          "distractor_reasons": [
+            "Incorrect because $4^n$ does not contain the prime 5.",
+            "Incorrect because $(2)^{2n}$ contains only one distinct prime factor, which is 2.",
+            "",
+            "Incorrect because having an even power of 2 does not prevent divisibility by 5 if a factor of 5 were present."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "So, the only prime in the factorisation of $4^n$ is 2. So, the uniqueness of the Fundamental Theorem of Arithmetic guarantees that there are no other primes in the factorisation of $4^n$."
+        },
+        {
+          "id": "q16_107",
+          "question": "Which statement accurately describes the properties of combining rational and irrational numbers mentioned in Section 1.3?",
+          "options": [
+            "The sum, difference, product, and quotient of any rational and irrational number result in a rational number.",
+            "The sum or difference of a rational and an irrational number is always irrational, and the product or quotient of a non-zero rational and an irrational number is also irrational.",
+            "The sum of two irrational numbers is always irrational, but their product can be rational.",
+            "A rational number added to an irrational number yields a rational number only if the irrational part cancels out completely."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the specific conditions mentioned regarding non-zero rationals and the general result for sums and differences.",
+          "explanation": "First, the sum or difference of a rational and an irrational number is irrational. Second, the product and quotient of a non-zero rational and an irrational number is irrational.",
+          "distractor_reasons": [
+            "Incorrect because it claims results are rational, whereas the text states they are irrational.",
+            "",
+            "Incorrect because the text does not make a general claim about the sum of two irrational numbers being always irrational.",
+            "Incorrect because adding an irrational number to a rational number never yields a rational number."
+          ],
+          "source_ref": "Ch 01 · p.8",
+          "quote": "the sum or difference of a rational and an irrational number is irrational and the product and quotient of a non-zero rational and irrational number is irrational."
+        },
+        {
+          "id": "q16_108",
+          "question": "Sonia and Ravi start simultaneously from the same point on a circular path, taking 18 minutes and 12 minutes respectively to complete one round in the same direction. After how many minutes will they meet again at the starting point?",
+          "options": [
+            "36",
+            "48",
+            "54",
+            "60"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The time they meet again corresponds to the Least Common Multiple (LCM) of their individual lap times.",
+          "explanation": "Both start together and will meet again at the starting point after LCM(18, 12) minutes. Since 18 = 2 × 3² and 12 = 2² × 3, LCM(18, 12) = 2² × 3² = 36 minutes.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because 48 is not divisible by 18.",
+            "Incorrect because 54 is not divisible by 12.",
+            "Incorrect because 60 is a common multiple but represents a later meeting time, not the first."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "Sonia takes 18 minutes to drive one round of the field, while Ravi takes 12 minutes for the same."
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-01-real-numbers-hard-17",
+      "title": "Ch 01. Real Numbers · Hard (7 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 7,
+      "questions": [
+        {
+          "id": "q17_109",
+          "question": "In the proof that if a prime p divides a² then p divides a, how does the uniqueness part of the Fundamental Theorem of Arithmetic restrict the possible prime factors of a²?",
+          "options": [
+            "p can be any integer factor of a²",
+            "p must be one of the primes appearing in the factorisation of a",
+            "p must be equal to the square root of a²",
+            "p is restricted only to even prime numbers"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about how the uniqueness rule applies when you know p divides a² and compare it to the factors of a.",
+          "explanation": "Let the prime factorisation of a be a = p₁ p₂ … pₙ (primes not necessarily distinct), so a² = p₁² p₂² … pₙ². Since p divides a², p is a prime factor of a²; by the uniqueness part of the Fundamental Theorem of Arithmetic, the only prime factors of a² are p₁, p₂, …, pₙ, so p must be one of them and therefore divides a.",
+          "distractor_reasons": [
+            "This option is incorrect because the theorem restricts p specifically to the prime factors derived from a's factorisation, not any integer factor.",
+            "",
+            "This option is incorrect because while mathematically true in this specific case, it does not describe the general mechanism used by the uniqueness theorem to identify p as a factor of a.",
+            "This option is incorrect because the Fundamental Theorem of Arithmetic applies to all primes, not just even ones."
+          ],
+          "source_ref": "Ch 01 · p.6",
+          "quote": "using the uniqueness part of the Fundamental Theorem of Arithmetic, we realise that the only prime factors of a² are p₁, p₂, ..., pₙ. So p is one of p₁, p₂, ..., pₙ."
+        },
+        {
+          "id": "q17_110",
+          "question": "In the proof by contradiction for the irrationality of √2, what specific property derived from the equation 2b² = a² leads to the final contradiction?",
+          "options": [
+            "Both a and b are divisible by 3",
+            "The number 2 divides both a and b simultaneously",
+            "a is an even number while b is an odd number",
+            "The sum of squares of a and b equals 0"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the steps where substituting a=2c leads to finding a common factor for both numbers.",
+          "explanation": "The derivation shows that if 2 divides a, then a=2c. Substituting this into 2b²=a² yields b²=2c², proving 2 also divides b. This means both share a factor of 2, contradicting their coprimality.",
+          "distractor_reasons": [
+            "The number 3 is irrelevant to the proof for $\\sqrt{2}$; it applies only to the irrationality of $\\sqrt{3}$ mentioned later.",
+            "",
+            "While one might expect different parities in other contexts, the proof specifically forces both to be divisible by 2.",
+            "The sum of squares equals zero is not part of this proof; the contradiction arises from a shared factor greater than 1."
+          ],
+          "source_ref": "Ch 01 · p.7",
+          "quote": "\"So, we can write $a = 2c$ for some integer $c$. Substituting for $a$, we get $2b^2 = 4c^2$, that is, $b^2 = 2c^2$. This means that 2 divides $b^2$, and so 2 divides $b$. Therefore, $a$ and $b$ have at least 2 as a common factor.\""
+        },
+        {
+          "id": "q17_111",
+          "question": "Which of the following statements accurately describes the logical step used to prove that 5 - √3 is irrational?",
+          "options": [
+            "Assuming 5 - √3 = a/b leads directly to the conclusion that √3 must be rational.",
+            "The expression (5b - a)/b represents an integer because both the numerator and denominator are prime numbers.",
+            "If a and b share no common factors, then their difference multiplied by 5 cannot result in a rational number.",
+            "The assumption that 5 - √3 is irrational forces √3 to equal an even integer."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the definition of a rational number and how rearranging the equation 5 - √3 = a/b isolates the radical.",
+          "explanation": "The correct option correctly identifies that assuming the difference is rational (a/b) mathematically forces √3 to be expressed as a ratio of integers, making it rational. The other options contain mathematical errors regarding prime numbers, common factors, or even integers.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because $(5b - a)/b$ is a rational number formed by integers, not necessarily an integer itself.",
+            "Incorrect because having coprime $a$ and $b$ does not prevent their linear combination from being rational.",
+            "Incorrect because the proof concludes $\\sqrt{3}$ is irrational, not that it equals an even integer."
+          ],
+          "source_ref": "Ch 01 · p.8",
+          "quote": "\"Therefore, $5-\\frac{a}{b}=\\sqrt{3}$. Rearranging this equation, we get $\\sqrt{3}=5-\\frac{a}{b}=\\frac{5b-a}{b}$. Since $a$ and $b$ are integers, we get $5-\\frac{a}{b}$ is rational, and so $\\sqrt{3}$ is rational.\""
+        },
+        {
+          "id": "q17_112",
+          "question": "In the proof that 3√2 is irrational, which logical step creates the contradiction?",
+          "options": [
+            "Assuming 3√2 = a / b leads to the conclusion that √2 is rational.",
+            "Assuming 3√2 is irrational leads to the conclusion that √2 is rational.",
+            "Assuming 3√2 is rational leads to the conclusion that a and b share a common factor.",
+            "Assuming 3√2 = a / b leads to the conclusion that a and b are coprime."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the method of proof used for √2: assume the number is rational (= a / b), manipulate the equation to isolate the known irrational root, and observe the resulting implication.",
+          "explanation": "Assume to the contrary that 3√2 is rational, so 3√2 = a / b for coprime integers a and b (b ≠ 0). Rearranging gives √2 = a / 3b. Since 3, a, and b are integers, a / 3b is rational, which would mean √2 is rational—contradicting that √2 is irrational.",
+          "distractor_reasons": [
+            "",
+            "The proof starts by assuming $3\\sqrt{2}$ is rational, not irrational; assuming it is irrational would be a false premise from the beginning.",
+            "While finding common factors is part of deriving contradictions in other proofs (like for $\\sqrt{2}$), this specific step isolates $\\sqrt{2}$ as a rational number, which directly contradicts its known nature rather than just contradicting coprimality.",
+            "The assumption that $3\\sqrt{2} = \\frac{a}{b}$ with coprime integers is the standard starting point for such proofs, not a conclusion derived from the equation rearrangement."
+          ],
+          "source_ref": "Ch 01 · p.8",
+          "quote": "Since $3, a$ and $b$ are integers, $\\frac{a}{3b}$ is rational, and so $\\sqrt{2}$ is rational."
+        },
+        {
+          "id": "q17_113",
+          "question": "In the study of three positive integers such as 6, 72, and 120, which statement accurately describes the relationship between their product and the product of their HCF and LCM?",
+          "options": [
+            "The product of the three numbers equals the product of their HCF and LCM.",
+            "The product of the three numbers equals twice the product of their HCF and LCM.",
+            "The product of the three numbers differs from the product of their HCF and LCM.",
+            "The product of the three numbers is less than the product of their HCF and LCM."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall that for two numbers, the product equals the product of HCF and LCM, but does this rule extend to three or more numbers?",
+          "explanation": "For three positive integers, the rule HCF × LCM = product does not hold. For 6, 72, and 120, HCF = 6 and LCM = 360, so HCF × LCM = 2,160 (and twice that is 4,320), whereas 6 × 72 × 120 = 51,840. Therefore, 6 × 72 × 120 ≠ 6 × 360 — the product of the three numbers differs from the product of their HCF and LCM.",
+          "distractor_reasons": [
+            "The equality HCF × LCM = product holds for two positive integers, not for three (6 × 72 × 120 = 51,840, while 6 × 360 = 2,160).",
+            "Twice the product of HCF and LCM is 2 × 2,160 = 4,320, which does not equal 6 × 72 × 120 = 51,840.",
+            "",
+            "For 6, 72, and 120, 51,840 is not less than 2,160 (and for any three positive integers, their product is never less than HCF × LCM)."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "So, the product of three numbers is not equal to the product of their HCF and LCM."
+        },
+        {
+          "id": "q17_115",
+          "question": "Which of the following statements accurately describes why the numbers 7 × 11 × 13 + 13 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 are composite?",
+          "options": [
+            "13 × 78 and 5 × 1009 represent factorizations into products of integers greater than 1.",
+            "They cannot be written as a sum of their prime factors because the Fundamental Theorem of Arithmetic only applies to composite numbers formed by multiplication.",
+            "Their values are calculated by adding 13 or 5 to the product, which results in prime numbers that do not divide themselves.",
+            "Both expressions fail to produce a unique factorization when compared against the standard list of primes found in Euclid's Elements."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that a composite number is defined as a number that can be written as a product of factors greater than 1. Look at how the original expressions are rewritten.",
+          "explanation": "Option A is correct because factoring out the common term (13 and 5 respectively) expresses each number as a product of integers greater than 1, which is the definition of being composite. Option B is incorrect because the numbers can be written as products; the theorem applies to their prime factors, not just sums. Option C is incorrect because the resulting values are not prime but composite. Option D is incorrect because both numbers do have a unique prime factorization.",
+          "distractor_reasons": [
+            "",
+            "The Fundamental Theorem of Arithmetic applies to prime factorization of composites, but these numbers can indeed be written as products, so this reason is invalid.",
+            "The resulting values after adding the term are not prime; they are composite because they equal $13 \\times 78$ and $5 \\times 1009$.",
+            "Both numbers possess a unique prime factorization, contradicting the claim that they fail to produce one."
+          ],
+          "source_ref": "Ch 01 · p.5",
+          "quote": "Check whether $6^n$ can end with the digit 0 for any natural number $n$. Explain why $7 \\times 11 \\times 13 + 13$ and $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5$ are composite numbers."
+        },
+        {
+          "id": "q17_116",
+          "question": "If the highest common factor (HCF) of two positive integers is 9, what mathematical relationship allows you to determine their least common multiple (LCM) using the product of these numbers?",
+          "options": [
+            "The product of the two integers equals the sum of their HCF and LCM.",
+            "The product of the two integers equals the square of their HCF plus their LCM.",
+            "The product of the two integers equals the product of their HCF and LCM.",
+            "The product of the two integers equals twice the sum of their HCF and LCM."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall the fundamental identity that links the HCF and LCM of any two positive integers to their product.",
+          "explanation": "The correct option states the standard identity found in real number theory. Option A is incorrect because the relationship involves multiplication, not addition. Option B is incorrect as it adds the square of the HCF instead of multiplying the factors. Option D is incorrect because the formula does not involve doubling or summing the results.",
+          "distractor_reasons": [
+            "This option incorrectly suggests that the product of two numbers equals the sum of their HCF and LCM, whereas the actual relationship involves multiplication.",
+            "This option is wrong because it proposes adding the square of the HCF to the LCM instead of multiplying the HCF by the LCM.",
+            "",
+            "This option is incorrect as it suggests doubling the sum of the factors, which contradicts the established mathematical identity."
+          ],
+          "source_ref": "Ch 01 · p.4",
+          "quote": "for any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b."
+        }
+      ]
     }
   ],
   "notes": [
+    {
+      "id": "n73",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What does the Fundamental Theorem of Arithmetic state?",
+      "answer": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur.",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n74",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who gave the first correct proof of the Fundamental Theorem of Arithmetic, and in which work?",
+      "answer": "Carl Friedrich Gauss gave the first correct proof in his Disquisitiones Arithmeticae (though an equivalent version was probably first recorded as Proposition 14 of Book IX in Euclid’s Elements).",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n75",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What title is Carl Friedrich Gauss often given, and which two mathematicians is he ranked alongside as one of the three greatest of all time?",
+      "answer": "He is often referred to as the \"Prince of Mathematicians\" and is considered one of the three greatest mathematicians of all time alongside Archimedes and Newton.",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n76",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How is the prime factorisation of a composite number x written so that it is completely unique without regard to order?",
+      "answer": "It is written as x = p₁ p₂ … pₙ with the primes in ascending order (p₁ ≤ p₂ ≤ … ≤ pₙ), combining identical primes into powers of primes.",
+      "source_ref": "Ch 01 · p.4"
+    },
+    {
+      "id": "n77",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the definition of an irrational number?",
+      "answer": "A number s is called irrational if it cannot be written in the form p / q, where p and q are integers and q ≠ 0.",
+      "source_ref": "Ch 01 · p.6"
+    },
+    {
+      "id": "n78",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What are four examples of irrational numbers mentioned in the chapter?",
+      "answer": "Examples given in the text include √2, √3, √15, π, -(√2) / (√3), and 0.10110111011110….",
+      "source_ref": "Ch 01 · p.6"
+    },
+    {
+      "id": "n79",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How are the HCF and LCM of two positive integers defined using the prime factorisation method?",
+      "answer": "The HCF is the product of the smallest power of each common prime factor in the numbers, while the LCM is the product of the greatest power of each prime factor involved in the numbers.",
+      "source_ref": "Ch 01 · p.4"
+    },
+    {
+      "id": "n80",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the relationship between the HCF, LCM, and product of any two positive integers a and b?",
+      "answer": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b.",
+      "source_ref": "Ch 01 · p.4"
+    },
+    {
+      "id": "n81",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the prime factorisation of 32760 expressed as a product of powers of primes?",
+      "answer": "Using a factor tree, 32760 = 2 × 2 × 2 × 3 × 3 × 5 × 7 × 13 = 2³ × 3² × 5 × 7 × 13.",
+      "source_ref": "Ch 01 · p.3"
+    },
+    {
+      "id": "n82",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Using the prime factorisation method, what are the HCF and LCM of 6 and 20?",
+      "answer": "Since 6 = 2¹ × 3¹ and 20 = 2² × 5¹, we get HCF(6, 20) = 2¹ = 2 and LCM(6, 20) = 2² × 3¹ × 5¹ = 60.",
+      "source_ref": "Ch 01 · p.4"
+    },
+    {
+      "id": "n83",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Given that HCF(96, 404) = 4, how is LCM(96, 404) found, and what is its value?",
+      "answer": "Using LCM(a, b) = (a × b) / (HCF(a, b)), we calculate LCM(96, 404) = (96 × 404) / 4 = 9696.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n84",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are the HCF and LCM of the three integers 6, 72, and 120?",
+      "answer": "Factorising each gives 6 = 2 × 3, 72 = 2³ × 3², and 120 = 2³ × 3 × 5. Taking the smallest powers of common prime factors yields HCF(6, 72, 120) = 2¹ × 3¹ = 6, and taking the greatest powers of all prime factors yields LCM(6, 72, 120) = 2³ × 3² × 5¹ = 360.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n85",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does Theorem 1.2 state about a prime number p and a positive integer a?",
+      "answer": "Let p be a prime number; if p divides a², then p divides a, where a is a positive integer.",
+      "source_ref": "Ch 01 · p.6"
+    },
+    {
+      "id": "n86",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why is there no natural number n for which 4ⁿ ends with the digit zero?",
+      "answer": "For 4ⁿ to end with the digit zero, it would have to be divisible by 5, meaning its prime factorisation would contain the prime 5. However, 4ⁿ = (2)²ⁿ, so the only prime in its factorisation is 2, and the uniqueness of the Fundamental Theorem of Arithmetic guarantees no other primes are present.",
+      "source_ref": "Ch 01 · p.4"
+    },
+    {
+      "id": "n87",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What two general properties of combining rational and irrational numbers are recalled in Section 1.3?",
+      "answer": "First, the sum or difference of a rational and an irrational number is irrational. Second, the product and quotient of a non-zero rational and an irrational number is irrational.",
+      "source_ref": "Ch 01 · p.8"
+    },
+    {
+      "id": "n88",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Sonia takes 18 minutes and Ravi takes 12 minutes to drive one round of a circular path around a sports field, starting at the same point, time, and direction. After how many minutes will they meet again at the starting point?",
+      "answer": "They will meet again after LCM(18, 12) minutes. Since 18 = 2 × 3² and 12 = 2² × 3, LCM(18, 12) = 2² × 3² = 36 minutes.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n89",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How is Theorem 1.2 (if a prime p divides a², then p divides a) proved using the Fundamental Theorem of Arithmetic?",
+      "answer": "Let the prime factorisation of a be a = p₁ p₂ … pₙ (primes not necessarily distinct), so a² = p₁² p₂² … pₙ². Since p divides a², p is a prime factor of a²; by the uniqueness part of the Fundamental Theorem of Arithmetic, the only prime factors of a² are p₁, p₂, …, pₙ, so p must be one of them and therefore divides a.",
+      "source_ref": "Ch 01 · p.6"
+    },
+    {
+      "id": "n90",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Outline the proof by contradiction showing that √2 is irrational.",
+      "answer": "Assume to the contrary that √2 is rational, so √2 = a / b where a and b (b ≠ 0) are coprime integers. Squaring both sides gives 2b² = a², meaning 2 divides a² and therefore 2 divides a. Writing a = 2c for some integer c gives 2b² = 4c², or b² = 2c², so 2 divides b² and therefore 2 divides b. Thus a and b share at least 2 as a common factor, contradicting that they are coprime; hence √2 is irrational.",
+      "source_ref": "Ch 01 · p.7"
+    },
+    {
+      "id": "n91",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How is the irrationality of 5 - √3 proved using the fact that √3 is irrational?",
+      "answer": "Assume to the contrary that 5 - √3 is rational, so 5 - √3 = a / b for coprime integers a and b (b ≠ 0). Rearranging gives √3 = 5 - a / b = (5b - a) / b. Because a and b are integers, (5b - a) / b is rational, which implies √3 is rational—contradicting the fact that √3 is irrational.",
+      "source_ref": "Ch 01 · p.8"
+    },
+    {
+      "id": "n92",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How is the irrationality of 3√2 proved using the irrationality of √2?",
+      "answer": "Assume to the contrary that 3√2 is rational, so 3√2 = a / b for coprime integers a and b (b ≠ 0). Rearranging gives √2 = a / 3b. Since 3, a, and b are integers, a / 3b is rational, which would mean √2 is rational—contradicting that √2 is irrational.",
+      "source_ref": "Ch 01 · p.8"
+    },
+    {
+      "id": "n93",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Does HCF(p, q, r) × LCM(p, q, r) = p × q × r hold for three positive integers? Illustrate with an example from the chapter.",
+      "answer": "No—the product of three numbers is not equal to the product of their HCF and LCM. For example, for 6, 72, and 120, HCF(6, 72, 120) = 6 and LCM(6, 72, 120) = 360, so 6 × 72 × 120 ≠ 6 × 360.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n94",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What are the correct formulas for LCM(p, q, r) and HCF(p, q, r) for three positive integers p, q, and r?",
+      "answer": "LCM(p, q, r) = (p · q · r · HCF(p, q, r)) / (HCF(p, q) · HCF(q, r) · HCF(p, r));  HCF(p, q, r) = (p · q · r · LCM(p, q, r)) / (LCM(p, q) · LCM(q, r) · LCM(p, r)).",
+      "source_ref": "Ch 01 · p.9"
+    },
+    {
+      "id": "n95",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why are 7 × 11 × 13 + 13 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 composite numbers?",
+      "answer": "Factoring out the common term gives 7 × 11 × 13 + 13 = 13 × (7 × 11 + 1) = 13 × 78 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 = 5 × (7 × 6 × 4 × 3 × 2 × 1 + 1) = 5 × 1009. Since each number is expressed as a product of factors greater than 1, both are composite numbers.",
+      "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n96",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 01. Real Numbers",
+      "chapter_slug": "ch-01-real-numbers",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Given that HCF(306, 657) = 9, what is LCM(306, 657)?",
+      "answer": "Using HCF(a, b) × LCM(a, b) = a × b, we find LCM(306, 657) = (306 × 657) / 9 = 34 × 657 = 22338.",
+      "source_ref": "Ch 01 · p.5"
+    },
     {
       "id": "n49",
       "subject": "Science",
