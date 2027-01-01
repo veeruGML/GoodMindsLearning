@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T05:26:28+00:00",
+  "generated_at": "2027-01-01T06:20:19+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 9,
-    "total_questions": 70,
+    "total_quizzes": 12,
+    "total_questions": 94,
     "blocked_questions": 0,
-    "total_notes": 72
+    "total_notes": 96
   },
   "quizzes": [
     {
@@ -1667,6 +1667,573 @@
           "quote": "for any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b."
         }
       ]
+    },
+    {
+      "id": "en-mathematics-ch-02-polynomials-easy-18",
+      "title": "Ch 02. Polynomials · Easy (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q18_117",
+          "question": "How is the degree of a polynomial p(x) defined in terms of its structure?",
+          "options": [
+            "It is the sum of all powers of x present in the expression.",
+            "It is the highest power of x found within the polynomial.",
+            "It is the total count of terms added together to form the polynomial.",
+            "It is the value obtained when x is set to zero in the polynomial."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Focus on the phrase 'highest power' mentioned in the definition provided.",
+          "explanation": "If p(x) is a polynomial in x, the highest power of x in p(x) is called the degree of the polynomial p(x).",
+          "distractor_reasons": [
+            "Incorrect because the degree depends only on the highest power, not the sum of all powers.",
+            "",
+            "Incorrect because the number of terms does not determine the degree of a polynomial.",
+            "Incorrect because setting x to zero yields a value, not the structural definition of degree."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "\"Recall that if p(x) is a polynomial in x, the highest power of x in p(x) is called the degree of the polynomial p(x).\""
+        },
+        {
+          "id": "q18_118",
+          "question": "Which of the following expressions is explicitly mentioned in the text as NOT being a polynomial?",
+          "options": [
+            "1 / (x-1)",
+            "2x - 3",
+            "x³ + 1",
+            "4x + 2"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the section discussing expressions that fail to meet the definition of a polynomial.",
+          "explanation": "Expressions such as 1 / (x - 1) and 1 / (x² + 2x + 3) are not polynomials.",
+          "distractor_reasons": [
+            "",
+            "The text explicitly states this is an example of a linear polynomial.",
+            "The text identifies this as a cubic polynomial, not a non-polynomial.",
+            "The text identifies this as a polynomial of degree 1."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "Expressions like $\\frac{1}{x-1}$, $\\sqrt{x} + 2$, $\\frac{1}{x^2 + 2x + 3}$ etc., are not polynomials."
+        },
+        {
+          "id": "q18_119",
+          "question": "How are polynomials classified based on their degree?",
+          "options": [
+            "A polynomial with a degree of 1 is known as a quadratic polynomial.",
+            "A polynomial with a degree of 2 is referred to as a linear polynomial.",
+            "A polynomial with a degree of 3 is called a cubic polynomial.",
+            "A polynomial with a degree of 4 is termed a quartic polynomial."
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the specific names given to polynomials of degree 1, 2, and 3 in the text.",
+          "explanation": "Polynomials of degrees 1, 2, and 3 are called linear, quadratic, and cubic polynomials, respectively.",
+          "distractor_reasons": [
+            "Incorrect because a degree 1 polynomial is called linear, not quadratic.",
+            "Incorrect because a degree 2 polynomial is called quadratic, not linear.",
+            "",
+            "Incorrect because the text does not mention quartic polynomials."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "A polynomial of degree 3 is called a **cubic polynomial**."
+        },
+        {
+          "id": "q18_120",
+          "question": "Which of the following expressions correctly represents the general form of a quadratic polynomial in x?",
+          "options": [
+            "ax + b",
+            "ax² + bx + c",
+            "ax³ + bx² + cx",
+            "a(x - b)"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the definition of a polynomial where the highest power of x is 2.",
+          "explanation": "Any quadratic polynomial in x with real coefficients is of the form ax² + bx + c, where a, b, c are real numbers and a ≠ 0.",
+          "distractor_reasons": [
+            "This represents a linear polynomial, not quadratic.",
+            "",
+            "This represents a cubic polynomial, which has a degree of 3.",
+            "This is an incomplete expression that does not account for all terms in a general quadratic."
+          ],
+          "source_ref": "Ch 02 · p.1",
+          "quote": "A polynomial of degree 2 is called a quadratic polynomial. More generally, any quadratic polynomial in x is of the form ax² + bx + c, where a, b, c are real numbers and a ≠ 0."
+        },
+        {
+          "id": "q18_121",
+          "question": "Which expression represents the most general form of a cubic polynomial where the leading coefficient is non-zero?",
+          "options": [
+            "ax³ + bx² + cx + d",
+            "x³ + bx² + cx + d",
+            "ax³ + bx² + cx + e",
+            "a(x - h)(x - k)(x - l)"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the standard notation for coefficients in polynomial forms and ensure the leading term has a specific constraint.",
+          "explanation": "a: Correct. This matches the general form where a is non-zero.\nb: Incorrect. This assumes the coefficient of x³ is exactly 1, which is too specific.\nc: Incorrect. The constant term must be denoted by d to match the standard general form.\nd: Incorrect. This represents factored form, not the expanded general polynomial form.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because it assumes the leading coefficient is exactly 1, missing the variable 'a'.",
+            "Incorrect because the constant term is labeled 'e' instead of the standard 'd'.",
+            "Incorrect because this is a factored representation, not the expanded polynomial form."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "the most general form of a cubic polynomial is ax³ + bx² + cx + d, where, a, b, c, d are real numbers and a ≠ 0."
+        },
+        {
+          "id": "q18_122",
+          "question": "A real number k is defined as a zero of a polynomial p(x) when which condition is satisfied?",
+          "options": [
+            "p(k) equals the constant term of the polynomial",
+            "the value of p(k) results in zero",
+            "k represents the slope of the polynomial's graph",
+            "k is the x-coordinate where the graph does not intersect the axis"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the definition provided in Section 2.2 regarding the relationship between a number and its evaluation in the polynomial.",
+          "explanation": "a: Incorrect because p(k) equals zero, not the constant term.\nb: Correct as it matches the definition that p(k) must be zero.\nc: Incorrect because k relates to the x-intercept, not the slope directly.\nd: Incorrect because a zero occurs where the graph intersects the x-axis.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "You know that a real number k is a zero of the polynomial p(x) if p(k)=0."
+        },
+        {
+          "id": "q18_123",
+          "question": "What is the value of the zero for a linear polynomial defined as ax + b?",
+          "options": [
+            "-b/a",
+            "b/a",
+            "-a/b",
+            "a/b"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall that if k is the zero, then substituting it into the equation makes the result equal to zero.",
+          "explanation": "The other options represent incorrect algebraic manipulations of the coefficients or signs.",
+          "distractor_reasons": [
+            "",
+            "This option has the wrong sign; the constant term must be negated.",
+            "This option inverts the relationship between the coefficient and the constant term.",
+            "This option also inverts the relationship and has the wrong sign."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "So, the zero of the linear polynomial ax+b is -b/a=-(Constant term)/Coefficient of x."
+        },
+        {
+          "id": "q18_124",
+          "question": "What are the values of the polynomial p(x) = x² - 3x - 4 when x equals 0 and when x equals 2?",
+          "options": [
+            "-4 and -6",
+            "-6 and -4",
+            "-4 and 2",
+            "-6 and 0"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Substitute x = 0 into the expression to get the first value, then substitute x = 2 for the second.",
+          "explanation": "At x = 0, p(0) = -4, and at x = 2, p(2) = 2² - 3 × 2 - 4 = -6.",
+          "distractor_reasons": [
+            "",
+            "The order is incorrect; p(0) is -4, not -6.",
+            "p(2) is calculated as -6, not 2.",
+            "p(0) is -4, but p(2) is -6, not 0."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "Similarly, p(0) is the value of p(x) at x=0, which is -4. ... putting x=2 in the polynomial, we get p(2)=2^2-3×2-4=-6."
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-02-polynomials-medium-19",
+      "title": "Ch 02. Polynomials · Medium (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q19_125",
+          "question": "What does the x-coordinate of a point on the graph of y = p(x) represent when that point intersects the x-axis?",
+          "options": [
+            "The value of the constant term in the polynomial",
+            "The coefficient of the highest degree term",
+            "The zero of the polynomial p(x)",
+            "The slope of the tangent line at that point"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall that a zero occurs when p(x) equals zero, which geometrically means the graph touches or crosses the horizontal axis.",
+          "explanation": "a: The constant term is part of the equation but does not directly equal the x-coordinate where intersection occurs. b: The coefficient affects the shape and position but is not the intersection point itself. c: This matches the definition that zeroes are x-coordinates where the graph intersects the x-axis. d: The slope relates to the derivative, not the location of the zero.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.8",
+          "quote": "\"0 is the x-coordinate of the only point where the graph of y = x^3 intersects the x-axis.\""
+        },
+        {
+          "id": "q19_126",
+          "question": "What determines whether the graph of a quadratic equation opens upwards or downwards?",
+          "options": [
+            "The sign of the constant term c",
+            "The value of the linear coefficient b",
+            "The sign of the leading coefficient a",
+            "The number of zeroes the polynomial has"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall that the direction of opening depends on the coefficient with the highest power.",
+          "explanation": "The graph is a parabola that opens upwards if a > 0 or opens downwards if a < 0.",
+          "distractor_reasons": [
+            "The constant term c only affects the vertical shift of the graph, not its direction.",
+            "The linear coefficient b influences the axis of symmetry but does not determine the opening direction.",
+            "",
+            "The number of zeroes relates to the discriminant, which is derived from a, b, and c, but is not the direct cause of the opening direction."
+          ],
+          "source_ref": "Ch 02 · p.4",
+          "quote": "depending on whether a > 0 or a < 0"
+        },
+        {
+          "id": "q19_127",
+          "question": "What are the three possible geometric configurations of zeroes for a quadratic polynomial?",
+          "options": [
+            "Two distinct zeroes, two equal zeroes, or no zero",
+            "Three distinct zeroes, two equal zeroes, or one zero",
+            "One distinct zero, two imaginary zeroes, or no real zero",
+            "Two positive zeroes, two negative zeroes, or one zero"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the relationship between the graph cutting the x-axis and the number of zeroes.",
+          "explanation": "A quadratic polynomial can have two distinct zeroes (cuts the x-axis at two distinct points), two equal zeroes / one zero (touches the x-axis at exactly one point), or no zero (lies completely above or below the x-axis without cutting it).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because a quadratic polynomial cannot have three distinct zeroes geometrically.",
+            "Incorrect because 'two imaginary zeroes' is an algebraic classification, not the geometric configuration described in the text.",
+            "Incorrect because the sign of the zeroes (positive or negative) depends on specific coefficients, not a general geometric possibility."
+          ],
+          "source_ref": "Ch 02 · p.6",
+          "quote": "So, you can see geometrically that a quadratic polynomial can have either two distinct zeroes or two equal zeroes (i.e., one zero), or no zero."
+        },
+        {
+          "id": "q19_128",
+          "question": "What is the maximum number of zeroes a polynomial p(x) of degree n can possess, and what geometric property explains this limit?",
+          "options": [
+            "A polynomial of degree n has exactly n zeroes because its graph must always cross the x-axis at that many points.",
+            "A polynomial of degree n has at most n zeroes because its graph intersects the x-axis at no more than n points.",
+            "A polynomial of degree n has at least n zeroes because every curve drawn on a graph paper will eventually touch the horizontal axis.",
+            "A polynomial of degree n has infinite zeroes if the coefficients are chosen to be very large numbers or negative values."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the general rule for any polynomial of degree n regarding its intersection with the x-axis.",
+          "explanation": "A polynomial p(x) of degree n has at most n zeroes because the graph of y = p(x) intersects the x-axis at most n points.",
+          "distractor_reasons": [
+            "Incorrect because a graph does not always cross the axis at exactly n points; it can touch or miss.",
+            "",
+            "Incorrect because graphs do not necessarily touch the x-axis, and 'at least' contradicts cases with fewer zeroes.",
+            "Incorrect because the number of zeroes is finite and bounded by the degree, regardless of coefficient size."
+          ],
+          "source_ref": "Ch 02 · p.8",
+          "quote": "In general, given a polynomial p(x) of degree n, the graph of y = p(x) intersects the x-axis at at most n points. Therefore, a polynomial p(x) of degree n has at most n zeroes."
+        },
+        {
+          "id": "q19_129",
+          "question": "What are the zeroes of the quadratic polynomial x² + 7x + 10?",
+          "options": [
+            "-2 and -5",
+            "2 and 5",
+            "-3 and -4",
+            "-1 and -10"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Factor the expression into two binomials first.",
+          "explanation": "Factoring gives x² + 7x + 10 = (x + 2)(x + 5), which is zero when x = -2 or x = -5, so the zeroes are -2 and -5.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the signs are positive in the factored form (x + 2)(x + 5), leading to negative roots.",
+            "Incorrect as these values do not satisfy the original equation x² + 7x + 10 = 0.",
+            "Incorrect as substituting -1 or -10 does not yield zero for the polynomial."
+          ],
+          "source_ref": "Ch 02 · p.11",
+          "quote": "Therefore, the zeroes of x^2 + 7x + 10 are -2 and -5."
+        },
+        {
+          "id": "q19_130",
+          "question": "What is the product of the zeroes for the polynomial x² - 3?",
+          "options": [
+            "-3",
+            "3",
+            "0",
+            "1"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Multiply the two identified zeroes together.",
+          "explanation": "Using a² - b² = (a - b)(a + b), x² - 3 = (x - √3)(x + √3), so the zeroes are √3 and -√3. Their sum is √3 - √3 = 0 and their product is (√3)(-√3) = -3.",
+          "distractor_reasons": [
+            "",
+            "The product is negative because one zero is positive and the other is negative.",
+            "This value represents the sum of the zeroes, not their product.",
+            "This value does not correspond to the calculation for this polynomial."
+          ],
+          "source_ref": "Ch 02 · p.11",
+          "quote": "product of zeroes = (√3)(-√3) = -3"
+        },
+        {
+          "id": "q19_131",
+          "question": "What are the zeroes of the cubic polynomial given as x³ - x²?",
+          "options": [
+            "0 and 1",
+            "-2, 0, and 2",
+            "0 only",
+            "-1, 4"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that the zeroes are the x-values where the polynomial equals zero. Factor the expression x³ - x² to find them.",
+          "explanation": "The only zero of x³ is 0. Since x³ - x² = x²(x - 1), the only zeroes of x³ - x² are 0 and 1.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; these are the zeroes of a different cubic polynomial, x³ - 4x.",
+            "Incorrect; this is only the zero of x³, not x³ - x².",
+            "Incorrect; these are the zeroes of the quadratic polynomial x² - 3x - 4."
+          ],
+          "source_ref": "Ch 02 · p.8",
+          "quote": "Similarly, since $x^3 - x^2 = x^2(x - 1)$, 0 and 1 are the only zeroes of the polynomial $x^3 - x^2$."
+        },
+        {
+          "id": "q19_132",
+          "question": "For a quadratic polynomial ax² + bx + c (where a ≠ 0), which of the following correctly expresses the product of its zeroes α and β?",
+          "options": [
+            "The product is equal to b divided by a.",
+            "The product is equal to the constant term divided by the coefficient of x squared.",
+            "The product is equal to the negative of the coefficient of x divided by the coefficient of x squared.",
+            "The product is equal to the sum of the zeroes multiplied by the constant term."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that the product involves the constant term c and the leading coefficient a.",
+          "explanation": "The sum of zeroes is α + β = -b / a = -(Coefficient of x) / (Coefficient of x²), and the product of zeroes is αβ = c / a = (Constant term) / (Coefficient of x²).",
+          "distractor_reasons": [
+            "Incorrect because this formula describes the sum of zeroes, not the product.",
+            "",
+            "Incorrect because this describes the negative of the sum of zeroes divided by the leading coefficient.",
+            "Incorrect because there is no standard formula linking the product to the sum and constant term in this manner."
+          ],
+          "source_ref": "Ch 02 · p.11",
+          "quote": "product of zeroes $= \\alpha\\beta = \\frac{c}{a} = \\frac{\\text{Constant term}}{\\text{Coefficient of } x^2}$"
+        }
+      ]
+    },
+    {
+      "id": "en-mathematics-ch-02-polynomials-hard-20",
+      "title": "Ch 02. Polynomials · Hard (8 Qs)",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q20_133",
+          "question": "When comparing the coefficients of a quadratic polynomial p(x) = ax² + bx + c with its factored form k(x - α)(x - β), which relationship is derived for the product of the zeroes?",
+          "options": [
+            "αβ = c / a",
+            "αβ = b / a",
+            "α + β = c / a",
+            "αβ = (-d) / a"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that the constant term in the expanded factored form k(x² - (α+β)x + αβ) is kαβ, and this must equal c.",
+          "explanation": "The source explicitly states that comparing coefficients yields c = kαβ, which rearranges to αβ = c / a.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; this matches the sum relationship but with wrong signs and variables.",
+            "Incorrect; this describes the sum of zeroes, not their product.",
+            "Incorrect; this formula applies to cubic polynomials involving term d."
+          ],
+          "source_ref": "Ch 02 · p.10",
+          "quote": "\\alpha\\beta = \\frac{c}{a}"
+        },
+        {
+          "id": "q20_134",
+          "question": "For the quadratic polynomial 3x² + 5x - 2 with zeroes 1/3 and -2, which statement accurately describes the verification of the relationship between the sum of the zeroes and the coefficients?",
+          "options": [
+            "The sum equals -5/3, matching -(Coefficient of x) / (Coefficient of x²)",
+            "The sum equals -5/3, matching (Constant term) / (Coefficient of x²)",
+            "The sum equals -5/3, matching -(Sum of zeroes) / (Coefficient of x²)",
+            "The sum equals -5/3, matching (Product of zeroes) / (Coefficient of x²)"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Calculate the sum of the given zeroes and compare it to the formula involving the negative coefficient of x divided by the leading coefficient.",
+          "explanation": "Splitting the middle term gives 3x² + 5x - 2 = 3x² + 6x - x - 2 = (3x - 1)(x + 2), so the zeroes are 1 / 3 and -2. Their sum is 1 / 3 + (-2) = -5 / 3 = -(Coefficient of x) / (Coefficient of x²), and their product is 1 / 3 × (-2) = -2 / 3 = (Constant term) / (Coefficient of x²).",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the product of zeroes equals constant/leading_coefficient, not the sum.",
+            "Incorrect because this option introduces a nonsensical formula involving the sum itself.",
+            "Incorrect because the product of zeroes equals constant/leading_coefficient, not the sum."
+          ],
+          "source_ref": "Ch 02 · p.10",
+          "quote": "Sum of its zeroes $= \\frac{1}{3} + (-2) = \\frac{-5}{3} = \\frac{-(\\text{Coefficient of } x)}{\\text{Coefficient of } x^2}$"
+        },
+        {
+          "id": "q20_135",
+          "question": "A quadratic polynomial is constructed such that the sum of its zeroes equals -3 and their product equals 2. Which statement accurately describes the set of all possible polynomials for this scenario?",
+          "options": [
+            "The only solution is x² + 3x + 2, as the leading coefficient must strictly equal 1.",
+            "There are infinitely many solutions, all sharing the form k(x² + 3x + 2) where k is any real number.",
+            "The polynomials can only be of the form x² + 3x + 2 if the zeroes are restricted to integers.",
+            "No quadratic polynomial exists because the sum and product cannot simultaneously satisfy standard algebraic constraints."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that the leading coefficient 'a' can be any non-zero real number, not just 1. How does scaling by a constant factor affect the relationship between coefficients and zeroes?",
+          "explanation": "From α + β = -3 = -b / a and αβ = 2 = c / a, setting a = 1 gives b = 3 and c = 2, yielding x² + 3x + 2. Any other quadratic polynomial fitting these conditions has the form k(x² + 3x + 2), where k is a non-zero real number (k ≠ 0).",
+          "distractor_reasons": [
+            "Incorrect because while x² + 3x + 2 is one solution, setting a=1 is merely a specific case, not a universal requirement.",
+            "",
+            "Incorrect because the problem does not impose integer constraints on the roots or coefficients.",
+            "Incorrect because algebraic relationships allow for valid solutions regardless of whether the specific values are integers."
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "You can check that any other quadratic polynomial that fits these conditions will be of the form k(x² + 3x + 2), where k is real."
+        },
+        {
+          "id": "q20_136",
+          "question": "Consider a cubic polynomial ax³ + bx² + cx + d with zeroes α, β, γ; which of the following correctly describes all three relationships between these zeroes and the coefficients?",
+          "options": [
+            "α + β + γ = d / a, αβ + βγ + γα = c / a, αβγ = -b / a",
+            "α + β + γ = -b / a, αβ + βγ + γα = c / a, αβγ = -d / a",
+            "α + β + γ = b / a, αβ + βγ + γα = -c / a, αβγ = d / a",
+            "α + β + γ = -b / a, αβ + βγ + γα = -c / a, αβγ = d / a"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the standard formulas for the sum of roots, sum of product of pairs, and product of three roots in terms of coefficients a, b, c, d.",
+          "explanation": "The relationships are α + β + γ = -b / a, αβ + βγ + γα = c / a, and αβγ = -d / a.",
+          "distractor_reasons": [
+            "Incorrect because the sum of roots equals -b / a, not d / a, and the product of all three roots equals -d / a, not -b / a.",
+            "",
+            "Incorrect because the sum of roots is -b / a (not positive), and the product of all three roots is -d / a (not positive).",
+            "Incorrect because the sum of pairs of roots equals c / a, not -c / a, and the product of all roots equals -d / a, not d / a."
+          ],
+          "source_ref": "Ch 02 · p.14",
+          "quote": "\\alpha + \\beta + \\gamma = -\\frac{b}{a}, \\\\ \\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = \\frac{c}{a}, \\\\ and \\quad \\alpha\\beta\\gamma = \\frac{-d}{a}."
+        },
+        {
+          "id": "q20_137",
+          "question": "Consider the cubic polynomial p(x) = 2x³ - 5x² - 14x + 8 with zeroes 4, -2, and 1/2. Which of the following statements is incorrect regarding the relationship between these zeroes and the coefficients?",
+          "options": [
+            "The sum of the zeroes equals the negative of the coefficient of x² divided by the coefficient of x³.",
+            "The product of the zeroes equals the negative of the constant term divided by the coefficient of x³.",
+            "The sum of the products of the zeroes taken two at a time equals the coefficient of x divided by the coefficient of x³.",
+            "The sum of the zeroes equals the positive value of the coefficient of x² divided by the coefficient of x³."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Recall that for a cubic polynomial ax³ + bx² + cx + d, the sum of the zeroes is related to -b/a.",
+          "explanation": "a: Correct. The sum 5/2 equals -(-5)/2.",
+          "distractor_reasons": [
+            "True statement: α + β + γ = -b / a = -(-5) / 2 = 5/2.",
+            "True statement: αβγ = -d / a = -8 / 2 = -4.",
+            "True statement: αβ + βγ + γα = c / a = -14 / 2 = -7.",
+            ""
+          ],
+          "source_ref": "Ch 02 · p.12",
+          "quote": "sum of the zeroes = 4 + (-2) + 1/2 = 5/2 = -(-5)/2 = -(Coefficient of x²)/Coefficient of x³"
+        },
+        {
+          "id": "q20_138",
+          "question": "Which of the following statements accurately describes the verification process for confirming that 3, -1, and -1/3 are zeroes of the polynomial p(x) = 3x³ - 5x² - 11x - 3?",
+          "options": [
+            "The sum of the cubes of the roots equals the ratio of the constant term to the leading coefficient.",
+            "Evaluating the polynomial expression at each root results in zero, satisfying the definition of a zero.",
+            "The graph intersects the x-axis exactly once because the polynomial has only one real solution.",
+            "Substituting the coefficients into the standard form ax³ + bx² + cx + d yields an incorrect value for p(3)."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the fundamental definition provided in the text: a number k is a zero if p(k) equals what specific value?",
+          "explanation": "a: The sum of cubes is not the method used; the text calculates the actual function values. b: Correct. Evaluating p(x) at each root yields 0, which matches the definition given in Source [3]. c: The polynomial has three zeroes, not one, as shown by the example solution. d: Substituting coefficients does not verify roots; direct substitution of x-values is required.",
+          "distractor_reasons": [
+            "The text calculates p(3) using substitution, not summing cubes of roots.",
+            "",
+            "Source [2] states a cubic polynomial can have at most three zeroes, and this example has three.",
+            "Comparing coefficients is a separate step to verify relationships, not the primary verification of roots."
+          ],
+          "source_ref": "Ch 02 · p.2",
+          "quote": "More generally, a real number k is said to be a zero of a polynomial p(x), if p(k) = 0."
+        },
+        {
+          "id": "q20_139",
+          "question": "For the cubic polynomial defined by the function y = x³ - 4x, which of the following sets of points correctly represents the intersection locations with the x-axis?",
+          "options": [
+            "-2, 0, and 2",
+            "(-2, 0), (0, 0), and (2, 0)",
+            "(-2, -3), (0, 3), and (2, 3)",
+            "(-1, 0), (1, 0), and (3, 0)"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "The x-coordinates are the zeroes, but the intersection points on a graph include both coordinates.",
+          "explanation": "-2, 0, and 2: These are only the x-coordinates (zeroes), not the full coordinate pairs where the graph intersects the axis.\n(-2, 0), (0, 0), and (2, 0): This is correct because at these x-values, y equals zero, forming the complete points of intersection.\n(-2, -3), (0, 3), and (2, 3): Incorrect as the y-value must be 0 for any point to lie on the x-axis.\n(-1, 0), (1, 0), and (3, 0): Incorrect because substituting x=-1 or x=1 into the equation yields a non-zero result.",
+          "distractor_reasons": [
+            "",
+            "",
+            "The y-coordinate for any point on the x-axis must be zero; these options list incorrect non-zero values.",
+            "Substituting these x-values into the polynomial yields non-zero results, so they are not zeroes."
+          ],
+          "source_ref": "Ch 02 · p.7",
+          "quote": "-2, 0 and 2 are, in fact, the x-coordinates of the only points where the graph of y = x^3 - 4x intersects the x-axis."
+        },
+        {
+          "id": "q20_140",
+          "question": "When solving x² - 2x - 8 = (x - 4)(x + 2) to find its zeroes, what is the sum of the calculated roots?",
+          "options": [
+            "-6",
+            "2",
+            "-2",
+            "4"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Add the two numbers found inside the parentheses after setting them to zero.",
+          "explanation": "The zeroes are 4 and -2. Their sum is 4 + (-2) = 2.",
+          "distractor_reasons": [
+            "Incorrect because adding 4 and -2 results in 2, not -6.",
+            "",
+            "Incorrect; this is the sum if one mistakenly subtracts instead of adds, or confuses the product relationship.",
+            "Incorrect; this is one of the individual zeroes, not their combined sum."
+          ],
+          "source_ref": "Ch 02 · p.14",
+          "quote": "If α and β are the zeroes of the quadratic polynomial ax² + bx + c, then α + β = -b/a"
+        }
+      ]
     }
   ],
   "notes": [
@@ -1957,6 +2524,294 @@
       "question": "Given that HCF(306, 657) = 9, what is LCM(306, 657)?",
       "answer": "Using HCF(a, b) × LCM(a, b) = a × b, we find LCM(306, 657) = (306 × 657) / 9 = 34 × 657 = 22338.",
       "source_ref": "Ch 01 · p.5"
+    },
+    {
+      "id": "n97",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the degree of a polynomial p(x)?",
+      "answer": "If p(x) is a polynomial in x, the highest power of x in p(x) is called the degree of the polynomial p(x).",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n98",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Give two examples of algebraic expressions that are not polynomials.",
+      "answer": "Expressions such as 1 / (x - 1) and 1 / (x² + 2x + 3) are not polynomials.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n99",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How are linear, quadratic, and cubic polynomials defined?",
+      "answer": "Polynomials of degrees 1, 2, and 3 are called linear, quadratic, and cubic polynomials, respectively.",
+      "source_ref": "Ch 02 · p.1"
+    },
+    {
+      "id": "n100",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the general form of a quadratic polynomial in x?",
+      "answer": "Any quadratic polynomial in x with real coefficients is of the form ax² + bx + c, where a, b, c are real numbers and a ≠ 0.",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n101",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the most general form of a cubic polynomial in x?",
+      "answer": "The most general form of a cubic polynomial is ax³ + bx² + cx + d, where a, b, c, d are real numbers and a ≠ 0.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n102",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "When is a real number k called a zero of a polynomial p(x)?",
+      "answer": "A real number k is said to be a zero of a polynomial p(x) if p(k) = 0.",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n103",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the formula for the zero of a linear polynomial p(x) = ax + b (a ≠ 0)?",
+      "answer": "The zero of the linear polynomial ax + b is -b / a, which equals -(Constant term) / (Coefficient of x).",
+      "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n104",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is the value of the polynomial p(x) = x² - 3x - 4 at x = 0 and at x = 2?",
+      "answer": "At x = 0, p(0) = -4, and at x = 2, p(2) = 2² - 3 × 2 - 4 = -6.",
+      "source_ref": "Ch 02 · p.10"
+    },
+    {
+      "id": "n105",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the geometrical meaning of the zeroes of a polynomial p(x)?",
+      "answer": "The zeroes of a polynomial p(x) are precisely the x-coordinates of the points where the graph of y = p(x) intersects the x-axis.",
+      "source_ref": "Ch 02 · p.8"
+    },
+    {
+      "id": "n106",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the shape of the graph of y = ax² + bx + c (a ≠ 0), and how does the sign of a affect it?",
+      "answer": "The graph is a parabola that opens upwards if a > 0 or opens downwards if a < 0.",
+      "source_ref": "Ch 02 · p.4"
+    },
+    {
+      "id": "n107",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Geometrically, what are the three possible numbers of zeroes a quadratic polynomial ax² + bx + c can have?",
+      "answer": "A quadratic polynomial can have two distinct zeroes (cuts the x-axis at two distinct points), two equal zeroes / one zero (touches the x-axis at exactly one point), or no zero (lies completely above or below the x-axis without cutting it).",
+      "source_ref": "Ch 02 · p.6"
+    },
+    {
+      "id": "n108",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the maximum number of zeroes a polynomial p(x) of degree n can have, and why?",
+      "answer": "A polynomial p(x) of degree n has at most n zeroes because the graph of y = p(x) intersects the x-axis at most n points.",
+      "source_ref": "Ch 02 · p.8"
+    },
+    {
+      "id": "n109",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the zeroes of the quadratic polynomial x² + 7x + 10.",
+      "answer": "Factoring gives x² + 7x + 10 = (x + 2)(x + 5), which is zero when x = -2 or x = -5, so the zeroes are -2 and -5.",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n110",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Find the zeroes of the polynomial x² - 3 along with their sum and product.",
+      "answer": "Using a² - b² = (a - b)(a + b), x² - 3 = (x - √3)(x + √3), so the zeroes are √3 and -√3. Their sum is √3 - √3 = 0 and their product is (√3)(-√3) = -3.",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n111",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are the zeroes of the cubic polynomials x³ and x³ - x²?",
+      "answer": "The only zero of x³ is 0. Since x³ - x² = x²(x - 1), the only zeroes of x³ - x² are 0 and 1.",
+      "source_ref": "Ch 02 · p.7"
+    },
+    {
+      "id": "n112",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "State the formulas for the sum and product of the zeroes α and β of the quadratic polynomial ax² + bx + c (a ≠ 0).",
+      "answer": "The sum of zeroes is α + β = -b / a = -(Coefficient of x) / (Coefficient of x²), and the product of zeroes is αβ = c / a = (Constant term) / (Coefficient of x²).",
+      "source_ref": "Ch 02 · p.11"
+    },
+    {
+      "id": "n113",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Derive the relationships α + β = -b / a and αβ = c / a for a quadratic polynomial p(x) = ax² + bx + c (a ≠ 0) with zeroes α and β.",
+      "answer": "Since α and β are zeroes of p(x), (x - α) and (x - β) are factors of p(x), so ax² + bx + c = k(x - α)(x - β) = kx² - k(α + β)x + kαβ for a constant k. Comparing coefficients of x², x, and constant terms gives a = k, b = -k(α + β), and c = kαβ, which yields α + β = -b / a and αβ = c / a.",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n114",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find the zeroes of 3x² + 5x - 2 by splitting the middle term, and verify the relationship between its zeroes and coefficients.",
+      "answer": "Splitting the middle term gives 3x² + 5x - 2 = 3x² + 6x - x - 2 = (3x - 1)(x + 2), so the zeroes are 1 / 3 and -2. Their sum is 1 / 3 + (-2) = -5 / 3 = -(Coefficient of x) / (Coefficient of x²), and their product is 1 / 3 × (-2) = -2 / 3 = (Constant term) / (Coefficient of x²).",
+      "source_ref": "Ch 02 · p.11"
+    },
+    {
+      "id": "n115",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find a quadratic polynomial whose zeroes have a sum of -3 and a product of 2, and describe all such polynomials.",
+      "answer": "From α + β = -3 = -b / a and αβ = 2 = c / a, setting a = 1 gives b = 3 and c = 2, yielding x² + 3x + 2. Any other quadratic polynomial fitting these conditions has the form k(x² + 3x + 2), where k is a non-zero real number (k ≠ 0).",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n116",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "State all three relationships between the zeroes α, β, γ and the coefficients of a cubic polynomial ax³ + bx² + cx + d.",
+      "answer": "The relationships are α + β + γ = -b / a, αβ + βγ + γα = c / a, and αβγ = -d / a.",
+      "source_ref": "Ch 02 · p.14"
+    },
+    {
+      "id": "n117",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Verify that 4, -2, and 1 / 2 satisfy the three coefficient relationships for the cubic polynomial p(x) = 2x³ - 5x² - 14x + 8.",
+      "answer": "The sum is 4 + (-2) + 1 / 2 = 5 / 2 = -(-5) / 2 = -(Coefficient of x²) / (Coefficient of x³). The sum of products taken two at a time is 4(-2) + (-2)(1 / 2) + (1 / 2)(4) = -8 - 1 + 2 = -7 = -14 / 2 = (Coefficient of x) / (Coefficient of x³), and the product is 4(-2)(1 / 2) = -4 = -8 / 2 = -(Constant term) / (Coefficient of x³).",
+      "source_ref": "Ch 02 · p.12"
+    },
+    {
+      "id": "n118",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Verify that 3, -1, and -1 / 3 are zeroes of the cubic polynomial p(x) = 3x³ - 5x² - 11x - 3.",
+      "answer": "Evaluating p(x) at each value gives p(3) = 81 - 45 - 33 - 3 = 0, p(-1) = -3 - 5 + 11 - 3 = 0, and p(-1 / 3) = -1 / 9 - 5 / 9 + 11 / 3 - 3 = 0, confirming all three are zeroes.",
+      "source_ref": "Ch 02 · p.13"
+    },
+    {
+      "id": "n119",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "For the cubic polynomial p(x) = x³ - 4x, what are its zeroes, and at which points does its graph intersect the x-axis?",
+      "answer": "From the table of values for y = x³ - 4x, y = 0 at x = -2, 0, and 2, so the zeroes are -2, 0, and 2. Its graph intersects the x-axis at (-2, 0), (0, 0), and (2, 0).",
+      "source_ref": "Ch 02 · p.7"
+    },
+    {
+      "id": "n120",
+      "subject": "Mathematics",
+      "subject_slug": "mathematics",
+      "chapter": "Ch 02. Polynomials",
+      "chapter_slug": "ch-02-polynomials",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Find the zeroes of x² - 2x - 8 and verify the relationship between the zeroes and the coefficients.",
+      "answer": "Factoring x² - 2x - 8 = (x - 4)(x + 2) by splitting the middle term gives the zeroes 4 and -2. Their sum is 4 + (-2) = 2 = -(-2) / 1 = -b / a and their product is 4 × (-2) = -8 = (-8) / 1 = c / a, satisfying the quadratic coefficient relationships.",
+      "source_ref": "Ch 02 · p.14"
     },
     {
       "id": "n49",
