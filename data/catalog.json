@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-01T11:44:44+00:00",
+  "generated_at": "2027-01-01T12:09:10+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 39,
-    "total_questions": 310,
+    "total_quizzes": 42,
+    "total_questions": 334,
     "blocked_questions": 0,
-    "total_notes": 312
+    "total_notes": 336
   },
   "quizzes": [
     {
@@ -6794,6 +6794,573 @@
       ]
     },
     {
+      "id": "en-social-science-ch03-the-impact-of-the-british-rule-in-india-easy-48",
+      "title": "Ch03. The Impact of the British Rule in India · Easy (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q48_357",
+          "question": "Who introduced the administration of civil services in India?",
+          "options": [
+            "Lord Wellesley",
+            "Lord Cornwallis",
+            "The British East India Company",
+            "Queen Victoria"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the year 1773 and the Regulating Act mentioned in the text.",
+          "explanation": "a: Incorrect. The text states the company appointed employees from the beginning but did not introduce the formal civil service administration.",
+          "distractor_reasons": [
+            "The East India Company handled initial trade appointments, but the formal civil service system was introduced later by Cornwallis.",
+            "",
+            "Incorrect. The company's role was in trade, not the formal introduction of the civil service administration.",
+            "Incorrect. Queen Victoria took over administration after the Sepoy Mutiny in 1857, long after Cornwallis introduced the system."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "Civil services : Lord Cornwallis introduced the administration of civil services."
+        },
+        {
+          "id": "q48_358",
+          "question": "What was the primary purpose of opening Fort William College in Calcutta by Lord Wellesley?",
+          "options": [
+            "To provide education for individuals aspiring to join the Civil Services",
+            "To establish a new system of competitive examinations for all government jobs",
+            "To create a class of Indians who were Indian by body but British in intelligence",
+            "To replace the Regulating Act with a more lenient trade policy"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Focus on the specific year mentioned (1801) and the target audience for the education provided.",
+          "explanation": "a: Correct. The text explicitly states the college was opened to provide education for those aspiring to join Civil Services.\nb: Incorrect. Competitive examinations were introduced later, in 1853, not at the time of the college's opening.\nc: Incorrect. This phrase describes Macaulay's policy from 1835, not Wellesley's college.\nd: Incorrect. The Regulating Act was implemented in 1773 to enforce control, not replaced by a trade policy.",
+          "distractor_reasons": [
+            "",
+            "Competitive examinations were introduced in 1853, not when the college opened.",
+            "This describes Macaulay's education policy from 1835, not Wellesley's initiative.",
+            "The Regulating Act was implemented in 1773 to enforce control, unrelated to this college."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "\"In 1801, Lord Wellesley opened Fort William College in Calcutta to provide education for the benefit of people aspiring to join Civil Services.\""
+        },
+        {
+          "id": "q48_359",
+          "question": "Which two types of courts did Warren Hastings's 1772 administrative plan mandate to be established in each district?",
+          "options": [
+            "A Diwani Adalat and a Nijamat Adalat",
+            "A High Court and a Sessions Court",
+            "A Civil Tribunal and a Criminal Tribunal",
+            "A Revenue Court and a Police Court"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific names of the civil and criminal courts mentioned in the context of Warren Hastings's plan.",
+          "explanation": "The two types of courts were the Diwani Adalat (civil court) and the Nijamat Adalat (criminal court).",
+          "distractor_reasons": [
+            "",
+            "This option uses modern terminology not present in the historical context provided.",
+            "The text specifies 'Diwani Adalat' and 'Nijamat Adalat', not generic 'Civil Tribunal' and 'Criminal Tribunal'.",
+            "The source does not mention a 'Police Court' as part of this specific 1772 judicial plan."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "According the administrative plan devised by Warren Hastings who took over the administration as Governor in 1772, two types of courts were needed to be established in each district: 'A Diwani Adalat' as a civil court and 'Nijamat Adalat' as a criminal court."
+        },
+        {
+          "id": "q48_360",
+          "question": "Which individual is credited with establishing the post of Superintendent of Police (SP) in India?",
+          "options": [
+            "Lord Canning",
+            "Lord Cornwallis",
+            "The Secretary of State for India",
+            "A British Magistrate"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the year 1793 and the first efficient police system introduced by a specific British administrator.",
+          "explanation": "Lord Cornwallis created the post of Superintendent of Police (SP).",
+          "distractor_reasons": [
+            "Lord Canning was associated with changing the Governor General's title to Viceroy, not creating the SP post.",
+            "",
+            "The Secretary of State for India was a British cabinet member responsible for administration, not the creator of the SP post.",
+            "British Magistrates held power over police officers but did not create the Superintendent of Police position."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "Lord Cornwallis implemented the efficient Police System in India for the first time. He created the new post of Superintendent of Police (SP)."
+        },
+        {
+          "id": "q48_361",
+          "question": "What was the highest military rank an Indian could attain under British rule?",
+          "options": [
+            "The rank of Subedar",
+            "The position of Governor General",
+            "The role of Secretary of State for India",
+            "The title of Viceroy"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific military hierarchy mentioned regarding Indian officers versus British ones.",
+          "explanation": "The text explicitly states that Indians could reach the rank of Subedar, while most served as Coolie Soldiers.",
+          "distractor_reasons": [
+            "",
+            "Governor General was a civilian administrative post, not a military rank.",
+            "Secretary of State for India was a British government cabinet position, not a military one.",
+            "Viceroy was the title for the Governor General, a civilian role overseeing administration."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "The Indians could reach the rank of Subedar, the highest post available to them."
+        },
+        {
+          "id": "q48_362",
+          "question": "Which year and location mark the introduction of the Permanent Zamindari System?",
+          "options": [
+            "1793 in Bengal",
+            "1801 in Calcutta",
+            "1773 in England",
+            "1853 in India"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Focus on the year 1793 and the specific region where Lord Cornwallis introduced the land tax policy.",
+          "explanation": "Lord Cornwallis implemented the Permanent Zamindari System in Bengal in 1793.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; Fort William College was opened in 1801, but it relates to civil service education, not the Permanent Zamindari System.",
+            "Incorrect; The Regulating Act was implemented in 1773 to control corruption in civil services, not for land revenue.",
+            "Incorrect; Competitive examinations for civil services began in 1853, unrelated to the Permanent Zamindari System."
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "Lord Cornwallis implemented a new land tax policy in Bengal during 1793 in order to generate steady revenue annually. This was called the Permanent Zamindari System."
+        },
+        {
+          "id": "q48_363",
+          "question": "Who first implemented the Ryotwari System and when?",
+          "options": [
+            "Alexander Reed in 1792",
+            "Thomas Munroe in 1801",
+            "Lord Cornwallis in 1793",
+            "Warren Hastings in 1781"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific name of the official and the year mentioned for the initial implementation.",
+          "explanation": "Alexander Reed first implemented the Ryotwari System in the Baramahal region in 1792.",
+          "distractor_reasons": [
+            "",
+            "Thomas Munroe implemented it later in Madras and Mysore regions in 1801, not first.",
+            "Lord Cornwallis implemented the Permanent Zamindari System in Bengal in 1793, not the Ryotwari System.",
+            "Warren Hastings started Calcutta Madrasa in 1781 and focused on education, not land revenue systems."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "The Ryotwari System was first implemented in Baramahal region by Alexander Reed in 1792."
+        },
+        {
+          "id": "q48_364",
+          "question": "Which individual served as the first Viceroy of India following the Indian Government Act of 1858?",
+          "options": [
+            "Lord Minto",
+            "Lord Morley",
+            "Lord Canning",
+            "Queen Victoria"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Recall the name associated with the transition from Governor General to Viceroy after the 1857 unrest.",
+          "explanation": "Lord Canning became the first Viceroy of India.",
+          "distractor_reasons": [
+            "Lord Minto served as Viceroy later under the Government of India Act 1909, not 1858.",
+            "Lord Morley was appointed Secretary of State for India in 1905, not Viceroy in 1858.",
+            "",
+            "Queen Victoria announced the transfer of power but did not serve as Viceroy herself."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "The post of Governor General was changed into 'Viceroy'. Lord Canning became the first Viceroy of India."
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch03-the-impact-of-the-british-rule-in-india-medium-49",
+      "title": "Ch03. The Impact of the British Rule in India · Medium (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q49_365",
+          "question": "Which combination of methods did the British East India Company employ to consolidate power over India's fractured kingdoms?",
+          "options": [
+            "The use of diplomacy and economic sanctions only",
+            "War and negotiation tactics alongside a 'Divide and Rule' policy",
+            "Direct military conquest without any political maneuvering",
+            "Establishment of a unified nation-state before gaining control"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "The text mentions observing competing dynasties and using specific clever means like war and negotiation.",
+          "explanation": "Observing that hundreds of ruling dynasties were competing with one another, the British implemented a \"Divide and Rule\" policy and used \"War\" and \"Negotiation\" methods to gradually dominate and subjugate Indian rulers.",
+          "distractor_reasons": [
+            "Incorrect because the source states the British used War and Negotiation, not just diplomacy and sanctions.",
+            "",
+            "Incorrect because the source emphasizes a combination of methods including negotiation, not just direct military conquest.",
+            "Incorrect because India was initially scattered into kingdoms without a 'One Nation Concept', which the British later created."
+          ],
+          "source_ref": "Ch 03 · p.1",
+          "quote": "They implemented 'Divide and Rule' policy among the Indian rulers and slowly dominated all the rulers and subjugated them. In order to achieve complete domination on India, they employed 'War' and 'Negotiation' methods cleverly."
+        },
+        {
+          "id": "q49_366",
+          "question": "What specific event marked the beginning of Dual-Administration in Bengal?",
+          "options": [
+            "The transfer of Diwani Rights from the Mughal Emperor to the British after the Battle of Buxar",
+            "The implementation of the Regulating Act which brought the three presidencies under one governor",
+            "The introduction of the Permanent Zamindari System by Lord Cornwallis in 1793",
+            "The establishment of separate Diwani and Nijamat Adalats for civil and criminal justice"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Look for the year 1764 and the transfer of tax collection authority.",
+          "explanation": "After the Battle of Buxar in 1764, Mughal Emperor Shah Alam handed over the 'Diwani Rights'—the authority to collect land taxes—to the British, which brought Dual-Administration (Dual-Government) into effect in the Bengal region.",
+          "distractor_reasons": [
+            "",
+            "The Regulating Act in 1773 reorganized administration but did not initiate Dual-Administration.",
+            "The Permanent Zamindari System was a land tax policy introduced much later in 1793.",
+            "Separate courts were part of the judicial system reforms, not the origin of Dual-Administration."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "After the Battle of Buxar in 1764, the Mughal Emperor Shah Alam handed over the 'Diwani Rights', the authority to collect land taxes to the British. With this, Dual-Administration came into effect in Bengal region."
+        },
+        {
+          "id": "q49_367",
+          "question": "Which of the following accurately describes the administrative structure of villages under Lord Cornwallis's police system?",
+          "options": [
+            "Every village was placed under the supervision of a Kotwal who managed internal law and order.",
+            "Each district was divided into stations, with every station overseen by a Chowkidhar responsible for crimes.",
+            "Villages were organized into groups called 'Stations', each supervised by a Kotwal accountable for thefts.",
+            "Every village was placed under the care of a Chowkidhar while stations within districts were managed by Kotwals."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall the specific roles assigned to 'Kotwal' and 'Chowkidhar' at the district and village levels respectively.",
+          "explanation": "{a: Incorrect because a Kotwal supervised stations, not villages. b: Incorrect because Chowkidhars managed villages, not stations. c: Incorrect because it reverses the roles of Kotwal and Chowkidhar.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Ch 03 · p.3",
+          "quote": "\"He divided a district into many 'Stations' in 1793 and put every station under a 'Kotwal'. Similarly he put every village under the care of 'Chowkidhar'.\""
+        },
+        {
+          "id": "q49_368",
+          "question": "Which statement accurately describes the Mahalwari System?",
+          "options": [
+            "It involved tax agreements between the British East India Company and 'Mahals' (taluks) involving both big and small zamindars.",
+            "It was implemented by Lord Cornwallis in Bengal to establish permanent land ownership for farmers.",
+            "It required farmers to pay fifty percent of their produce directly to the government with a thirty-year tenure.",
+            "It was first introduced in the Baramahal region by Alexander Reed in 1792."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the specific implementers (R.M. Bird and James Thompson) and the unit of agreement ('Mahals' or taluks).",
+          "explanation": "a: Correct; The text explicitly states this system involved agreements at the level of 'Mahals' with big and small zamindars implemented by R.M. Bird and James Thompson.\nb: Incorrect; Lord Cornwallis implemented the Permanent Zamindari System in Bengal, not the Mahalwari System.\nc: Incorrect; This describes the Ryotwari System where farmers pay directly to the government, whereas Mahalwari involved agreements with zamindars.\nd: Incorrect; The Baramahal region and Alexander Reed are associated with the beginning of the Ryotwari System.",
+          "distractor_reasons": [
+            "",
+            "This describes the Permanent Zamindari System implemented by Lord Cornwallis in Bengal, not the Mahalwari System.",
+            "This describes the Ryotwari System where farmers pay directly to the government, whereas Mahalwari involved agreements with zamindars.",
+            "The Baramahal region and Alexander Reed are associated with the beginning of the Ryotwari System, not the Mahalwari System."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "R.M. Bird and James Thompson implemented this system."
+        },
+        {
+          "id": "q49_369",
+          "question": "Which of the following accurately describes the key terms for farmers under the Ryotwari System?",
+          "options": [
+            "Farmers were recognized as landowners, paid fifty percent of produce as tax with a thirty-year tenure before review.",
+            "Farmers were required to pay an annual fixed sum to zamindars who acted as intermediaries for the British government.",
+            "Farmers were granted permanent ownership rights without any obligation to pay land taxes to the colonial administration.",
+            "Farmers were allowed to retain all produce from their fields provided they paid a one-time fee to secure land titles."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Look for the specific percentage of produce taxed and the duration of the tenure mentioned in the text.",
+          "explanation": "a: Correct. The text explicitly states farmers were recognized as owners, paid fifty percent of produce, and had a thirty-year tenure before review.\nb: Incorrect. This describes the Permanent Zamindari System where zamindars collected taxes from farmers, not the Ryotwari System.\nc: Incorrect. Farmers were required to pay land taxes, contradicting the claim of no obligation.\nd: Incorrect. The text specifies a tax of fifty percent of produce, not a one-time fee for retaining all produce.",
+          "distractor_reasons": [
+            "",
+            "Describes the Permanent Zamindari System where zamindars acted as intermediaries, unlike the direct link in Ryotwari.",
+            "Contradicts the text which states farmers had to pay fifty percent of produce as land tax.",
+            "Incorrectly suggests a one-time fee instead of the recurring tax based on produce described in the source."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "\"The tiller of the land was recognized as the owner of the land. The owner had to pay fifty percent of produce as land tax to the British East India company government. The land tax had a thirty years tenure. The tax could be reviewed after this tenure.\""
+        },
+        {
+          "id": "q49_370",
+          "question": "Which statement accurately describes the combined impact of Macaulay's 1835 report and Wood's Commission on Indian education?",
+          "options": [
+            "Macaulay introduced English-medium instruction to create a class with British intelligence, while Wood's Commission led to the establishment of universities in Calcutta, Bombay, and Madras.",
+            "Wood's Commission was primarily responsible for introducing English as the medium of instruction starting in the 1830s.",
+            "Macaulay's report focused on creating a new class with British intelligence, but Wood's Commission did not result in the establishment of universities.",
+            "The 1835 report and 1854 commission both aimed solely at universalizing education without changing the medium of instruction."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall that Macaulay's goal was about creating a specific type of intellectual class using English, and Wood's work involved setting up institutions.",
+          "explanation": "Macaulay's 1835 report aimed to create \"a new class of Indians who were Indian by body but British in intelligence, opinion and taste,\" leading to English-medium instruction after the 1830s. Later, following Charles Wood's Commission (1854), Governor General Lord Dalhousie established universities in Calcutta, Bombay, and Madras, universalizing education in India.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the introduction of the English medium is attributed to Macaulay's 1835 report, not Wood's Commission.",
+            "Incorrect because Wood's Commission directly resulted in the establishment of universities in Calcutta, Bombay, and Madras.",
+            "Incorrect because both initiatives significantly changed the medium of instruction and expanded higher education infrastructure."
+          ],
+          "source_ref": "Ch 03 · p.5",
+          "quote": "\"His policy aimed at the 'creation of a new class of Indians who were Indian by body but British in intelligence, opinion and taste'.\""
+        },
+        {
+          "id": "q49_371",
+          "question": "Which factor primarily compelled Edmund Burke to label the tax payment from the East India Company as a 'Criminal Tax'?",
+          "options": [
+            "The government's failure to address corruption among officials who grew wealthy through misusing Diwani Rights.",
+            "The introduction of the Regulating Act in 1773 which centralized power over Bengal.",
+            "The creation of a new class of Zamindars who exploited farmers under land tax policies.",
+            "The establishment of modern schools for British children which excluded locals from education."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Focus on the cause-and-effect relationship between official corruption and Burke's specific criticism mentioned in the text.",
+          "explanation": "After Diwani Rights were implemented in 1765, greedy Company officials misused the provision and grew rich through corruption while the British Government remained silent. Edmund Burke criticized the tax payment received by the British Government as a \"Criminal Tax,\" prompting the implementation of the Regulating Act of 1773 to control Company affairs.",
+          "distractor_reasons": [
+            "",
+            "This option describes a consequence of the Act rather than the reason for its creation.",
+            "This refers to land tax impacts discussed separately, unrelated to Burke's specific criticism of Company taxes.",
+            "This concerns the education system reforms, which are distinct from the fiscal corruption issue addressed by Burke."
+          ],
+          "source_ref": "Ch 03 · p.7",
+          "quote": "He criticised the tax payment received by the British Government from the British East India Company as 'Criminal Tax'. He was forced to criticize in this manner, as the government remained silent to the fact of corruption among the Company officials."
+        },
+        {
+          "id": "q49_372",
+          "question": "Which of the following was NOT a change introduced by the Charter Act of 1833?",
+          "options": [
+            "The Governor General of Bengal was renamed to the Governor General of India.",
+            "The East India Company's license to trade in India was permanently cancelled.",
+            "Any discrimination based on religion, birth, or skin colour was barred.",
+            "The Central Government of Bengal gained final authority over war and peace."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall that the 1833 act extended the company's rights rather than removing them, unlike the 1858 act.",
+          "explanation": "a: Correct. The act renamed the title but kept the company's trading privileges intact.\nb: Incorrect. The license was cancelled in the Indian Government Act of 1858, not the Charter Act of 1833.\nc: Incorrect. The act explicitly barred discrimination based on religion, birth, and skin colour.\nd: Incorrect. The act gave the Central Government of Bengal final authority over war, peace, and diplomacy.",
+          "distractor_reasons": [
+            "",
+            "",
+            "The act explicitly barred discrimination based on religion, birth, and skin colour.",
+            "The act granted the Central Government of Bengal final authority over war and peace."
+          ],
+          "source_ref": "Ch 03 · p.9",
+          "quote": "The Governor General of Bengal was named as the Governor General of India"
+        }
+      ]
+    },
+    {
+      "id": "en-social-science-ch03-the-impact-of-the-british-rule-in-india-hard-50",
+      "title": "Ch03. The Impact of the British Rule in India · Hard (8 Qs)",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q50_373",
+          "question": "Why did the introduction of competitive examinations for Civil Services from 1853 fail to significantly benefit Indians?",
+          "options": [
+            "Because the British continued to suspect Indian efficiency and assigned them only lower-grade jobs despite their qualifications.",
+            "Because Lord Cornwallis believed that all natives of Hindustan were corrupt, leading to a lack of trust in their administrative abilities.",
+            "Because the appointments for Civil Services until 1853 were managed directly by the directors of the British East India Company without any competitive process.",
+            "Because the Regulating Act of 1773 had not yet enforced control over private traders, leaving the system vulnerable to corruption."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the specific reason given for the lack of benefit despite the exam system: a suspicion of efficiency and a resulting restriction in job types.",
+          "explanation": "Although competitive examinations replaced appointments by Company directors from 1853 onward, Indians did not benefit much because the British continued to suspect their efficiency. Lord Cornwallis argued that \"All the natives of Hindustan are corrupt,\" and as a result, Indians were only given lower-grade jobs.",
+          "distractor_reasons": [
+            "",
+            "While this statement is factually accurate based on Cornwallis's quote, it explains the underlying cause rather than the direct administrative consequence regarding job grades.",
+            "This describes the pre-1853 system but does not explain why the 1853 exam system itself failed to benefit Indians significantly.",
+            "This refers to the historical context of corruption control before 1773, which is unrelated to the specific failure of the post-1853 examination system."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "\"As a result, only lower grade jobs were given to Indians.\""
+        },
+        {
+          "id": "q50_374",
+          "question": "Which of the following accurately describes how the British judicial system balanced traditional laws with European supervision in district courts under Warren Hastings's 1772 plan?",
+          "options": [
+            "Civil courts dispensed justice according to Hindu scriptures and Shariyat while operating under European officers, whereas criminal courts functioned under Qajis under European supervision.",
+            "Both civil and criminal courts were established exclusively under the direct control of European officers without any traditional legal frameworks being utilized.",
+            "Criminal courts remained entirely independent of European influence, continuing to operate solely under the absolute authority of the Mughal Qajis.",
+            "Civil courts applied only British legal procedures while criminal courts used a hybrid system mixing ancient laws with minimal European oversight."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that civil courts followed traditional scriptures but had European administration, while criminal courts kept their traditional heads (Qajis) under European supervision.",
+          "explanation": "a: Correct. Source [1] states civil courts dispensed justice as per Hindu scriptures and Shariyat under European officers, while criminal courts were under Qajis functioning under European supervision.\nb: Incorrect. The source explicitly mentions the use of traditional laws (Hindu scriptures and Shariyat) in civil courts.\nc: Incorrect. Source [1] states that even though criminal courts were under Qajis, they functioned under the supervision of European officers.\nd: Incorrect. The source indicates British legal procedures were gradually introduced in criminal courts, not just minimal oversight, and civil courts did not apply only British procedures.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the source explicitly states that civil courts dispensed justice according to Hindu scriptures and Shariyat, not exclusively under European control.",
+            "Incorrect because the source clarifies that criminal courts functioned under the supervision of European officers despite being under Qajis.",
+            "Incorrect because the source notes that British legal procedures were gradually introduced in criminal courts, contradicting the claim of minimal oversight."
+          ],
+          "source_ref": "Ch 03 · p.2",
+          "quote": "In these civil courts Hindus were dispensed justice as per the Hindu scriptures and the Muslims as per the Shariyat. Slowly, the British legal procedures were introduced in the criminal courts."
+        },
+        {
+          "id": "q50_375",
+          "question": "Under which British land tax system did Alexander Reed first implement a policy that directly linked the tiller of the land to the government while imposing a fifty percent produce tax?",
+          "options": [
+            "The Permanent Zamindari System",
+            "The Ryotwari System",
+            "The Mahalwari System",
+            "The Revenue Collection System"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall the year 1792 and the region Baramahal mentioned in the text regarding Alexander Reed.",
+          "explanation": "a. Incorrect: The Permanent Zamindari system involved officials like R.M. Bird and James Thompson, not Alexander Reed, and was implemented earlier than the Ryotwari system.",
+          "distractor_reasons": [
+            "Incorrect because Alexander Reed is explicitly credited with implementing the first Ryotwari System in Baramahal in 1792.",
+            "",
+            "Incorrect because the Mahalwari system was implemented by R.M. Bird and James Thompson and focused on 'Mahals' rather than individual tillers.",
+            "Incorrect as this is not a specific named land tax system discussed in the provided excerpts regarding Alexander Reed."
+          ],
+          "source_ref": "Ch 03 · p.4",
+          "quote": "The Ryotwari System was first implemented in Baramahal region by Alexander Reed in 1792. ... The tiller of the land was recognized as the owner of the land. The owner had to pay fifty percent of produce as land tax to the British East India company government."
+        },
+        {
+          "id": "q50_376",
+          "question": "Which of the following statements accurately describes a consequence of the Permanent Zamindari System's implementation on Indian agriculture?",
+          "options": [
+            "Land became a commodity that could be mortgaged to raise loans.",
+            "Farmers were granted permanent ownership of their ancestral lands.",
+            "The British East India Company directly collected taxes from every individual farmer.",
+            "Agriculture shifted exclusively towards growing cash crops like cotton and jute for local use."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the six specific impacts listed in the text regarding land tax policies.",
+          "explanation": "a: This is correct as it matches the third point about land becoming a commodity. b: Incorrect because farmers often became landless rather than gaining permanent ownership. c: Incorrect because the system created exploitative Zamindars who collected taxes, not direct collection by the Company from farmers. d: Incorrect because the text states agriculture commercialized to grow raw materials needed by industries in England.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text states farmers gradually became landless rather than gaining permanent ownership.",
+            "Incorrect because the system created exploitative Zamindars who collected taxes, not direct collection by the Company from farmers.",
+            "Incorrect because the text states agriculture commercialized to grow raw materials needed by industries in England."
+          ],
+          "source_ref": "Ch 03 · p.5",
+          "quote": "Land became a commodity. Loans could be raised by mortgaging the lands."
+        },
+        {
+          "id": "q50_377",
+          "question": "Which of the following outcomes was directly attributed to British education?",
+          "options": [
+            "A unified generation capable of developing modernity, secularism, and rational attitudes alongside nationalistic ideals",
+            "B a complete abandonment of traditional languages in favor of English-only instruction across all regions",
+            "C an immediate cessation of local literature and a total lack of critical government scrutiny",
+            "D a new class of Indians who were exclusively British in both body and intelligence"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the specific list of positive cognitive and social shifts mentioned in the section titled 'The Impact of British Education in India'.",
+          "explanation": "a: Correct. The text explicitly lists modernity, secularism, democratic attitudes, rationality, and nationalistic ideals as results of British education.\n\nb: Incorrect. The text mentions an impetus for local literature and languages, not their abandonment.\n\nc: Incorrect. The text states that periodicals emerged to scrutinize government policies, enabling critical opinions.\n\nd: Incorrect. This phrase is a famous quote from Macaulay's report regarding the *goal* of education policy, but the question asks for outcomes fostered by the system itself in terms of Indian social reform and modernity.",
+          "distractor_reasons": [
+            "",
+            "The text states that British education facilitated local literature and languages, not their abandonment.",
+            "The text notes that periodicals emerged to scrutinize government policies, enabling critical opinions rather than a lack thereof.",
+            "This phrase is Macaulay's stated goal for the 'new class,' but the text describes the actual outcomes as Indians developing modernity and rationality while appreciating their tradition."
+          ],
+          "source_ref": "Ch 03 · p.6",
+          "quote": "Indians could develop modernity, secularism, democratic attitudes and rationality along with Nationalistic ideals."
+        },
+        {
+          "id": "q50_378",
+          "question": "Which of the following accurately describes a key mechanism used by Pitt's India Act of 1784 to centralize administration and restrict the East India Company?",
+          "options": [
+            "The creation of a six-commissioner Board of Control to supervise land tax, military, and civil matters alongside the Court of Directors.",
+            "The establishment of a Supreme Court in Calcutta with one Chief Justice and three ordinary judges to adjudicate Company affairs.",
+            "The abolition of all British parliamentary oversight, granting full political autonomy to the East India Company.",
+            "The authorization for the Governor General of Bengal to directly command military operations across all three presidencies without parliamentary oversight."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that while Pitt's Act mentioned the Supreme Court and the status of territories, its most distinct structural innovation involving a new body to oversee specific administrative areas was the Board of Control.",
+          "explanation": "a: Correct. The text explicitly states Pitt's India Act created the 'Board of Controllers' (six Commissioners) to control land taxes, military, and civil issues.\n b: Incorrect. The establishment of the Supreme Court in Calcutta with one Chief Justice and three judges was a feature of the Regulating Act of 1773, not Pitt's India Act.\n c: Incorrect. While the text mentions this declaration as part of Pitt's Act, it is a statement of status rather than an administrative mechanism or restriction on power like the Board of Control.\n d: Incorrect. The text specifies that Bombay and Madras needed prior approval for war/peace acts, but option d omits the crucial requirement for the Board of Directors' involvement and mischaracterizes the oversight as lacking parliamentary input.",
+          "distractor_reasons": [
+            "",
+            "This describes the Regulating Act of 1773, not Pitt's India Act of 1784.",
+            "Pitt's India Act of 1784 did the opposite: it placed Company territories under the ultimate rule and supervision of the British Government.",
+            "The text states Bombay and Madras needed approval from both the Governor General AND the Board of Directors for war/peace decisions."
+          ],
+          "source_ref": "Ch 03 · p.8",
+          "quote": "\"Another important aspect of this Act was the establishment of the 'Board of Controllers' consisting of six Commissioners... The Board had powers to direct and control the issues related to Land taxes, Military and Civil areas.\""
+        },
+        {
+          "id": "q50_379",
+          "question": "Which statement accurately describes the impact of the Charter Act of 1813 on India's religious and educational landscape?",
+          "options": [
+            "It officially permitted churches to enter India and mandated Christian missionaries to improve Indian knowledge.",
+            "It restricted trade to only the East India Company while banning foreign missionary activities.",
+            "It focused exclusively on military expansion and barred any form of religious instruction in India.",
+            "It limited English education to government schools and removed all private religious institutions."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific directive given to Christian missionaries regarding their role in enriching Indians' lives.",
+          "explanation": "a: Correct. The text explicitly states that churches were allowed to enter India and missionaries were directed to enrich knowledge and moral/spiritual life.\nb: Incorrect. The Act authorized all interested persons to trade, not just the Company, and did not ban missionaries.\nc: Incorrect. The Act facilitated education and missionary work rather than barring them or focusing only on military matters.\nd: Incorrect. The Act supported the expansion of English education, it did not limit it or remove private institutions.",
+          "distractor_reasons": [
+            "",
+            "The Act allowed all interested persons to trade and explicitly encouraged missionary activity.",
+            "The Act promoted religious and educational expansion rather than restricting them or focusing solely on military issues.",
+            "The Act supported the growth of English education, whereas this option claims it was limited."
+          ],
+          "source_ref": "Ch 03 · p.9",
+          "quote": "The Churches were allowed to enter India officially. The Christian Missionaries were directed to enrich the knowledge of Indians and also enhance the moral and spiritual life of Indians."
+        },
+        {
+          "id": "q50_380",
+          "question": "Which statement accurately describes the progressive changes in Indian governance introduced by the Acts of 1858, 1861, and 1909?",
+          "options": [
+            "The 1858 Act cancelled the Company's license, the 1861 Act introduced the Policy of Assertion with nominated Indians, and the 1909 Act expanded the central legislature to 60 members while allowing elections.",
+            "The 1858 Act established direct Crown rule, the 1861 Act increased provincial council sizes significantly, and the 1909 Act replaced the Viceroy with a Governor General.",
+            "The 1858 Act brought India under the East India Company, the 1861 Act allowed Indians to question the government on budget issues, and the 1909 Act cancelled the Secretary of State's authority.",
+            "The 1858 Act created a 15-member Council of India, the 1861 Act introduced emergency ordinances, and the 1909 Act divided the country into more provinces without elections."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall that the 1858 Act transferred power to the Queen, the 1861 Act focused on nominations under 'Policy of Assertion', and the 1909 Act is famous for increasing members to 60 and allowing elections.",
+          "explanation": "a: Correct. It accurately synthesizes the three key reforms: Crown rule (1858), Policy of Assertion/nominations (1861), and expansion to 60 members with elections (1909).\nb: Incorrect. The 1858 Act cancelled the Company's license, not established it; the 1861 Act focused on central council nominations, not primarily provincial size increases; and the 1909 Act did not replace the Viceroy.\nc: Incorrect. The 1858 Act transferred power from the Company to the Queen (cancelled its license); the 1861 Act introduced nominated members, not questioning rights (which came in 1892); and the 1909 Act expanded, not cancelled, the Secretary of State's role.\nd: Incorrect. The 1858 Act replaced the Governor General with a Viceroy; the 1909 Act introduced elections for legislative members, which contradicts the claim that it did not allow them.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the 1858 Act cancelled the Company's license rather than establishing rule under it, and the 1909 Act increased rather than replaced the Viceroy.",
+            "Incorrect because the 1858 Act transferred power to the Queen (cancelled the Company), the 1861 Act focused on nominations, and the 1909 Act expanded rather than cancelled the Secretary of State's authority.",
+            "Incorrect because the 1858 Act created a Viceroy not replaced one, and the 1909 Act introduced elections which contradicts the statement."
+          ],
+          "source_ref": "Ch 03 · p.10",
+          "quote": "India came under the direct rule of British government. The Queen of England, Victoria, announced that all round development of India would be ensured by the British government on November 01, 1858."
+        }
+      ]
+    },
+    {
       "id": "en-social-science-ch17-the-first-war-of-indian-independence-1857-easy-8",
       "title": "Ch17. 1857 Revolt · Easy (8 Qs)",
       "subject": "Social Science",
@@ -10795,6 +11362,294 @@
       "question": "What were the broader economic and political effects of the Subsidiary Alliance on Indian states, and what did the British offer in return?",
       "answer": "Through the Subsidiary Alliance, the British placed Indian states under their control, made army maintenance easy for themselves, and subjected the Indian states to severe economic exploitation. In return for the states' military, financial, and diplomatic concessions, the East India Company offered protection from internal or external aggression.",
       "source_ref": "Ch 02 · p.2"
+    },
+    {
+      "id": "n337",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who introduced the administration of civil services in India?",
+      "answer": "Lord Cornwallis introduced the administration of civil services in India.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n338",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In which year did Lord Wellesley open Fort William College in Calcutta, and for what purpose?",
+      "answer": "Lord Wellesley opened Fort William College in Calcutta in 1800 (listed as 1801 in some editions) to provide education for people aspiring to join the Civil Services.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n339",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What were the two types of courts established in each district under Warren Hastings's 1772 administrative plan?",
+      "answer": "The two types of courts were the Diwani Adalat (civil court) and the Nijamat Adalat (criminal court).",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n340",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who created the post of Superintendent of Police (SP) in India?",
+      "answer": "Lord Cornwallis created the post of Superintendent of Police (SP).",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n341",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What was the highest military rank an Indian could reach during British rule?",
+      "answer": "The highest post available to Indians in the military was Subedar, while most Indians served as Coolie Soldiers.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n342",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "When and where was the Permanent Zamindari System first implemented?",
+      "answer": "Lord Cornwallis implemented the Permanent Zamindari System in Bengal in 1793.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n343",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who first implemented the Ryotwari System, and in which region and year?",
+      "answer": "Alexander Reed first implemented the Ryotwari System in the Baramahal region in 1792.",
+      "source_ref": "Ch 03 · p.4"
+    },
+    {
+      "id": "n344",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who became the first Viceroy of India under the Indian Government Act of 1858?",
+      "answer": "Lord Canning became the first Viceroy of India.",
+      "source_ref": "Ch 03 · p.10"
+    },
+    {
+      "id": "n345",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did the British East India Company establish political consolidation over India's fractured kingdoms?",
+      "answer": "Observing that hundreds of ruling dynasties were competing with one another, the British implemented a \"Divide and Rule\" policy and used \"War\" and \"Negotiation\" methods to gradually dominate and subjugate Indian rulers.",
+      "source_ref": "Ch 03 · p.1"
+    },
+    {
+      "id": "n346",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What was \"Dual-Administration\" (or \"Dual-Government\") in Bengal, and how did it begin?",
+      "answer": "After the Battle of Buxar in 1764, Mughal Emperor Shah Alam handed over the 'Diwani Rights'—the authority to collect land taxes—to the British, which brought Dual-Administration (Dual-Government) into effect in the Bengal region.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n347",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How were districts and villages organized under Lord Cornwallis's police system?",
+      "answer": "In 1793, Cornwallis divided each district into many 'Stations', placing every station under a 'Kotwal' and every village under a 'Chowkidhar'. The Kotwal was made accountable for thefts, crimes, and other law violations at the village level.",
+      "source_ref": "Ch 03 · p.3"
+    },
+    {
+      "id": "n348",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did the Mahalwari System operate, and who implemented it?",
+      "answer": "Implemented by R.M. Bird and James Thompson in Uttar Pradesh, parts of Madhya Pradesh, Punjab, and Delhi, the Mahalwari System involved tax agreements between the Company and 'Mahals' (taluks), including both big and small zamindars.",
+      "source_ref": "Ch 03 · p.4"
+    },
+    {
+      "id": "n349",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What were the key terms for farmers under the Ryotwari System?",
+      "answer": "Under the Ryotwari System, the farmer (tiller) was directly linked to the British East India Company and recognized as the landowner. The owner had to pay fifty percent of the produce as land tax for a thirty-year tenure, after which the tax could be reviewed.",
+      "source_ref": "Ch 03 · p.4"
+    },
+    {
+      "id": "n350",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What was the aim of Macaulay's 1835 education report, and how did Wood's Commission (1854) expand higher education?",
+      "answer": "Macaulay's 1835 report aimed to create \"a new class of Indians who were Indian by body but British in intelligence, opinion and taste,\" leading to English-medium instruction after the 1830s. Later, following Charles Wood's Commission (1854), Governor General Lord Dalhousie established universities in Calcutta, Bombay, and Madras, universalizing education in India.",
+      "source_ref": "Ch 03 · p.5"
+    },
+    {
+      "id": "n351",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why did Edmund Burke criticize the tax payment from the East India Company as a \"Criminal Tax,\" and what act followed?",
+      "answer": "After Diwani Rights were implemented in 1765, greedy Company officials misused the provision and grew rich through corruption while the British Government remained silent. Edmund Burke criticized the tax payment received by the British Government as a \"Criminal Tax,\" prompting the implementation of the Regulating Act of 1773 to control Company affairs.",
+      "source_ref": "Ch 03 · p.7"
+    },
+    {
+      "id": "n352",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What major administrative and legal changes were introduced by the Charter Act of 1833?",
+      "answer": "The Charter Act of 1833 renamed the Governor General of Bengal as the Governor General of India, authorized him to direct and supervise all trade, and gave Bengal's central government final authority over war, peace, and diplomatic relations with princely states. It also barred discrimination based on religion, birth, and skin colour, mandated appointing a law professional to the executive committee, and opened trade in India to all British trade companies.",
+      "source_ref": "Ch 03 · p.9"
+    },
+    {
+      "id": "n353",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why did the introduction of competitive examinations for Civil Services from 1853 onward fail to benefit Indians significantly?",
+      "answer": "Although competitive examinations replaced appointments by Company directors from 1853 onward, Indians did not benefit much because the British continued to suspect their efficiency. Lord Cornwallis argued that \"All the natives of Hindustan are corrupt,\" and as a result, Indians were only given lower-grade jobs.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n354",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the British judicial system balance traditional laws with European supervision in district courts?",
+      "answer": "Under Warren Hastings's 1772 plan, civil courts (Diwani Adalat) dispensed justice to Hindus according to Hindu scriptures and to Muslims according to Shariyat, while operating under European officers. Criminal courts (Nijamat Adalat) remained under 'Qajis', but they functioned under the supervision of European officers, and British legal procedures were gradually introduced there.",
+      "source_ref": "Ch 03 · p.2"
+    },
+    {
+      "id": "n355",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why did Charles Metcalf remark that \"the Indian farmers were born in debt, lived in debt and died in debt due to the land tax policies of the British\"?",
+      "answer": "Across British land tax policies, heavy tax demands and rigid collection caused severe distress. Under the Ryotwari System, despite gaining land ownership, small farmers faced heavy taxes and punitive collection, forcing them to borrow from moneylenders when crops failed and sell their lands when they could not repay. Similarly, under the Permanent Zamindari and Mahalwari systems, excessive taxes and exploitation left farmers and agricultural labourers impoverished and insecure.",
+      "source_ref": "Ch 03 · p.5"
+    },
+    {
+      "id": "n356",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What were the six major impacts of the British Land Tax system on Indian society and agriculture?",
+      "answer": "(1) A new class of exploitative Zamindars was created; (2) exploited farmers gradually became landless; (3) land became a commodity that could be mortgaged to raise loans; (4) many Zamindars also had to mortgage their lands to pay land taxes; (5) agriculture became commercialized to grow raw materials needed by industries in England; and (6) moneylenders grew strong.",
+      "source_ref": "Ch 03 · p.5"
+    },
+    {
+      "id": "n357",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did British education unintentionally foster Indian nationalism and social reform?",
+      "answer": "British education exposed Indians to modernity, secularism, democratic attitudes, rationality, and the ideas of thinkers like J.S. Mill, Rousseau, and Montesquieu, alongside global freedom struggles. It also stimulated local literature and languages, united the educated class, and encouraged periodicals that scrutinized government policies—giving rise to nationalistic ideals, new social and religious reform movements, and an appreciation of India's rich tradition.",
+      "source_ref": "Ch 03 · p.6"
+    },
+    {
+      "id": "n358",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the Regulating Act of 1773 centralize administration, and how did Pitt's India Act of 1784 further restrict the East India Company?",
+      "answer": "The Regulating Act of 1773 placed the Bombay and Madras presidencies under the Bengal Presidency, made Bengal's Governor the Governor General of all three presidencies, barred Bombay and Madras from declaring war or making peace without prior approval (except in acute emergencies), and established a Supreme Court in Calcutta. Pitt's India Act of 1784 corrected inconsistencies in the 1773 Act by creating a six-commissioner Board of Control (supervising land tax, military, and civil issues alongside the Court of Directors), and declared Company-held territories an integral part of the British Empire under the ultimate rule of the English Government.",
+      "source_ref": "Ch 03 · p.8"
+    },
+    {
+      "id": "n359",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why is the Charter Act of 1813 considered a historic turning point for trade, religion, and education in India?",
+      "answer": "While extending the Company's license for 20 years, the Charter Act of 1813 authorized all interested persons to trade in India, launching a free trade era alongside a new era of license and permit. It also officially allowed Churches to enter India and directed Christian Missionaries to enrich Indians' knowledge and moral/spiritual life, which led to the expansion of Christianity and English education.",
+      "source_ref": "Ch 03 · p.9"
+    },
+    {
+      "id": "n360",
+      "subject": "Social Science",
+      "subject_slug": "social-science",
+      "chapter": "Ch03. The Impact of the British Rule in India",
+      "chapter_slug": "ch03-the-impact-of-the-british-rule-in-india",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How did the Government of India Act of 1858, the Indian Councils Act of 1861, and the Indian Councils Act of 1909 (Minto-Morley Reforms) progressively alter governance and Indian representation?",
+      "answer": "Following the 1857 Sepoy Mutiny, the 1858 Act cancelled the Company's license, brought India under direct Crown rule, replaced the Governor General with a Viceroy, and created the Secretary of State for India assisted by a 15-member Council of India. The 1861 Act introduced the 'Policy of Assertion' by nominating Indians as non-official members to the Viceroy's Council and authorizing the Viceroy to issue emergency ordinances. The 1909 Minto-Morley Reforms expanded the central legislature from 16 to 60 members, increased provincial council members, and introduced elections for legislative members for the first time, though the Act was used to divide and rule India.",
+      "source_ref": "Ch 03 · p.11"
     },
     {
       "id": "n1",
