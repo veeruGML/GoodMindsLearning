@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-02T08:32:23+00:00",
+  "generated_at": "2027-01-02T08:53:40+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 81,
-    "total_questions": 653,
+    "total_quizzes": 84,
+    "total_questions": 677,
     "blocked_questions": 0,
-    "total_notes": 655
+    "total_notes": 679
   },
   "quizzes": [
     {
@@ -641,6 +641,573 @@
           ],
           "source_ref": "Unit 01A · p.9",
           "quote": "“All right, molly-coddle and spoil him as much as you like. Only don’t blame me afterwards.”"
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-01b-poem-grandma-climbs-a-tree-easy-95",
+      "title": "Unit 01B · Poem: Grandma Climbs a Tree · Easy (8 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q95_776",
+          "question": "Which of the following details correctly identifies the author of 'Grandma Climbs a Tree' and his birthplace?",
+          "options": [
+            "Joyce Armor, born in London",
+            "Ruskin Bond, born in Kasauli",
+            "An anonymous poet, born in Delhi",
+            "Ruskin Bond, born in Calcutta"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Look for the section titled 'Know about the poet' to find the author's name and birth details.",
+          "explanation": "Ruskin Bond is the poet of \"Grandma Climbs a Tree\", and he was born in Kasauli in 1934.",
+          "distractor_reasons": [
+            "Joyce Armor is the speaker of the poem in Source 1, not the author of 'Grandma Climbs a Tree'.",
+            "",
+            "The poem is explicitly attributed to Ruskin Bond in Source 3, so it is not anonymous.",
+            "Ruskin Bond was born in Kasauli, not Calcutta, according to the biographical note."
+          ],
+          "source_ref": "Unit 01B · p.22",
+          "quote": "Ruskin Bond : Born in Kasauli in 1934"
+        },
+        {
+          "id": "q95_777",
+          "question": "Which statement about Ruskin Bond is true?",
+          "options": [
+            "He wrote his first novel at seventeen years old.",
+            "He was born in Calcutta and lives in India.",
+            "His first novel was The Guide, which won a film award.",
+            "He has written fewer than ten books for children."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the specific age mentioned when he wrote 'The Room on the Roof'.",
+          "explanation": "Ruskin Bond wrote his first novel, The Room on the Roof, when he was seventeen years old, and has written more than thirty books for children.",
+          "distractor_reasons": [
+            "",
+            "The text states he was born in Kasauli and now lives in Missouri, not Calcutta.",
+            "The Guide is a novel by R.K. Narayan, not Ruskin Bond.",
+            "The text explicitly states he has written more than thirty books for children."
+          ],
+          "source_ref": "Unit 01B · p.22",
+          "quote": "He wrote his first novel, 'The Room on the Roof', when he was seventeen"
+        },
+        {
+          "id": "q95_778",
+          "question": "Why does the speaker describe his grandmother as a genius in the opening lines of the poem?",
+          "options": [
+            "She had learned to climb from her loving brother at age six.",
+            "She could climb trees with incredible speed.",
+            "She preferred living in a tree house over a normal home.",
+            "She was sixty-two years old when she climbed her last tree."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Focus on the specific ability mentioned in the first few lines regarding her climbing skills.",
+          "explanation": "The speaker calls his grandmother a genius because she could climb trees—both spreading and high—very quickly (\"in a trice\").",
+          "distractor_reasons": [
+            "Learning from her brother happened in childhood and explains how she started, not why she is considered a genius.",
+            "",
+            "She wanted a tree house later, but this is not the reason for calling her a genius.",
+            "Her age at the time of the last climb is mentioned but does not explain the 'genius' title."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "\"My grandmother was a genius. You'd like to know why? Because she could climb trees.\""
+        },
+        {
+          "id": "q95_779",
+          "question": "At what age did Grandma first learn to climb trees?",
+          "options": [
+            "She learned to climb trees when she was ten years old.",
+            "She learned to climb trees when she was fourteen years old.",
+            "She learned to climb trees when she was twelve years old.",
+            "She learned to climb trees when she was six years old."
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "The text mentions her age specifically in the context of having learned from a loving brother.",
+          "explanation": "Grandma learned to climb trees when she was six years old from her loving brother.",
+          "distractor_reasons": [
+            "Incorrect; the poem states she learned at six, not ten.",
+            "Incorrect; the text does not suggest she learned at age fourteen.",
+            "Incorrect; there is no mention of her learning to climb at age twelve.",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "Having learned to climb from a loving brother when she was six"
+        },
+        {
+          "id": "q95_780",
+          "question": "What was Grandma's age when she last climbed a tree?",
+          "options": [
+            "She was sixty-two years old.",
+            "She was fifty-eight years old.",
+            "She was sixty-five years old.",
+            "She was seventy years old."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for the specific age mentioned in relation to her last tree climb.",
+          "explanation": "Grandma was sixty-two years old when she last climbed a tree.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; this age is not mentioned in the text regarding her tree climbing.",
+            "Incorrect; the text does not state she was sixty-five when she climbed.",
+            "Incorrect; the text does not state she was seventy when she climbed."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "When last she climbed a tree she was sixty-two."
+        },
+        {
+          "id": "q95_781",
+          "question": "Following Grandma's rescue from the tree, what specific advice did the doctor give regarding her immediate care?",
+          "options": [
+            "resting outdoors in the garden breeze",
+            "a trip to the hospital for further tests",
+            "immediate surgery to repair her bones",
+            "a quiet week in bed"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "The doctor checked her temperature and then gave a specific recommendation for her recovery.",
+          "explanation": "After taking her temperature, the doctor strongly recommended a quiet week in bed.",
+          "distractor_reasons": [
+            "The doctor explicitly advised staying in bed, not resting outdoors.",
+            "The text mentions the doctor recommended bed rest, not further hospital tests.",
+            "There is no mention of surgery in the excerpt; the focus was on rest.",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "'I strongly recommend a quiet week in bed'."
+        },
+        {
+          "id": "q95_782",
+          "question": "In the poem 'Grandma Climbs a Tree', what do the phrases 'in a trice' and 'undaunted' mean?",
+          "options": [
+            "very quickly and without hesitation",
+            "immediately and with fear",
+            "slowly and with full confidence",
+            "with great difficulty and after much thought"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the glossary definitions provided in the source material for these specific words.",
+          "explanation": "\"In a trice\" means very quickly, and \"undaunted\" means without hesitation.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because 'in a trice' means fast, not immediately in a general sense, and 'undaunted' means fearless, not fearful.",
+            "Incorrect because the phrases describe quick action and boldness, not slowness or confidence.",
+            "Incorrect because 'in a trice' implies speed, not difficulty, and 'undaunted' implies lack of fear, not hesitation."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "\"in a trice : very quickly\" \"undaunted : without hesitation\""
+        },
+        {
+          "id": "q95_783",
+          "question": "What did the narrator and his father build for Grandma after her rescue and recovery?",
+          "options": [
+            "A tree-house equipped with windows and a door",
+            "A comfortable bed inside the house",
+            "A new garden with flowers",
+            "A large car to take her out"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "The father promised to start work immediately after Grandma requested something specific.",
+          "explanation": "After Grandma asked for a house in a treetop, the narrator and his father built her a tree-house with windows and a door.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text mentions a tree-house, not a bed inside the house.",
+            "Incorrect because building a garden is not mentioned in the context of Grandma's recovery.",
+            "Incorrect because there is no mention of buying or building a car for her."
+          ],
+          "source_ref": "Unit 01B · p.20",
+          "quote": "Made her a tree - house with windows and a door."
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-01b-poem-grandma-climbs-a-tree-medium-96",
+      "title": "Unit 01B · Poem: Grandma Climbs a Tree · Medium (8 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q96_784",
+          "question": "When told to stop climbing trees and age gracefully, how did Grandma reply?",
+          "options": [
+            "She agreed to rest quietly in bed for a week.",
+            "She felt terrified and refused to climb any more trees.",
+            "She joked that she would grow disgracefully instead of gracefully.",
+            "She decided to move into a house located in a treetop."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall her witty retort when people advised her against climbing due to her age.",
+          "explanation": "When told she should stop climbing trees and grow old gracefully, Grandma laughed and replied, \"Well I’ll grow disgracefully, I can do it better.\"",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "She'd laugh and say, 'Well I'll grow disgracefully, I can do it better'."
+        },
+        {
+          "id": "q96_785",
+          "question": "In 'Grandma Climbs a Tree', what actually happened instead of the terrible fall everyone feared?",
+          "options": [
+            "She climbed a tree and could not come down.",
+            "She gave up climbing immediately and never went outdoors again.",
+            "She refused to climb any more trees after turning sixty-two.",
+            "She fell from a tree while the family was in town."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the twist at the end of the poem regarding her inability to descend.",
+          "explanation": "Everyone feared that Grandma would one day have a terrible fall, but instead, while the family was in town, she climbed a tree and could not come down.",
+          "distractor_reasons": [
+            "",
+            "This is incorrect because staying in bed was her temporary state after the incident, not the event that replaced the fear.",
+            "This is incorrect because the poem implies she continued climbing trees despite age, only stopping when stuck.",
+            "This is incorrect because the text states she climbed a tree and *could not* come down, rather than falling."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "The outcome was different-while we were in town She climbed a tree and couldn't come down."
+        },
+        {
+          "id": "q96_786",
+          "question": "How did Grandma describe her confinement to the bedroom compared to the summer breezes outside?",
+          "options": [
+            "A brief season in hell versus whispers of summer and dancing leaves",
+            "A long winter of loneliness versus the warmth of sunlight",
+            "A peaceful rest period versus the noise of wind and rain",
+            "A temporary prison versus the cold silence of night"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The text contrasts her feeling of being stuck inside with what she heard outside.",
+          "explanation": "For Grandma, being confined to her bedroom was like a brief season in hell, while every breeze outside whispered of summer and dancing leaves.",
+          "distractor_reasons": [
+            "",
+            "Incorrect; the text mentions 'summer and dancing leaves', not 'winter' or 'sunlight'.",
+            "Incorrect; the breeze whispered of summer, not noise, rain, or cold.",
+            "Incorrect; the confinement was described as hellish, not peaceful, and the outside was lively, not silent."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "\"For her, it was like a brief season in hell. Confined to her bedroom, while every breeze whispered of summer and dancing leaves.\""
+        },
+        {
+          "id": "q96_787",
+          "question": "In the poem 'Grandma Climbs a Tree', what is the correct meaning of the words 'chore', 'sherry', and 'upholding'?",
+          "options": [
+            "\"chore\" refers to a specific person, \"sherry\" is a red liquid, and \"upholding\" means keeping quiet.",
+            "\"chore\" means a difficult job, \"sherry\" is a type of fruit, and \"upholding\" means supporting physically.",
+            "\"chore\" implies a fun activity, \"sherry\" is a clear water, and \"upholding\" means hiding something.",
+            "\"chore\" means task, \"sherry\" means yellow or brown coloured wine, and \"upholding\" means making clear to the world."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Look for the specific definitions provided in the vocabulary section of the text.",
+          "explanation": "\"Outcome\" means what actually happened, \"chore\" means task, \"sherry\" means yellow or brown coloured wine, and \"upholding\" means making clear to the world.",
+          "distractor_reasons": [
+            "Incorrect because chore refers to a task, sherry is not red liquid, and upholding does not mean keeping quiet.",
+            "Incorrect because sherry is a wine and upholding means making clear, not supporting physically.",
+            "Incorrect because chore implies a task (not fun), sherry is a wine (not water), and upholding means making clear (not hiding).",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.20",
+          "quote": "\"chore : task, sherry : yellow or brown coloured wine, upholding : making clear to the world.\""
+        },
+        {
+          "id": "q96_788",
+          "question": "Which action best illustrates how the speaker's father fulfilled his duty toward Grandma?",
+          "options": [
+            "He suggested she move into a house on the ground floor instead.",
+            "He immediately agreed to build a tree-house for her that very night.",
+            "He advised her to rest and avoid climbing trees.",
+            "He refused her request because he feared she would fall."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Focus on the father's immediate reaction when Grandma asked for a tree-house.",
+          "explanation": "When Grandma asked for a house in a treetop, the speaker’s father immediately agreed, promised to start work that very night, and built it for her.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "My dad knew his duties. He said, That's all right- You'll have what you want, dear. I'll start work tonight."
+        },
+        {
+          "id": "q96_789",
+          "question": "What action does the narrator take daily to care for his grandmother after she moves into her tree-house?",
+          "options": [
+            "He tells her stories about people who fell from trees.",
+            "He brings her a tray of sherry and drinks it with her.",
+            "He climbs down from the house to fetch medicine for her.",
+            "He paints pictures on the wall inside her tree-room."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Look for the specific items the narrator brings up the tree-house and what they do together.",
+          "explanation": "Every day after Grandma moved into the tree-house, the narrator climbs up to her room with glasses and a tray and drinks sherry with her.",
+          "distractor_reasons": [
+            "The text mentions others feared she would fall, but there is no record of the narrator telling her stories about people falling.",
+            "",
+            "The text does not mention the narrator climbing down or fetching medicine.",
+            "Painting pictures was a past action by the 'kid', not the daily care routine described after she moved up."
+          ],
+          "source_ref": "Unit 01B · p.20",
+          "quote": "Now every day I climb to her room with glasses and tray. She sits there in state and drinks sherry with me."
+        },
+        {
+          "id": "q96_790",
+          "question": "Which of the following is NOT a rhyming word pair from 'Grandma Climbs a Tree'?",
+          "options": [
+            "why – sky",
+            "gift – lift",
+            "told – old",
+            "said – bed"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific five pairs listed in the instruction to write rhyming words.",
+          "explanation": "In 'Grandma Climbs a Tree', 'gift – lift', 'told – old', and 'said – bed' are real rhyming pairs, whereas 'why' rhymes with 'high' (not 'sky').",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.21",
+          "quote": "Write at least 5 pairs of the rhyming words. e.g. said - bed."
+        },
+        {
+          "id": "q96_791",
+          "question": "In Ruskin Bond's autobiography 'Scenes from a Writer's Life', how is his Calcutta granny characterized in relation to her evening habits?",
+          "options": [
+            "A strange person who sat alone playing Patience",
+            "A fearful elder who avoided card games",
+            "An energetic child who climbed trees daily",
+            "A disciplined student who studied in the passage"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "The text explicitly contrasts her solitary evening activity with other potential behaviors.",
+          "explanation": "He describes his Calcutta granny as a strange person who sat alone in the evenings playing Patience, a card game.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text states she played Patience (a card game), not avoided them.",
+            "Incorrect because the text describes climbing trees as a habit of 'grandma' in a different context, not the Calcutta granny's evening routine.",
+            "Incorrect because the passage mentions sleeping beside his granny, not studying or being disciplined."
+          ],
+          "source_ref": "Unit 01B · p.22",
+          "quote": "\"In his autobiography, 'Scenes from a Writer's Life', Bond talks about his Calcutta granny as a strange person who sat alone in the evenings playing Patience, a card game.\""
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-01b-poem-grandma-climbs-a-tree-hard-97",
+      "title": "Unit 01B · Poem: Grandma Climbs a Tree · Hard (8 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "q97_792",
+          "question": "In the line 'It was like a brief season in hell', which figure of speech is employed and what are the two specific elements being compared?",
+          "options": [
+            "A hyperbole exaggerating her confinement as the longest possible duration",
+            "A simile comparing Grandma's forced bed rest to a short period of suffering",
+            "An analogy contrasting her bedroom with an actual infernal region",
+            "A metaphor equating her quiet week directly to a season of hell"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall that 'like' or 'as' typically signals one specific figure of speech, and identify the subject (Grandma's week) and the object (hell season).",
+          "explanation": "It is a simile that compares Grandma's quiet week of forced bed rest in her bedroom to a brief season in hell.",
+          "distractor_reasons": [
+            "Incorrect because the phrase describes a short duration ('brief'), contradicting the exaggeration implied by hyperbole.",
+            "",
+            "Incorrect because 'like' indicates a simile, not an analogy.",
+            "Incorrect because the presence of 'like' explicitly makes it a simile, whereas metaphors do not use such comparison words."
+          ],
+          "source_ref": "Unit 01B · p.21",
+          "quote": "'It was like a brief season'. Name the figure of speech in the sentence. What are the two things compared? Explain."
+        },
+        {
+          "id": "q97_793",
+          "question": "In the lines 'every breeze / Whispered of summer and dancing leaves', which figure of speech gives human actions to nature?",
+          "options": [
+            "Personification",
+            "Simile",
+            "Hyperbole",
+            "Metaphor"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Look for a literary device where non-human objects are given human capabilities.",
+          "explanation": "The lines use personification by giving the breeze the human ability to whisper and the leaves the human action of dancing, creating vivid imagery of nature calling to Grandma.",
+          "distractor_reasons": [
+            "",
+            "A simile requires the use of 'like' or 'as', which is absent in the description of the breeze and leaves.",
+            "Hyperbole is an exaggeration for effect, but describing natural phenomena with gentle human verbs is not an exaggerated claim.",
+            "A metaphor implies direct identity without comparison words, whereas these elements are described as performing actions rather than being identical to them."
+          ],
+          "source_ref": "Unit 01B · p.21",
+          "quote": "\"Every breeze whispered of summer and dancing leaves.\""
+        },
+        {
+          "id": "q97_794",
+          "question": "How does Grandma's preference for trees over lifts reveal her character?",
+          "options": [
+            "She prioritizes the joy of nature and freedom despite aging.",
+            "She values modern comfort and safety above all else.",
+            "She believes climbing trees is only suitable for young children.",
+            "She fears heights and prefers to stay indoors with family."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Consider her reaction when told she should stop climbing because she is getting old.",
+          "explanation": "Saying she was \"happier in a tree than in a lift\" shows that Grandma prefers freedom, adventure, and closeness to nature over modern conveniences and confined spaces.",
+          "distractor_reasons": [
+            "",
+            "",
+            "She continued climbing well into her sixties, contradicting the idea that it is only for children.",
+            "Grandma actively sought to climb trees and did not fear heights."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "For being happier in a tree than in a lift"
+        },
+        {
+          "id": "q97_795",
+          "question": "Which of the following rewrites of the double-negative line 'For in all the garden there wasn't a tree / She hadn't been up' accurately preserves the original meaning without using negative words?",
+          "options": [
+            "Throughout the whole garden, she had ascended every tree.",
+            "In every tree in the garden, she had never climbed.",
+            "Across the entire garden, not a single tree remained for her to climb.",
+            "No matter how many trees stood in the garden, she had stayed below."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the double negative logic: if there is no tree and she has not been up, it implies she has climbed everything that exists.",
+          "explanation": "\"In all the garden, she had climbed every tree\" preserves the exact meaning of the double negative without using any negative word. The other options retain negative words (\"never\", \"not a single\") or change the meaning.",
+          "distractor_reasons": [
+            "",
+            "Uses 'never' which is a negative form, violating the constraint.",
+            "Retains the negative phrase 'not', failing to eliminate negation.",
+            "Contradicts the implication that she climbed because there were no trees."
+          ],
+          "source_ref": "Unit 01B · p.21",
+          "quote": "There was not a tree, she hadn't been up"
+        },
+        {
+          "id": "q97_796",
+          "question": "In the poem 'Grandma Climbs a Tree', which specific lines depict the narrator serving sherry to his grandmother who is seated in her tree-house?",
+          "options": [
+            "Lines 32–36 describing the tree-house with windows and a door",
+            "Lines 28–31 where the doctor advises against climbing trees",
+            "Lines 37–40 comparing the tree to a lift for happiness",
+            "Lines 41–45 discussing the father's knowledge of his duties"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the sequence where the narrator climbs up, presents glasses and a tray, and describes Grandma's actions.",
+          "explanation": "Lines 32–36 describe the tree-house with windows and a door where Grandma moved up, sits in state, drinks sherry with the narrator, and upholds her right to reside in a tree.",
+          "distractor_reasons": [
+            "",
+            "Lines 28–31 contain the doctor's advice, not the scene of serving sherry.",
+            "The comparison to a lift appears later in the poem regarding happiness levels.",
+            "The father's duties are mentioned separately from the specific act of serving sherry."
+          ],
+          "source_ref": "Unit 01B · p.20",
+          "quote": "She sits there in state and drinks sherry with me."
+        },
+        {
+          "id": "q97_797",
+          "question": "Which line marks the clearest turning point, shifting from Grandma's tree-climbing past to her rescue, confinement, and demand for a tree-house?",
+          "options": [
+            "After the rescue,",
+            "She'd be up their branches in a trice,",
+            "For being happier in a tree than in a lift;",
+            "When last she climbed a tree she was sixty-two."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Look for the line that immediately precedes her declaration of wanting a tree-house after being told to rest.",
+          "explanation": "Line 19 (\"After the rescue,\") marks the turning point, shifting the poem from Grandma’s past tree-climbing habits to her confinement in bed and eventual demand for a tree-house.",
+          "distractor_reasons": [
+            "",
+            "This explains her endurance but implies passivity rather than the active shift to demanding a tree-house.",
+            "This metaphor describes the feeling of confinement but does not indicate a change in action or demand.",
+            "This describes the narrator's relief at Grandma's condition, not her internal decision-making process."
+          ],
+          "source_ref": "Unit 01B · p.19",
+          "quote": "\"After the rescue,\"\nThe doctor took Granny's temperature and said,\n'I strongly recommend a quiet week in bed'."
+        },
+        {
+          "id": "q97_798",
+          "question": "Which of the following best describes Ruskin Bond's portrayal of his grandmother in 'Grandma Climbs a Tree'?",
+          "options": [
+            "She is depicted as a timid character who can only remain calm while sitting alone in the evening.",
+            "She embodies a unique individual who embraces unconventional passions without letting age define her freedom.",
+            "She represents an elderly person who has lost her youthful spirit and is afraid to climb trees.",
+            "She serves as a cautionary tale showing that old people should avoid activities that might cause injury."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the poem's title and the narrator's description of her actions rather than traditional expectations of aging.",
+          "explanation": "Ruskin Bond celebrates the joy of embracing unconventional passions at any age, showing that growing old does not require giving up one's youthful spirit or personal freedom.",
+          "distractor_reasons": [
+            "While she sits alone playing cards, the central theme is her active climbing, not timidity.",
+            "",
+            "The text explicitly states she climbs trees, contradicting the idea that she is afraid or has lost her spirit.",
+            "The poem highlights her courage and activity, not a cautionary tale against injury."
+          ],
+          "source_ref": "Unit 01B · p.22",
+          "quote": "\"Grandma Climbs a Tree\" shows Bond's great ability to enjoy unusual events and actions."
+        },
+        {
+          "id": "q97_799",
+          "question": "How do both the narrator and his father demonstrate consideration for Grandma's unconventional wishes?",
+          "options": [
+            "They forbade her from ever leaving the bedroom again.",
+            "The father built a tree-house and the narrator helped build it and brings her sherry daily.",
+            "They sent her away to live in a flat with a lift in town.",
+            "They cut down every tree in the garden so she would stay safe."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about what they built and what the narrator does every day.",
+          "explanation": "Instead of forcing Grandma to stay indoors, the father builds her a tree-house with windows and a door, and the narrator helps build it and climbs up every day with glasses and a tray to drink sherry with her.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01B · p.20",
+          "quote": "With my expert assistance, he soon finished the chore: Made her a tree - house with windows and a door."
         }
       ]
     },
@@ -15755,6 +16322,294 @@
       "question": "What central conflict about courage and upbringing does R.K. Narayan highlight through Swami and his father?",
       "answer": "The story contrasts Father's belief that courage is built through discipline and facing fears alone with Mother and Granny's protective pampering, while humorously showing how unexpected circumstances can turn a frightened boy into an accidental hero.",
       "source_ref": "Unit 01A · p.2"
+    },
+    {
+      "id": "n704",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who is the poet of \"Grandma Climbs a Tree\", and where and when was he born?",
+      "answer": "Ruskin Bond is the poet of \"Grandma Climbs a Tree\", and he was born in Kasauli in 1934.",
+      "source_ref": "Unit 01B · p.22"
+    },
+    {
+      "id": "n705",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What was Ruskin Bond's first novel, and at what age did he write it?",
+      "answer": "His first novel was The Room on the Roof, which he wrote when he was seventeen.",
+      "source_ref": "Unit 01B · p.22"
+    },
+    {
+      "id": "n706",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Why does the speaker call his grandmother a \"genius\" in the opening lines of the poem?",
+      "answer": "The speaker calls his grandmother a genius because she could climb trees—both spreading and high—very quickly.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n707",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "At what age did Grandma learn to climb trees, and who taught her?",
+      "answer": "Grandma learned to climb trees when she was six years old from her loving brother.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n708",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How old was Grandma when she last climbed a tree?",
+      "answer": "Grandma was sixty-two years old when she last climbed a tree.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n709",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What did the doctor recommend after Grandma was rescued from the tree?",
+      "answer": "After taking her temperature, the doctor strongly recommended a quiet week in bed.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n710",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"Grandma Climbs a Tree\", what do the phrases \"in a trice\" and \"undaunted\" mean?",
+      "answer": "\"In a trice\" means very quickly, and \"undaunted\" means without hesitation.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n711",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What did the narrator's father and the narrator build for Grandma after she recovered?",
+      "answer": "They built her a tree-house with windows and a door.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n712",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Grandma respond when people told her she should stop climbing trees and grow old gracefully?",
+      "answer": "She would laugh and say, \"Well I'll grow disgracefully, I can do it better.\"",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n713",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What did everyone fear would happen to Grandma, and what actually happened instead?",
+      "answer": "Everyone feared that she would one day have a terrible fall, but instead, while the family was in town, she climbed a tree and could not come down.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n714",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Grandma feel about spending a week in bed, and what did the breeze outside remind her of?",
+      "answer": "For Grandma, being confined to her bedroom was like a brief season in hell, while every breeze outside whispered of summer and dancing leaves.",
+      "source_ref": "Unit 01B · p.19"
+    },
+    {
+      "id": "n715",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In \"Grandma Climbs a Tree\", what do the words \"outcome\", \"chore\", \"sherry\", and \"upholding\" mean?",
+      "answer": "\"Outcome\" means what actually happened, \"chore\" means task, \"sherry\" means yellow or brown coloured wine, and \"upholding\" means making clear to the world.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n716",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How does the speaker's father show that he \"knew his duties\" toward Grandma?",
+      "answer": "When Grandma asked for a house in a treetop, he immediately agreed, promised to start work that very night, and built it for her.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n717",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How does the narrator continue to care for Grandma after she moves into the tree-house?",
+      "answer": "Every day, the narrator climbs up to Grandma's tree-house room with glasses and a tray and drinks sherry with her.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n718",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What is the rhyme scheme of \"Grandma Climbs a Tree\", and what are five rhyming word pairs from the poem?",
+      "answer": "The poem is written in rhyming couplets (aabbcc...), with rhyming pairs such as why – high, gift – lift, told – old, said – bed, and chore – door.",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n719",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In Ruskin Bond's autobiography Scenes from a Writer's Life, how does he describe his Calcutta granny?",
+      "answer": "He describes his Calcutta granny as a strange person who sat alone in the evenings playing Patience, a card game.",
+      "source_ref": "Unit 01B · p.22"
+    },
+    {
+      "id": "n720",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What figure of speech is used in \"it was like a brief season in hell\", and what two things are being compared?",
+      "answer": "It is a simile that compares Grandma's quiet week of forced bed rest in her bedroom to a brief season in hell.",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n721",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Identify the figure of speech and imagery in the lines \"every breeze / Whispered of summer and dancing leaves.\"",
+      "answer": "The lines use personification by giving the breeze the human ability to whisper and the leaves the human action of dancing, creating vivid sensory imagery of nature calling to Grandma.",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n722",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What does the line \"For being happier in a tree than in a lift\" suggest about Grandma's character?",
+      "answer": "It suggests that Grandma prefers the freedom, adventure, and closeness to nature found in climbing trees over modern conveniences and confined spaces.",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n723",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How can the double-negative line \"For in all the garden there wasn't a tree / She hadn't been up\" be rewritten without using \"not\" while keeping the same meaning?",
+      "answer": "It can be rewritten as, \"In all the garden, she had climbed every tree.\"",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n724",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Which lines in the poem describe the tree-house where Grandma lives happily in state?",
+      "answer": "Lines 32–36 describe the tree-house with windows and a door where Grandma moved up, sits in state, drinks sherry with the narrator, and upholds her right to reside in a tree.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n725",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How do both the narrator and his father demonstrate consideration for Grandma's unconventional wishes?",
+      "answer": "Instead of forcing her to stay indoors, the father builds her a treetop house with windows and a door, and the narrator helps build it and climbs up daily with glasses and a tray to keep her company.",
+      "source_ref": "Unit 01B · p.20"
+    },
+    {
+      "id": "n726",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "If the poem were divided into two parts, which line marks the clearest turning point, and why?",
+      "answer": "Line 19 (\"After the rescue,\") marks the turning point, shifting from Grandma's tree-climbing past to her confinement and bold demand for a tree-house (with line 25, \"But she had held her peace till she felt stronger,\" marking her active decision).",
+      "source_ref": "Unit 01B · p.21"
+    },
+    {
+      "id": "n727",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01B · Poem: Grandma Climbs a Tree",
+      "chapter_slug": "unit-01b-poem-grandma-climbs-a-tree",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What central theme about aging and individuality does Ruskin Bond convey through Grandma's character?",
+      "answer": "Ruskin Bond celebrates the joy of embracing unconventional passions at any age, showing that growing old does not require giving up one's youthful spirit or personal freedom.",
+      "source_ref": "Unit 01B · p.22"
     },
     {
       "id": "n409",
