@@ -2,15 +2,648 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-02T07:41:34+00:00",
+  "generated_at": "2027-01-02T08:32:23+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 78,
-    "total_questions": 626,
+    "total_quizzes": 81,
+    "total_questions": 653,
     "blocked_questions": 0,
-    "total_notes": 628
+    "total_notes": 655
   },
   "quizzes": [
+    {
+      "id": "en-english-unit-01a-prose-a-hero-easy-92",
+      "title": "Unit 01A · Prose: A Hero · Easy (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q92_749",
+          "question": "Which author is celebrated for creating works set in the fictional South Indian town of Malgudi?",
+          "options": [
+            "R.K. Narayan",
+            "Ruskin Bond",
+            "Joyce Armor",
+            "Sri K. Raja Rao"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Think about the writer who wrote 'A Hero' and is famous for his simple style.",
+          "explanation": "R.K. Narayan is best known for his works set in the fictional South Indian town of Malgudi, including \"A Hero\".",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.17",
+          "quote": "He is best known for his works set in the fictional South Indian town of Malgudi."
+        },
+        {
+          "id": "q92_750",
+          "question": "Which novel by R.K. Narayan was adapted for film and won the Sahitya Academy Award?",
+          "options": [
+            "Swami and his Friends",
+            "The Bachelor of Arts",
+            "The English Teacher",
+            "The Guide"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Think about the novel set in Malgudi that was turned into a movie.",
+          "explanation": "The Guide was adapted for film and won the Sahitya Academy Award.",
+          "distractor_reasons": [
+            "While popular, this book was not the one adapted into a film winning the award.",
+            "This is another work by Narayan but it did not win the Sahitya Academy Award.",
+            "This title is a work by Narayan but it did not achieve the stated accolades.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.17",
+          "quote": "His novel, The Guide was adapted for film and it won the Sahitya Academy Award."
+        },
+        {
+          "id": "q92_751",
+          "question": "What was Swami's usual sleeping arrangement before his father ordered him to sleep alone?",
+          "options": [
+            "He slept on the floor near the kitchen door.",
+            "He slept in the study room with his father.",
+            "He slept in his bedroom with his mother.",
+            "He slept beside his granny in the passage."
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "The text mentions a specific location where Swami felt safe and sleepy before the conflict began.",
+          "explanation": "Swami was in the second form (seventh standard during British times), and he usually slept beside his granny in the passage.",
+          "distractor_reasons": [
+            "There is no mention of a kitchen door or sleeping on the floor near it.",
+            "Swami never slept in the study room; that is where his father eventually made him sleep alone.",
+            "Swami did not sleep with his mother; his father criticized him for sleeping like a baby beside his granny.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.3",
+          "quote": "He had always slept beside his granny in the passage"
+        },
+        {
+          "id": "q92_752",
+          "question": "What was the specific subject of the newspaper report that Swami's father read aloud?",
+          "options": [
+            "The bravery of a village lad who fought a tiger and waited in a tree until it was killed.",
+            "An account of a strong grown-up man who defeated a tiger with great courage.",
+            "A story about how a child became a hero overnight through his own actions.",
+            "A warning about the dangers of sleeping alone on a jungle path at night."
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Focus on the details mentioned in the father's dialogue regarding the village lad and the tiger.",
+          "explanation": "The newspaper report described the bravery of a village lad who fought a tiger on a jungle path and stayed up a tree for half a day until people came and killed it.",
+          "distractor_reasons": [
+            "",
+            "The report focused on a 'village lad', not necessarily a strong grown-up man, and included the detail of waiting in a tree.",
+            "This describes the story's theme rather than the specific content of the newspaper report mentioned.",
+            "No mention is made of warnings about sleeping alone on a jungle path in the provided text."
+          ],
+          "source_ref": "Unit 01A · p.2",
+          "quote": "\"News has been received about the bravery of a village lad who, while returning home by the jungle path, came face to face with a tiger……\""
+        },
+        {
+          "id": "q92_753",
+          "question": "In which specific room did Swami's father challenge him to sleep alone?",
+          "options": [
+            "His office room",
+            "A room in the house on fire",
+            "The bedroom where his mother rocked the cradle",
+            "The passage where he usually slept with his granny"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Think about the location mentioned when Swami's father first issued the command.",
+          "explanation": "Swami's father challenged him to sleep alone in his office room.",
+          "distractor_reasons": [
+            "",
+            "Swami feared dying if he didn't sleep, not because of a house on fire.",
+            "His mother rocked the cradle nearby, but the challenge was directed toward his office room.",
+            "Swami usually slept in the passage with his granny, not where he was challenged to sleep alone."
+          ],
+          "source_ref": "Unit 01A · p.3",
+          "quote": "“You must sleep alone hereafter.” … Father said, “In my office room.”"
+        },
+        {
+          "id": "q92_754",
+          "question": "In the story 'A Hero', which word correctly matches the meaning of 'tenacity'?",
+          "options": [
+            "determination",
+            "suggestion",
+            "ghost",
+            "interrupted"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Look for a definition provided in the text that links tenacity to a character trait.",
+          "explanation": "\"Tenacity\" means determination (and \"apparition\" means ghost).",
+          "distractor_reasons": [
+            "",
+            "This is the meaning of 'proposition'.",
+            "This is the meaning of 'apparition', not 'tenacity'.",
+            "This is the meaning of 'cut in'."
+          ],
+          "source_ref": "Unit 01A · p.3",
+          "quote": "\"tenacity : determination\""
+        },
+        {
+          "id": "q92_755",
+          "question": "Which pair of words correctly completes the sentences: 'We had ___ many apples to carry' and 'I ___ a horse at the Marina Beach'?",
+          "options": [
+            "two, road",
+            "two, rode",
+            "too, rode",
+            "too, road"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Think about the meaning of 'many' and the action performed on a horse.",
+          "explanation": "\"Too\" completes the first sentence, and \"rode\" completes the second sentence.",
+          "distractor_reasons": [
+            "Incorrect because 'two' does not modify 'many' in this context.",
+            "Incorrect because 'two' is a number, while 'too' means excessively.",
+            "",
+            "Incorrect because 'road' is a place, not an action verb."
+          ],
+          "source_ref": "Unit 01A · p.10",
+          "quote": "Homophones are words that sound the same but have different meanings and different spellings. Fill in the blanks with appropriate words."
+        },
+        {
+          "id": "q92_756",
+          "question": "After being praised as a hero for catching a burglar, what did Swami actually intend to do in his future career?",
+          "options": [
+            "Work as a house-breaker",
+            "Join the police force",
+            "Become an engine driver or railway guard",
+            "Serve in the army"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Swami politely agreed to join the police but had a different career plan in mind.",
+          "explanation": "Swami had made up his mind to become an engine driver, a railway guard, or a bus conductor.",
+          "distractor_reasons": [
+            "There is no mention of him wanting to be a house-breaker in the text.",
+            "He only said this for politeness and did not truly want it.",
+            "",
+            "The army was never mentioned as a career goal for Swami."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "\"though he had quite made up his mind to be an engine driver, a railway guard, or a bus conductor later in life.\""
+        },
+        {
+          "id": "q92_757",
+          "question": "What exact words did the burglar cry out when he was bitten by Swami in the dark office room?",
+          "options": [
+            "\"Swami, please save me from this pain!\"",
+            "\"Help! The police are coming!\"",
+            "\"Aiyo! Something has bitten me\"",
+            "\"Oh no! My ankle is broken!\""
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Listen for the specific agonized cry mentioned in the text immediately after Swami bites the burglar.",
+          "explanation": "The burglar cried out, \"Aiyo! Something has bitten me.\"",
+          "distractor_reasons": [
+            "He did not name Swami directly in his first outburst.",
+            "The burglar did not call for police help; he was surprised by the bite.",
+            "",
+            "He did not mention his ankle specifically in that initial cry."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "\"Aiyo! Something has bitten me,\" went forth an agonized, thundering cry"
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-01a-prose-a-hero-medium-93",
+      "title": "Unit 01A · Prose: A Hero · Medium (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q93_758",
+          "question": "How did Swami's father respond to the idea that only a strong, grown-up person could fight a tiger?",
+          "options": [
+            "He agreed firmly that physical strength and maturity are essential requirements for fighting a tiger.",
+            "He laughed heartily and suggested Swami should have practiced more with his friends before facing such dangers.",
+            "He remained silent and told Swami to read the newspaper again to understand the story better.",
+            "He sneered and claimed courage is everything while strength and age are not important."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Focus on the father's specific words about courage versus strength and his reaction tone.",
+          "explanation": "Father sneered and said that courage is everything while strength and age are not important, noting that a man with the strength of an elephant can be a coward whereas someone with the strength of a straw can do anything if he has courage.",
+          "distractor_reasons": [
+            "Incorrect because the text explicitly states the father disagreed with this view.",
+            "Incorrect as there is no mention of the father laughing or suggesting practice with friends.",
+            "Incorrect since the father did not remain silent but actively engaged Swami in a challenge.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.2",
+          "quote": "Courage is everything, strength and age are not important"
+        },
+        {
+          "id": "q93_759",
+          "question": "Which of the following was NOT one of Swami's excuses or requests to avoid sleeping in his father's office room?",
+          "options": [
+            "He requested permission to sleep alone starting from the first of next month.",
+            "He insisted on sleeping in his granny's passage because he felt safer there.",
+            "He asked for a burning lamp and an open door.",
+            "He claimed the office room was dusty and might hide scorpions."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Swami tried to negotiate or find reasons for staying awake, but he never explicitly asked to move back to his granny's room.",
+          "explanation": "Swami asked to sleep alone from the first of next month, claimed the office room was dusty with possible scorpions behind the law books, and requested a burning lamp and an open door. He did not insist on sleeping in the passage as an excuse — he simply tried to return there naturally.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.4",
+          "quote": "\"There might be scorpions behind your law books,\" said Swami."
+        },
+        {
+          "id": "q93_760",
+          "question": "Which condition did Swami's father set for agreeing to leave the office room door open?",
+          "options": [
+            "Swami must promise to tell the headmaster about any noise he hears.",
+            "Swami must promise to sleep in the office room until morning.",
+            "Swami must promise never to roll up his bed or return to his granny's side at night.",
+            "Swami must promise to stay awake and guard the door all night."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall the specific threat Swami's father made regarding his school reputation if Swami disobeyed.",
+          "explanation": "Father agreed to leave the office room door open only on condition that Swami promised not to roll up his bed and go back to his granny’s side at night.",
+          "distractor_reasons": [
+            "Incorrect because guarding the door was never part of the agreement.",
+            "Incorrect because the father did not require Swami to sleep in the office room.",
+            "",
+            "Incorrect because reporting noises was not a condition for leaving the door open."
+          ],
+          "source_ref": "Unit 01A · p.4",
+          "quote": "“All right, but promise you won’t roll up your bed and go to your granny’s side at night. If you do it, I’ll make you the laughing stock of your school.”"
+        },
+        {
+          "id": "q93_761",
+          "question": "When Father took Swami to the office room, how did Granny and Mother respond?",
+          "options": [
+            "Both Granny and Mother agreed that Swami should stay in the office room for safety.",
+            "Mother scolded Granny for talking loudly, and Father ignored both of them completely.",
+            "Granny demanded Father leave immediately, and Mother offered to take over his duties.",
+            "Granny pleaded with Father not to disturb Swami while Mother suggested he sleep in the hall."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall the specific words used by Granny (pleaded) and the suggestion made by Mother regarding Swami's sleeping location.",
+          "explanation": "Granny pleaded with Father asking why he was disturbing Swami, and Mother suggested that Swami could sleep in the hall instead of the office room.",
+          "distractor_reasons": [
+            "Incorrect because neither mother nor granny agreed to keep Swami in the office room; they opposed it.",
+            "Incorrect because Mother did not scold Granny, and Father did not ignore them but rather heard their concerns.",
+            "Incorrect because Granny asked why he was disturbing Swami, she did not demand an immediate departure.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.4",
+          "quote": "Granny pleaded, “Why do you disturb him?”"
+        },
+        {
+          "id": "q93_762",
+          "question": "As the silence deepened in the office room, which combination of noises did Swami hear that made him feel cut off from humanity?",
+          "options": [
+            "Screams from the street, crashing glass, distant thunder, and howling winds",
+            "The sound of a ticking clock, heavy rain against the window, roaring fire, and buzzing bees",
+            "The ticking of a clock, rustling trees, snoring sounds, and humming night insects",
+            "Whispers from the corner, footsteps on the floor, creaking hinges, and chirping sparrows"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Focus on the specific list of sounds mentioned in the text that occurred through the stillness.",
+          "explanation": "He heard the ticking of the clock, the rustle of trees, snoring sounds, and vague night insects humming, and he moved under the bench because it seemed safer, more compact, and reassuring.",
+          "distractor_reasons": [
+            "Incorrect because the text mentions rustling trees and snoring, not crashing glass or thunder.",
+            "Incorrect because the text specifies humming night insects, not roaring fire or buzzing bees.",
+            "",
+            "Incorrect because the text lists ticking clocks and snoring, not whispers or chirping sparrows."
+          ],
+          "source_ref": "Unit 01A · p.6",
+          "quote": "Through the stillness all kinds of noises reached his ears-the ticking of the clock, rustle of trees, snoring sounds, and some vague night insects humming."
+        },
+        {
+          "id": "q93_763",
+          "question": "Which of the following definitions best matches the term 'notorious' as used in the story 'A Hero'?",
+          "options": [
+            "To be evil-minded or infamous",
+            "To treat someone very kindly and protect them too much",
+            "To be a good friend to someone",
+            "To be helpful and innocent like Swami"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific definition provided in the text for 'notorious' regarding a person's character.",
+          "explanation": "\"Molly-coddle\" means to treat someone very kindly and protect them too much from anything unpleasant, \"chum\" means a good friend (informal, especially among children), and \"notorious\" means evil-minded.",
+          "distractor_reasons": [
+            "",
+            "This defines 'molly-coddle', which refers to excessive kindness and protection.",
+            "This defines 'chum', which means a good friend, not 'notorious'.",
+            "This describes Swami's innocent character, not the definition of 'notorious'."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "notorious : evil-minded."
+        },
+        {
+          "id": "q93_764",
+          "question": "Which set of words correctly completes the sentences 'Did you have a _____ for lunch?' and 'This is a _____ told by a _____.'?",
+          "options": [
+            "pair, storey, night",
+            "pear, storey, night",
+            "pair, story, knight",
+            "pear, story, knight"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Think about the shape of a fruit and the spelling of a building floor.",
+          "explanation": "\"Pear\" completes the first sentence, while \"story\" and \"knight\" complete the second sentence.",
+          "distractor_reasons": [
+            "Incorrect because 'pair' is for two items, not food, and 'storey' refers to floors, not tales.",
+            "Incorrect because 'storey' means a floor level, while the context requires a tale or story.",
+            "Incorrect because 'pair' does not fit the lunch context, and 'night' is not a person who tells stories.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.10",
+          "quote": "Did you have a ____________ for lunch? (pear/pair)"
+        },
+        {
+          "id": "q93_765",
+          "question": "Which of the following correctly rewrites the sentence 'Is it alright if I sit here?' starting with 'Could' and identifies its language function?",
+          "options": [
+            "Rephrased as 'Would I sit here?', the function is requesting permission.",
+            "Rephrased as 'May I sit here?', the function is seeking permission.",
+            "Rephrased as 'Can I sit here?', the function is making a request.",
+            "Rephrased as 'Could I sit here?', the function is seeking permission."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall the specific example provided in the grammar section where the sentence is changed using 'could'.",
+          "explanation": "\"Is it alright if I sit here?\" rewritten beginning with \"Could\" becomes \"Could I sit here?\", and its language function is seeking permission.",
+          "distractor_reasons": [
+            "The source specifies using 'could', not 'would', for this particular rewrite example.",
+            "While 'may' is grammatically correct, the source specifically instructs to begin with 'could'.",
+            "The source uses 'could', not 'can', and the function is seeking permission, not just making a request.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.15",
+          "quote": "\"Sentence rewritten: Could I sit here? Function - Seeking permission.\""
+        },
+        {
+          "id": "q93_766",
+          "question": "What actions did Swami's classmates, teacher, and headmaster take the day after he caught the burglar?",
+          "options": [
+            "They ignored him because he was too young to help police work.",
+            "They scolded him for causing trouble in the house.",
+            "They looked at him with respect, patted his back, and called him a true scout.",
+            "They asked him to join the police force immediately."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall the specific words used by the headmaster and the actions of the teacher described in the text.",
+          "explanation": "The next day Swami’s classmates looked at him with respect, his teacher patted his back, and his headmaster called him a true scout.",
+          "distractor_reasons": [
+            "No mention is made of ignoring Swami or his age preventing praise.",
+            "The text describes congratulations and respect, not scolding.",
+            "",
+            "The inspector suggested joining the police, but the classmates and teacher focused on praising him."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "\"Congratulations were showered on Swami next day. His classmates looked at him with respect, and his teacher patted his back. The headmaster said that he was a true scout.\""
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-01a-prose-a-hero-hard-94",
+      "title": "Unit 01A · Prose: A Hero · Hard (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q94_767",
+          "question": "Which of the following is NOT one of the devil or ghost stories Swami recalled in the dark office room?",
+          "options": [
+            "Mani seeing a devil in the banyan tree",
+            "Swami's grandmother climbing a tree",
+            "A fourth-class friend supposedly carried off by a ghost to Siam or Nepal",
+            "Munisami's father spitting blood after being slapped by a devil near the river"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the three specific supernatural tales Swami remembered while lying in the dark.",
+          "explanation": "Swami recalled Mani's banyan-tree devil, Munisami's father slapped by a devil near the river, and a fourth-class friend carried off by a ghost to Siam or Nepal. His grandmother climbing a tree comes from the poem 'Grandma Climbs a Tree', not from Swami's ghost stories.",
+          "distractor_reasons": [
+            "This is one of the stories recalled, but it is not the complete answer to 'which stories' (plural).",
+            "This refers to an event involving his grandmother earlier in the narrative, not the devil/ghost stories.",
+            "",
+            "This is another story recalled, but like option a, it is incomplete on its own."
+          ],
+          "source_ref": "Unit 01A · p.6",
+          "quote": "How often his chum Mani had seen the devil in the banyan tree at his street end. And what about poor Munisami’s father, who spat out blood because the devil near the river’s edge slapped his cheek… carried off by a ghost to Siam or Nepal…"
+        },
+        {
+          "id": "q94_768",
+          "question": "How did Father respond when Mother lost her temper and told him not to risk Swami’s life again?",
+          "options": [
+            "He quietly changed clothes without saying anything to avoid conflict.",
+            "He accepted her criticism and apologized immediately.",
+            "He mumbled that she could molly-coddle and spoil Swami as much as she liked, as long as she did not blame him afterwards.",
+            "He ordered Swami to return immediately to the office room for the rest of the night."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Father mumbled a comment about Molly-coddling and being blamed afterwards.",
+          "explanation": "After Mother lost her temper and told Father not to risk Swami’s life again, Father mumbled that she could molly-coddle and spoil him as much as she liked, provided she did not blame him afterwards.",
+          "distractor_reasons": [
+            "Incorrect because Father spoke up during the argument rather than remaining silent while changing.",
+            "Incorrect because Father did not apologize or accept the criticism calmly; he was sarcastic.",
+            "",
+            "Incorrect because Father warned Mother not to blame him, not that she would spoil Swami."
+          ],
+          "source_ref": "Unit 01A · p.9",
+          "quote": "Father mumbled as he went in to change, “All right, molly-coddle and spoil him as much as you like. Only don’t blame me afterwards.”"
+        },
+        {
+          "id": "q94_769",
+          "question": "Lying angry and afraid in the dark office room, how did Swami view the village boy from the newspaper report?",
+          "options": [
+            "An innocent child spared by a beast",
+            "A brave hero deserving admiration",
+            "A weakling incapable of fighting a tiger",
+            "A monster whom he wished the tiger had not spared"
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Recall Swami's specific words regarding the boy's age and nature as mentioned in his initial reaction to the news.",
+          "explanation": "Swami blamed the newspaper report for his father’s command to sleep alone, so he angrily wished the tiger had not spared the boy, whom he viewed as a monster rather than a real boy.",
+          "distractor_reasons": [
+            "Swami felt the opposite, wishing the tiger had killed the boy because he believed the boy was too young and weak to survive.",
+            "The report praised bravery, but Swami viewed the event as a cruel trick by his father, not an act of heroism.",
+            "While Swami questioned the boy's age, he did not call him a weakling; he focused on the cruelty of his father's command.",
+            ""
+          ],
+          "source_ref": "Unit 01A · p.6",
+          "quote": "He wished that the tiger had not spared the boy, who didn’t appear to be a boy after all, but a monster……"
+        },
+        {
+          "id": "q94_770",
+          "question": "Did catching the burglar make Swami courageous enough to sleep alone afterward?",
+          "options": [
+            "Yes — he proudly slept alone in the office room every night afterward.",
+            "No — the next night he went to bed at seven-thirty beside his granny before his father returned.",
+            "Yes — he insisted on guarding the house entrance with a stick all night.",
+            "No — he moved into his parents’ bedroom and refused to go to school."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Look at the father's dialogue on page 9 where he speaks to the mother about letting Swami sleep where he likes.",
+          "explanation": "Catching the burglar did not make Swami brave enough to sleep alone; the very next night he went to bed at seven-thirty in his usual place beside his granny so he would be asleep before Father returned from the club.",
+          "distractor_reasons": [
+            "Incorrect because the text states congratulations were showered on Swami the next day, but this was about catching the burglar, not about sleeping alone.",
+            "",
+            "Incorrect because the inspector suggested joining the police, while Swami actually declined and wanted to be an engine driver or bus conductor.",
+            "Incorrect because the father's dialogue shows he is upset that Swami slept beside his granny, not relieved that he slept alone."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "“In his usual place,” mother said casually. “He went to bed at seven-thirty.” “Sleeping beside his granny again!” father said."
+        },
+        {
+          "id": "q94_771",
+          "question": "Which of the following best explains why Swami's actions during the burglary are considered ironic?",
+          "options": [
+            "He successfully defeated the intruder using physical strength alone",
+            "He fought with exceptional bravery against a dangerous burglar",
+            "He acted out of fear, hiding first and biting only when desperate",
+            "He demonstrated true courage by standing his ground under the lamp"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Consider Swami's reaction to shadows and sounds before he encountered the burglar.",
+          "explanation": "Swami was terrified of ghosts and hid under a bench; he only bit the burglar's ankle out of fear, not bravery.",
+          "distractor_reasons": [
+            "Incorrect because his strength was minimal, and his act was driven by fear.",
+            "Incorrect because Swami hid in fear rather than fighting bravely.",
+            "",
+            "Incorrect because he crouched under a blanket for safety instead of standing his ground."
+          ],
+          "source_ref": "Unit 01A · p.8",
+          "quote": "Swami had bitten into the flesh of one of the most notorious house-breakers..."
+        },
+        {
+          "id": "q94_772",
+          "question": "In the character list (caring, protective, innocent, tricky, authoritative, disciplined, helpless, nervous), which two traits uniquely describe Swami's father in contrast to Swami?",
+          "options": [
+            "Nervous and helpless",
+            "Authoritative and disciplined",
+            "Innocent and tricky",
+            "Protective and caring"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Recall how the father reacted when Swami tried to avoid sleeping alone.",
+          "explanation": "Swami's father is authoritative and disciplined, while Swami is nervous, helpless, innocent, and tricky as he makes excuses to avoid sleeping alone.",
+          "distractor_reasons": [
+            "These traits describe Swami, not his father.",
+            "",
+            "These traits describe Swami, not his father.",
+            "While the mother is protective and caring, these are not the primary defining traits of the father in this context."
+          ],
+          "source_ref": "Unit 01A · p.10",
+          "quote": "(caring, protective, innocent, tricky, authoritative, disciplined, helpless, nervous)"
+        },
+        {
+          "id": "q94_773",
+          "question": "What specific reason does Swami provide to politely decline the headmaster's invitation to attend an award ceremony?",
+          "options": [
+            "He says he prefers not to attend public events",
+            "He claims he has a prior engagement at his grandpa's house",
+            "He mentions he needs to spend time with his family",
+            "He states he is currently too busy with school duties"
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Look for the excuse Swami gives regarding a family member's residence.",
+          "explanation": "Swami says he would love to be there but excuses himself by citing an important function at his grandpa's house, and when asked about next week, he replies, \"That's a good idea, but let me think about it.\"",
+          "distractor_reasons": [
+            "Swami expresses willingness to attend but cites a specific conflict rather than a general dislike of public events.",
+            "",
+            "While he values family, his specific excuse is about an event at his grandpa's house, not general family time.",
+            "Swami does not mention school duties as his reason for refusal."
+          ],
+          "source_ref": "Unit 01A · p.12",
+          "quote": "I'd love to be there . But I've an important function at my grandpa's house."
+        },
+        {
+          "id": "q94_774",
+          "question": "Which pair best illustrates the contrast between direct, appreciative acceptance and a polite refusal softened by hesitation?",
+          "options": [
+            "\"Yes, I will\" versus \"Of course! I’d be glad to join you\"",
+            "\"I’d rather not, thank you\" versus \"Sorry, I can’t make it tomorrow\"",
+            "\"That’s very kind of you. I will\" versus \"I think, on the whole, I’d rather not. Thank you all the same\"",
+            "\"I think I’ll pass\" versus \"That’s a very good idea. Thank you\""
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Look for the specific phrasing in Source 1 that uses 'on the whole' and 'rather not' for refusal, contrasting it with direct thanks.",
+          "explanation": "Accepting uses direct, appreciative agreement (\"That’s very kind of you. I will\"), while polite refusal softens the decline with hesitation and thanks (\"I think, on the whole, I’d rather not. Thank you all the same\"). The other pairs show two acceptances, two refusals, or reversed order.",
+          "distractor_reasons": [
+            "Incorrect because 'It is certainly a possibility' does not match the specific polite refusal phrasing identified in the source material.",
+            "Incorrect because both options represent acceptance or lack a clear contrasting structure matching the FACT's description.",
+            "",
+            "Incorrect because this pair lacks the explicit softening phrase ('Thank you all the same') found in the reference answer for refusal."
+          ],
+          "source_ref": "Unit 01A · p.13",
+          "quote": "“I think, on the whole, I’d rather not. Thank you all the same”"
+        },
+        {
+          "id": "q94_775",
+          "question": "How does R.K. Narayan characterize the conflict between Swami’s father and his mother/granny regarding how courage is built?",
+          "options": [
+            "Father believes courage comes from facing fears alone, while Mother and Granny favor protective pampering.",
+            "Mother and Granny believe courage is built through strict discipline, while Father prefers pampering.",
+            "Mother and Granny believe courage is useless, while Father thinks Swami needs no help to survive.",
+            "Father believes Swami is already fearless, while Mother and Granny try to force him into the office room."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on the specific methods each adult uses to teach Swami about bravery.",
+          "explanation": "The story contrasts Father’s belief that courage is built through discipline and facing fears alone with Mother and Granny’s protective pampering, while humorously showing how unexpected circumstances turn a frightened boy into an accidental hero.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the parents engage in protective pampering, which contradicts the idea of building courage through fear.",
+            "Incorrect because the text does not state that parents believe courage is useless.",
+            "Incorrect because the text states the father believes courage is built through discipline, not that it is innate."
+          ],
+          "source_ref": "Unit 01A · p.9",
+          "quote": "“All right, molly-coddle and spoil him as much as you like. Only don’t blame me afterwards.”"
+        }
+      ]
+    },
     {
       "id": "en-kannada-ch-01-ನಮ್ಮ-ಭಾಷೆ-easy-57",
       "title": "Ch 01. ನಮ್ಮ ಭಾಷೆ · Easy (8 Qs)",
@@ -14799,6 +15432,330 @@
     }
   ],
   "notes": [
+    {
+      "id": "n677",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who is the author of \"A Hero\", and in which fictional town are his works best known to be set?",
+      "answer": "R.K. Narayan is the author of \"A Hero\", and his works are best known for being set in the fictional South Indian town of Malgudi.",
+      "source_ref": "Unit 01A · p.17"
+    },
+    {
+      "id": "n678",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which novel by R.K. Narayan was adapted for film and won the Sahitya Academy Award?",
+      "answer": "The Guide was adapted for film and won the Sahitya Academy Award.",
+      "source_ref": "Unit 01A · p.17"
+    },
+    {
+      "id": "n679",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What class was Swami in, and where did he usually sleep at night?",
+      "answer": "Swami was in the second form (seventh standard during British times), and he usually slept beside his granny in the passage.",
+      "source_ref": "Unit 01A · p.3"
+    },
+    {
+      "id": "n680",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What was the newspaper report that Swami's father read aloud about?",
+      "answer": "It was about the bravery of a village lad who came face to face with a tiger on a jungle path, fought it, and stayed up a tree for half a day until people came and killed the tiger.",
+      "source_ref": "Unit 01A · p.2"
+    },
+    {
+      "id": "n681",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Where did Swami's father challenge him to sleep alone to prove his courage?",
+      "answer": "Swami's father challenged him to sleep alone in his office room.",
+      "source_ref": "Unit 01A · p.4"
+    },
+    {
+      "id": "n682",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"A Hero\", what do the words \"apparition\" and \"tenacity\" mean?",
+      "answer": "\"Apparition\" means ghost, and \"tenacity\" means determination.",
+      "source_ref": "Unit 01A · p.10"
+    },
+    {
+      "id": "n683",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Choose the correct homophones: \"We had _ (too/two) many apples to carry\" and \"I _ (road/rode) a horse at the Marina Beach.\"",
+      "answer": "\"Too\" completes the first sentence, and \"rode\" completes the second sentence.",
+      "source_ref": "Unit 01A · p.10"
+    },
+    {
+      "id": "n684",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What did Swami actually want to become later in life instead of joining the police?",
+      "answer": "Swami had made up his mind to become an engine driver, a railway guard, or a bus conductor.",
+      "source_ref": "Unit 01A · p.8"
+    },
+    {
+      "id": "n685",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What did the burglar cry out when Swami bit him in the dark office room?",
+      "answer": "The burglar cried out, \"Aiyo! Something has bitten me.\"",
+      "source_ref": "Unit 01A · p.8"
+    },
+    {
+      "id": "n686",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Swami's father respond when Swami argued that only a strong, grown-up person could fight a tiger?",
+      "answer": "Father sneered and said that courage is everything while strength and age are not important, noting that a man with the strength of an elephant can be a coward whereas someone with the strength of a straw can do anything if he has courage.",
+      "source_ref": "Unit 01A · p.2"
+    },
+    {
+      "id": "n687",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What excuses and requests did Swami make to avoid sleeping in his father's office room?",
+      "answer": "He tried to change the subject to his cricket club, asked to sleep alone from the first of next month, claimed the office room was dusty with possible scorpions behind the law books, and asked for a burning lamp and an open door.",
+      "source_ref": "Unit 01A · p.6"
+    },
+    {
+      "id": "n688",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Under what condition did Swami's father agree to leave the office room door open?",
+      "answer": "Father agreed to leave the door open only if Swami promised not to roll up his bed and go back to his granny's side at night, warning that he would make Swami the laughing stock of his school if he did.",
+      "source_ref": "Unit 01A · p.4"
+    },
+    {
+      "id": "n689",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Swami's mother and granny react when Father took Swami to the office room?",
+      "answer": "Granny pleaded with Father asking why he was disturbing Swami, and Mother suggested that Swami could sleep in the hall instead of the office room.",
+      "source_ref": "Unit 01A · p.9"
+    },
+    {
+      "id": "n690",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What noises reached Swami's ears as the silence deepened in the office room, and where did he move to feel safer?",
+      "answer": "He heard the ticking of the clock, the rustle of trees, snoring sounds, and vague night insects humming, and he moved under the bench because it seemed safer, more compact, and reassuring.",
+      "source_ref": "Unit 01A · p.6"
+    },
+    {
+      "id": "n691",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In \"A Hero\", what are the meanings of \"molly-coddle\", \"chum\", and \"notorious\"?",
+      "answer": "\"Molly-coddle\" means to treat someone very kindly and protect them too much from anything unpleasant, \"chum\" means a good friend (informal, especially among children), and \"notorious\" means evil-minded.",
+      "source_ref": "Unit 01A · p.10"
+    },
+    {
+      "id": "n692",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Choose the correct homophones: \"Did you have a _ (pear/pair) for lunch?\" and \"This is a _ (storey/story) told by a ___ (night/knight).\"",
+      "answer": "\"Pear\" completes the first sentence, while \"story\" and \"knight\" complete the second sentence.",
+      "source_ref": "Unit 01A · p.10"
+    },
+    {
+      "id": "n693",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Rewrite \"Is it alright if I sit here?\" beginning with \"Could\", and name its language function.",
+      "answer": "It is rewritten as \"Could I sit here?\", and its language function is seeking permission.",
+      "source_ref": "Unit 01A · p.15"
+    },
+    {
+      "id": "n694",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How did Swami's classmates, teacher, and headmaster react the next day after the burglar was caught?",
+      "answer": "His classmates looked at him with respect, his teacher patted his back, and the headmaster called him a true scout.",
+      "source_ref": "Unit 01A · p.8"
+    },
+    {
+      "id": "n695",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What devil and ghost stories did Swami recall in the dark office room, and what nightmare did he have after falling asleep under the bench?",
+      "answer": "He recalled Mani seeing a devil in the banyan tree, Munisami's father spitting blood after being slapped by a devil near the river, and a fourth-class friend supposedly carried off by a ghost to Siam or Nepal; in his nightmare, a tiger chased him while his feet were stuck to the ground.",
+      "source_ref": "Unit 01A · p.7"
+    },
+    {
+      "id": "n696",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why did Mother lose her temper with Father at the end of the story, and how did Father respond?",
+      "answer": "Mother lost her temper because Swami was sleeping in his usual place beside Granny at seven-thirty and Father sarcastically called him a \"Clever boy!\", so she told him not to risk Swami's life again; Father mumbled that she could molly-coddle and spoil him as much as she liked, as long as she did not blame him afterwards.",
+      "source_ref": "Unit 01A · p.9"
+    },
+    {
+      "id": "n697",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why did Swami wish that the tiger had not spared the village boy in the newspaper story?",
+      "answer": "Swami blamed the newspaper report for his father's cruel command to sleep alone, so he felt angry and wished the tiger had not spared the boy, whom he viewed as a monster rather than a real boy.",
+      "source_ref": "Unit 01A · p.7"
+    },
+    {
+      "id": "n698",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Did catching the burglar actually make Swami courageous enough to sleep alone afterward?",
+      "answer": "No; the very next night, Swami went to bed at seven-thirty in his usual place beside his granny so he would be asleep before his father returned from the club, and he felt tremendously relieved when his father gave up on forcing him.",
+      "source_ref": "Unit 01A · p.8"
+    },
+    {
+      "id": "n699",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why is Swami's title as \"a hero\" ironic in the context of the story?",
+      "answer": "Swami did not act out of bravery; he was terrified of ghosts and devils, hid under the bench for safety, and bit the burglar's ankle out of fear and desperation rather than intentional heroism.",
+      "source_ref": "Unit 01A · p.2"
+    },
+    {
+      "id": "n700",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "From the character-trait list (caring, protective, innocent, tricky, authoritative, disciplined, helpless, nervous), which traits best fit Swami's father versus Swami?",
+      "answer": "Swami's father is authoritative and disciplined, while Swami is nervous, helpless, innocent, and tricky as he makes excuses to avoid sleeping alone.",
+      "source_ref": "Unit 01A · p.4"
+    },
+    {
+      "id": "n701",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "In the refusal dialogue with the headmaster, how does Swami politely refuse the invitation to be honoured?",
+      "answer": "Swami says he would love to be there but excuses himself by citing an important function at his grandpa's house, and when asked about next week, he replies, \"That's a good idea, but let me think about it.\"",
+      "source_ref": "Unit 01A · p.12"
+    },
+    {
+      "id": "n702",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the difference in tone between accepting and refusing advice or an invitation?",
+      "answer": "Accepting uses direct, appreciative agreement (such as \"That's a very good idea. Thank you.\" or \"Yes, I will\"), whereas refusing softens the decline politely with thanks or hesitation (such as \"Thank you for the suggestion. I'll certainly think about it\" or \"I think, on the whole, I'd rather not\").",
+      "source_ref": "Unit 01A · p.13"
+    },
+    {
+      "id": "n703",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 01A · Prose: A Hero",
+      "chapter_slug": "unit-01a-prose-a-hero",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What central conflict about courage and upbringing does R.K. Narayan highlight through Swami and his father?",
+      "answer": "The story contrasts Father's belief that courage is built through discipline and facing fears alone with Mother and Granny's protective pampering, while humorously showing how unexpected circumstances can turn a frightened boy into an accidental hero.",
+      "source_ref": "Unit 01A · p.2"
+    },
     {
       "id": "n409",
       "subject": "Kannada",
