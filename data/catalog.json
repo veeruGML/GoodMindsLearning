@@ -2,13 +2,13 @@
   "site_name": "Good Minds Learning",
   "site_title": "GoodMindsLearning",
   "tagline": "Karnataka SSLC Exam Preparation Portal",
-  "generated_at": "2027-01-02T08:53:40+00:00",
+  "generated_at": "2027-01-02T10:01:57+00:00",
   "strict_mode": true,
   "stats": {
-    "total_quizzes": 84,
-    "total_questions": 677,
+    "total_quizzes": 90,
+    "total_questions": 731,
     "blocked_questions": 0,
-    "total_notes": 679
+    "total_notes": 733
   },
   "quizzes": [
     {
@@ -1208,6 +1208,1272 @@
           ],
           "source_ref": "Unit 01B · p.20",
           "quote": "With my expert assistance, he soon finished the chore: Made her a tree - house with windows and a door."
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02a-prose-there-s-a-girl-by-the-tracks-easy-98",
+      "title": "Unit 02A · Prose: There's a Girl by the Tracks! · Easy (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q98_800",
+          "question": "Who is credited with writing the story titled 'There's a Girl by the Tracks!'?",
+          "options": [
+            "Baleshwar Mishra",
+            "KTBS",
+            "Deven Kanal",
+            "Roma Talreja"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Look for the title of the story in the provided text and check the line immediately following it.",
+          "explanation": "Deven Kanal is the author of \"There’s a Girl by the Tracks!\".",
+          "distractor_reasons": [
+            "Baleshwar Mishra is a witness to the incident described in the text.",
+            "KTBS appears as a publisher notice unrelated to the story's authorship.",
+            "",
+            "Roma Talreja is the protagonist of the story, not its writer."
+          ],
+          "source_ref": "Unit 02A · p.2",
+          "quote": "\"There's a Girl by the Tracks!\"-Deven Kanal"
+        },
+        {
+          "id": "q98_801",
+          "question": "What were the age and occupation of Roma Talreja before her accident?",
+          "options": [
+            "A twenty-one-year-old call centre executive",
+            "A twenty-three-year-old cafeteria worker",
+            "A twenty-two-year-old B.Com graduate",
+            "A nineteen-year-old high-school dropout"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the specific age mentioned when she was found in the train and her job title described in the narrative.",
+          "explanation": "Roma Talreja was a 21-year-old B.Com graduate working as a call centre executive.",
+          "distractor_reasons": [
+            "",
+            "Confuses her post-work activity with her main occupation.",
+            "Incorrect age and misidentifies her primary job title based on the text.",
+            "Describes Baleshwar Mishra, not Roma Talreja."
+          ],
+          "source_ref": "Unit 02A · p.2",
+          "quote": "\"Having just managed to squeeze herself into a ladies' compartment, 21-year-old call centre executive Roma Talreja tried to settle into a corner near the door.\""
+        },
+        {
+          "id": "q98_802",
+          "question": "Which of the following details accurately describes Baleshwar Mishra's background?",
+          "options": [
+            "He was a twenty-five-year-old college graduate from Bihar who worked in Mumbai.",
+            "He was a nineteen-year-old school leaver from Madhya Pradesh with no family.",
+            "He was a thirty-year-old unemployed engineer from Delhi who lived alone.",
+            "He was a twenty-year-old high-school dropout from Mirzapur, Uttar Pradesh."
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall the specific age mentioned and his origin state in the text.",
+          "explanation": "He was 20 years old and came from Mirzapur, Uttar Pradesh.",
+          "distractor_reasons": [
+            "Incorrect because he was from Uttar Pradesh, not Bihar, and was a high-school dropout, not a college graduate.",
+            "Incorrect because he was from Uttar Pradesh, not Madhya Pradesh, and had two older brothers.",
+            "Incorrect because he was twenty years old, not thirty, and came from Mirzapur, UP, not Delhi.",
+            ""
+          ],
+          "source_ref": "Unit 02A · p.4",
+          "quote": "\"The lanky youngster from Mirzapur, UP, is an unemployed high-school dropout\""
+        },
+        {
+          "id": "q98_803",
+          "question": "On which date and time did the Mumbai suburban train halt before Roma fell?",
+          "options": [
+            "Saturday, December 11, 2010, at 6:32 p.m.",
+            "Friday, December 10, 2010, at 6:32 p.m.",
+            "Friday, December 10, 2010, at 5:32 p.m.",
+            "Thursday, December 9, 2010, at 7:32 p.m."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "The text mentions the specific time of the halt and the day of the week on page 2.",
+          "explanation": "Friday, December 10, 2010, at 6:32 p.m.",
+          "distractor_reasons": [
+            "The date is incorrect; the event occurred on December 10, not December 11.",
+            "",
+            "The time is incorrect; the train halted at 6:32 p.m., not 5:32 p.m.",
+            "The day and time are both incorrect; it was a Friday at 6:32 p.m."
+          ],
+          "source_ref": "Unit 02A · p.2",
+          "quote": "\"As the Mumbai suburban electric train made its 20-second, 6:32 p.m. halt at a station\""
+        },
+        {
+          "id": "q98_804",
+          "question": "What specific action did Baleshwar take inside his train compartment immediately after hearing about the girl by the tracks?",
+          "options": [
+            "He jumped out of the train to reach the girl on the ground quickly.",
+            "He shouted loudly to alert all passengers outside the carriage.",
+            "He grabbed the red emergency chain and pulled it down frantically.",
+            "He asked the conductor to stop the train for him without any delay."
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Look for the word 'impulsively' and the description of his physical reaction inside the moving train.",
+          "explanation": "He grabbed the train's red emergency chain and pulled it down frantically.",
+          "distractor_reasons": [
+            "Incorrect because he remained inside the train initially before jumping out later.",
+            "Incorrect because he shouted from within the compartment, not outside.",
+            "",
+            "Incorrect because he acted impulsively himself rather than waiting for the conductor."
+          ],
+          "source_ref": "Unit 02A · p.2",
+          "quote": "\"Impulsively, Baleshwar went and grabbed the train's red emergency chain and pulled it down frantically.\""
+        },
+        {
+          "id": "q98_805",
+          "question": "Which individual stopped to assist Baleshwar in transporting Roma to the hospital?",
+          "options": [
+            "A local nurse at the small facility",
+            "An unemployed high-school dropout from Mirzapur",
+            "A middle-aged tempo-truck driver who spoke Gujarati",
+            "A traffic policeman who directed them to Airoli"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Think about who pulled over and stepped out of their vehicle when Baleshwar was struggling.",
+          "explanation": "A middle-aged tempo-truck driver who spoke Gujarati.",
+          "distractor_reasons": [
+            "Nurses were present at the hospital but arrived after Baleshwar had already found help elsewhere.",
+            "Baleshwar himself is the high-school dropout who was trying to carry Roma.",
+            "",
+            "The policeman suggested a location but did not stop to help with the transport."
+          ],
+          "source_ref": "Unit 02A · p.5",
+          "quote": "Just when he had begun to lose hope, a tempo-truck pulled over and its driver, a middle-aged man who spoke Gujarati, stepped out."
+        },
+        {
+          "id": "q98_806",
+          "question": "What was Dinesh Talreja's profession and location of work?",
+          "options": [
+            "He was a B.Com graduate working at a call centre in Pune.",
+            "He was a doctor who admitted Roma to the ICU at Divine Hospital.",
+            "He worked as a marketing executive at a retail outlet in Ulhasnagar.",
+            "He was an unemployed high-school dropout living in Mumbai."
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "Think about who answered the phone regarding Roma's accident and where he was heading before picking her up.",
+          "explanation": "He was Roma's brother, and he worked in marketing at a retail outlet in Ulhasnagar.",
+          "distractor_reasons": [
+            "This describes Roma Talreja's background and job.",
+            "This describes Dr Anil Agarwal, the medical director.",
+            "",
+            "This describes Baleshwar Mishra, not Dinesh Talreja."
+          ],
+          "source_ref": "Unit 02A · p.6",
+          "quote": "\"Dinesh Talreja was wrapping up his day at his marketing job at a retail outlet in Ulhasnagar when his phone rang from a number he didn't recognize.\""
+        },
+        {
+          "id": "q98_807",
+          "question": "Which medical facility admitted Roma to the ICU, and who served as its director?",
+          "options": [
+            "Divine Hospital in Ghansoli under Dr. Anil Agarwal",
+            "A small hospital near her home led by a local doctor",
+            "An emergency clinic where Roma was left without paperwork",
+            "The retail outlet in Ulhasnagar managed by Dinesh Talreja"
+          ],
+          "correct_index": 0,
+          "difficulty": "easy",
+          "hint": "Recall the name of the hospital mentioned when Roma arrived and the specific doctor who admitted her.",
+          "explanation": "Divine Multi-Speciality Hospital and Research Centre in Ghansoli, led by Dr. Anil Agarwal.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text states she was taken to Divine Hospital, not a small local one.",
+            "Incorrect because the text explicitly says she was admitted without paperwork, contradicting this option.",
+            "Incorrect because Dinesh Talreja is Roma's brother and works at a retail outlet, not a hospital director."
+          ],
+          "source_ref": "Unit 02A · p.6",
+          "quote": "Dr Anil Agarwal, the medical director there, seeing the extent of Roma's injuries, admitted her immediately to the ICU without any paperwork."
+        },
+        {
+          "id": "q98_808",
+          "question": "In 'There's a Girl by the Tracks!', what does the word 'suture' mean?",
+          "options": [
+            "A type of train emergency chain",
+            "A scar left in a dark valley",
+            "A method to blunt the sharpness of pain",
+            "A stitch used to sew a wound together"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Look for the vocabulary list at the end of the story text.",
+          "explanation": "A stitch that is used to sew a wound together.",
+          "distractor_reasons": [
+            "This refers to an object Baleshwar used in the story, not the definition of 'suture'.",
+            "This is a metaphorical description from the poem, not the literal definition provided.",
+            "This describes a poetic concept from the poem 'I Feel Your Pain', unrelated to the medical term.",
+            ""
+          ],
+          "source_ref": "Unit 02A · p.7",
+          "quote": "suture: a stitch that is used to sew a wound together"
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02a-prose-there-s-a-girl-by-the-tracks-medium-99",
+      "title": "Unit 02A · Prose: There's a Girl by the Tracks! · Medium (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q99_809",
+          "question": "How far apart were the two stations in Thane district where Roma fell, and how far away was Airoli?",
+          "options": [
+            "Two kilometres apart; Airoli was five kilometres away",
+            "Five kilometres apart; Airoli was at least 10 kilometres away",
+            "Ten kilometres apart; Airoli was five kilometres away",
+            "Five kilometres apart; Airoli was only two kilometres away"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the specific distance mentioned by the policeman regarding Airoli and Baleshwar's reaction.",
+          "explanation": "The two stations in Thane district were five kilometres apart, and Airoli was at least 10 kilometres away.",
+          "distractor_reasons": [
+            "The text states the small hospital lacked equipment, but this was not the reason given for disagreeing with the Airoli suggestion.",
+            "",
+            "Baleshwar knew of a closer place and chose it instead of going to Airoli.",
+            "Baleshwar disagreed because he thought Airoli was too far, not because he wanted the best hospital."
+          ],
+          "source_ref": "Unit 02A · p.5",
+          "quote": "kilometers apart in Thane district, which borders Mumbai… Airoli was at least 10 kilometres away."
+        },
+        {
+          "id": "q99_810",
+          "question": "What was the primary reason Baleshwar rejected the traffic policeman's advice to transport Roma to Airoli?",
+          "options": [
+            "Airoli was too far away and Baleshwar knew of a nearer medical facility.",
+            "The traffic policeman did not speak Gujarati, so he could not give reliable directions.",
+            "Baleshwar wanted to avoid driving his truck on the road because it was dangerous for Roma.",
+            "Baleshwar believed that the small hospital in Airoli had better equipment than any other place."
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific distance mentioned by Baleshwar regarding Airoli and his statement about knowing another location.",
+          "explanation": "Airoli was at least 10 kilometres away, and Baleshwar knew of a closer hospital.",
+          "distractor_reasons": [
+            "",
+            "The text states the policeman spoke Gujarati and helped lay Roma down, so language was not the issue.",
+            "There is no mention in the text of Baleshwar wanting to avoid driving due to road danger.",
+            "Baleshwar disagreed with Airoli because it was far; he did not believe the small hospital there had better equipment."
+          ],
+          "source_ref": "Unit 02A · p.5",
+          "quote": "\"Airoli was at least 10 kilometres away.\""
+        },
+        {
+          "id": "q99_811",
+          "question": "What limitation did the on-duty physician face while treating the injured woman at the small hospital?",
+          "options": [
+            "He successfully stabilized the patient using only his personal medical supplies.",
+            "He was unable to provide more than basic first aid because of staff and equipment shortages.",
+            "He had to perform advanced surgery due to lack of equipment.",
+            "He refused to treat her and immediately sent her home without assistance."
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "The physician could not do more than give basic first aid due to specific facility issues.",
+          "explanation": "Because the small hospital lacked personnel and equipment, the on-duty physician could only give basic first aid and advised moving Roma to a nearby hospital.",
+          "distractor_reasons": [
+            "There is no mention of him using personal supplies for stabilization.",
+            "",
+            "",
+            "The text states the physician could not do more than give basic first aid due to facility issues."
+          ],
+          "source_ref": "Unit 02A · p.5",
+          "quote": "\"But as the facility lacked personnel and equipment, the on-duty physician wasn't able to do more than give basic first aid.\""
+        },
+        {
+          "id": "q99_812",
+          "question": "What exact words did Baleshwar use to implore passing motorists for help?",
+          "options": [
+            "\"Behenji, are you okay? I need your phone number immediately.\"",
+            "\"My sister is injured. Please help me take her to a hospital.\"",
+            "\"Roma has fallen off a train. Can you call an ambulance?\"",
+            "\"Chacha, please drive us to Divine Hospital in Ghansoli now.\""
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Listen for the specific dialogue where Baleshwar speaks to the driver about his sister's condition and requests transport.",
+          "explanation": "Baleshwar pleaded with passing motorists: \"My sister is injured. Please help me take her to a hospital.\"",
+          "distractor_reasons": [
+            "Incorrect because he had already obtained Dinesh's number earlier from Roma; this was a plea for transport.",
+            "",
+            "Incorrect because Baleshwar asked the driver to take them himself, not to call an ambulance.",
+            "Incorrect because while the hospital name was mentioned, the core implored words were about her injury and need for help."
+          ],
+          "source_ref": "Unit 02A · p.4",
+          "quote": "\"My sister is injured. Please help me take her to a hospital.\""
+        },
+        {
+          "id": "q99_813",
+          "question": "When Roma briefly regained consciousness in the back of the truck, what specific information did Baleshwar memorize?",
+          "options": [
+            "Her full name and her brother's mobile number",
+            "The name of the hospital she was injured at and her phone number",
+            "The name of the traffic policeman who had arrived earlier",
+            "The driver's name and the address of Divine Hospital"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the exact dialogue where Roma answers a question about calling someone.",
+          "explanation": "Her name and her brother Dinesh's cell phone number.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because the text does not mention the name of the hospital or her phone number.",
+            "Incorrect because the traffic policeman arrived later and no specific details about him were memorized.",
+            "Incorrect because the driver's name and hospital address were never mentioned in this context."
+          ],
+          "source_ref": "Unit 02A · p.6",
+          "quote": "\"Whom can I call?\" he asked quickly... \"My brother Dinesh,\" she said, slowly giving him Dinesh's cell phone number. Baleshwar memorized it..."
+        },
+        {
+          "id": "q99_814",
+          "question": "What specific action motivated Baleshwar to revisit the accident site the next morning?",
+          "options": [
+            "To check on the condition of the unconscious train driver",
+            "To locate the exact point where Roma fell between the coaches",
+            "To confirm if the driver had returned with her belongings",
+            "To search for Roma's missing cell phone and handbag"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall Dinesh's warning about missing items and Baleshwar's subsequent search efforts.",
+          "explanation": "Baleshwar revisited the accident site the next morning to search for Roma’s missing cell phone and handbag after Dinesh told him they were missing.",
+          "distractor_reasons": [
+            "There is no evidence in the text that Baleshwar checked on the driver's condition.",
+            "While he returned to the location, his specific goal was retrieving lost items, not just finding where she fell.",
+            "The driver had already left with the truck, so Baleshwar did not wait for him to return.",
+            ""
+          ],
+          "source_ref": "Unit 02A · p.7",
+          "quote": "looking for her belongings because Dinesh had told him that her cell phone and handbag were missing."
+        },
+        {
+          "id": "q99_815",
+          "question": "What does the phrasal verb 'black out' mean?",
+          "options": [
+            "To say something with effort",
+            "To close business",
+            "To rush forward",
+            "To lose consciousness"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Look for the definition of 'black out' listed alongside other phrasal verbs like 'grind out' and 'wrap up'.",
+          "explanation": "To lose consciousness.",
+          "distractor_reasons": [
+            "This describes 'grind out', which means to speak with effort.",
+            "This describes 'wrap up', which means to close business.",
+            "This describes 'swarm', not 'black out'.",
+            ""
+          ],
+          "source_ref": "Unit 02A · p.6",
+          "quote": "\"black out : to become unconscious\""
+        },
+        {
+          "id": "q99_816",
+          "question": "Which verb correctly completes the sentence 'Neither he nor you ___ wrong.'?",
+          "options": [
+            "was",
+            "is",
+            "are",
+            "were"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall the rule for 'neither/nor' regarding subject-verb agreement.",
+          "explanation": "With 'neither ... nor', the verb agrees with the nearer subject ('you'), so 'are' is correct.",
+          "distractor_reasons": [
+            "Incorrect because the sentence is in the present tense, not the past.",
+            "Incorrect because 'is' does not agree with the plural subjects connected by 'nor'.",
+            "",
+            "Incorrect because 'were' does not match the required present tense form."
+          ],
+          "source_ref": "Unit 02A · p.16",
+          "quote": "Neither he nor you wrong. (is/are)"
+        },
+        {
+          "id": "q99_817",
+          "question": "Which verb correctly completes the sentence 'He, as well as you, ___ intelligent.'?",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "was"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Remember that when using 'as well as', the verb agrees with the subject before the phrase.",
+          "explanation": "With 'as well as', the verb agrees with the first subject ('He'), so 'is' is correct.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because 'are' implies a plural subject, but 'He' is singular and remains the primary subject.",
+            "Incorrect for the same reason as option B; it does not fit the present tense requirement.",
+            "Incorrect because the tense must match the context of being intelligent (present state), not past."
+          ],
+          "source_ref": "Unit 02A · p.16",
+          "quote": "8. He, as well as you, intelligent. (is /are)"
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02a-prose-there-s-a-girl-by-the-tracks-hard-100",
+      "title": "Unit 02A · Prose: There's a Girl by the Tracks! · Hard (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q100_818",
+          "question": "Which of the following accurately describes the sequence of events that caused Roma to fall from the train?",
+          "options": [
+            "Roma panicked after the train stopped, she lost her foothold, and was pushed by another passenger.",
+            "The train stopped, Roma squeezed out, she lost her foothold, and was thrown onto the tracks.",
+            "The train slowed down allowing space, Roma jumped out safely, but slipped on the wet floor.",
+            "Roma squeezed into a packed coach, the train sped ahead, she lost her foothold while jammed between women, and panicked."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Recall the specific actions of the train, Roma's physical position, her reaction, and the final result mentioned in the text.",
+          "explanation": "The train hurtled ahead, Roma was jammed between other women, she lost her foothold, she panicked, and she was thrown out of the coach.",
+          "distractor_reasons": [
+            "She panicked after losing her foothold, not before, and she was pushed by the forward motion of the train itself, not another passenger.",
+            "The train did not stop before the incident; it was moving at speed when she fell.",
+            "The train did not slow down to allow her to jump out; she was thrown from a moving coach.",
+            ""
+          ],
+          "source_ref": "Unit 02A · p.2",
+          "quote": "The train hurtled ahead and Roma, jammed between other women, was trying to find some space to stand safely on when she suddenly got pushed, lost her tenuous foothold and panicked."
+        },
+        {
+          "id": "q100_819",
+          "question": "Which of the following accurately describes the immediate sequence of Baleshwar's actions after discovering Roma bleeding on the tracks?",
+          "options": [
+            "He grabbed his mobile phone, called an ambulance immediately, waited for the truck driver, and refused to move her.",
+            "He saw the girl bleeding, prayed silently, carried her, crossed the track, and asked motorists for help.",
+            "He prayed silently first, only later spotted her injury, carried her across the track, and begged motorists for help.",
+            "He watched the train pass, asked Roma for her name, ran to a nearby hospital, and waited for police arrival."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the specific physical actions Baleshwar took right after seeing her condition, before external help like the truck or police fully engaged.",
+          "explanation": "After finding Roma on the tracks, Baleshwar saw the girl bleeding, prayed silently, carried her across the track, and asked passing motorists for help.",
+          "distractor_reasons": [
+            "Incorrect because Baleshwar did not wait; he actively engaged motorists and eventually drove himself.",
+            "",
+            "Incorrect because it swaps the order of seeing the injury and praying; Baleshwar saw her bleeding first.",
+            "Incorrect because asking for her name happened later in the truck, not immediately upon finding her on the tracks."
+          ],
+          "source_ref": "Unit 02A · p.8",
+          "quote": "\"He saw the girl bleeding, prayed silently, carried the girl, crossed the track, and requested motorists to help him.\""
+        },
+        {
+          "id": "q100_820",
+          "question": "According to Baleshwar, what specific fears prevented people in Mumbai from assisting accident victims?",
+          "options": [
+            "They feared that strangers would take advantage of their help without proper compensation.",
+            "They worried about being caught by the railway police or facing lengthy legal proceedings.",
+            "They were concerned about potential physical injuries when jumping off moving trains.",
+            "They were hesitant due to a lack of medical knowledge and hospital facilities."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the specific consequences mentioned regarding courts and law enforcement in Baleshwar's dialogue.",
+          "explanation": "They feared getting trapped in the courts or with the police.",
+          "distractor_reasons": [
+            "Incorrect as compensation concerns are not mentioned as a barrier to help in Baleshwar's view.",
+            "",
+            "Wrong because the fear is specifically about courts and police, not personal physical injury risks.",
+            "Incorrect because the text attributes hesitation to legal fears, not a lack of medical facilities."
+          ],
+          "source_ref": "Unit 02A · p.7",
+          "quote": "\"They fear getting trapped in the courts or with the police.\""
+        },
+        {
+          "id": "q100_821",
+          "question": "How did Baleshwar explain the universality of his decision to risk his life for a stranger?",
+          "options": [
+            "He claimed he would only act if the victim was someone he knew personally.",
+            "He stated that while Roma needed help today, anyone could be left bleeding and alone by the tracks tomorrow.",
+            "He argued that the specific identity of the victim mattered more than her immediate need.",
+            "He believed that helping one person was less important than saving oneself."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on Baleshwar's simple explanation regarding who might need help in the future.",
+          "explanation": "Baleshwar explained that Roma needed help—and while it was Roma that day, tomorrow it could be anyone else left bleeding and alone by the tracks.",
+          "distractor_reasons": [
+            "Incorrect because his motivation was universal help, not personal connection.",
+            "",
+            "Incorrect because he emphasized that anyone could be in distress, regardless of identity.",
+            "Incorrect because Baleshwar prioritized saving the stranger over his own safety."
+          ],
+          "source_ref": "Unit 02A · p.7",
+          "quote": "\"She needed help,\" Baleshwar puts it simply. \"That day it was Roma. Tomorrow it could be you or me by the tracks, bleeding and alone.\""
+        },
+        {
+          "id": "q100_822",
+          "question": "What ironic contrast exists between Baleshwar's personal situation and his heroic intervention?",
+          "options": [
+            "He was a wealthy philanthropist who often donated to charity organizations.",
+            "He was a successful businessman who had just won a major contract.",
+            "He was an unemployed dropout with no options left, yet he risked his life to save a stranger.",
+            "He was a former soldier who refused to serve in the army due to his beliefs."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Focus on the text describing his job search and his sudden decision to help.",
+          "explanation": "It is ironic that Baleshwar—an unemployed high-school dropout feeling out of options—risked his life to save a stranger while commuters and motorists refused to stop.",
+          "distractor_reasons": [
+            "Incorrect as the text does not mention him being wealthy or donating to charity.",
+            "Incorrect because Baleshwar was an unemployed dropout, not a successful businessman.",
+            "",
+            "Incorrect since he was a high-school dropout looking for work, not a former soldier."
+          ],
+          "source_ref": "Unit 02A · p.4",
+          "quote": "Now he was treading water, and had resigned himself to the fact that he was running out of options... But, all he could now think of was saving a stranger's life."
+        },
+        {
+          "id": "q100_823",
+          "question": "What was Dr. Anil Agarwal's primary reason for admitting Roma to the ICU without any paperwork?",
+          "options": [
+            "He recognized the severity of her injuries and feared she could have bled to death without immediate intervention.",
+            "His colleagues instructed him to admit her immediately regardless of documentation.",
+            "He needed to bypass hospital bureaucracy to save time.",
+            "He wanted to test his emergency response protocols with a new patient."
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Focus on Dr. Agarwal's observation of the injuries and his specific belief about what would have happened if no one had helped.",
+          "explanation": "Seeing the extent of her injuries, he acted immediately to save her; although her X-rays showed she only needed deep wound sutures with no lasting damage, she could have bled to death if nobody had helped her.",
+          "distractor_reasons": [
+            "",
+            "Incorrect because there is no mention of colleagues instructing him to ignore paperwork.",
+            "Incorrect because bypassing bureaucracy was not the stated reason; the text emphasizes his medical assessment.",
+            "Incorrect because testing protocols was not mentioned; the action was driven by immediate medical necessity."
+          ],
+          "source_ref": "Unit 02A · p.6",
+          "quote": "Dr Anil Agarwal, the medical director there, seeing the extent of Roma's injuries, admitted her immediately to the ICU without any paperwork."
+        },
+        {
+          "id": "q100_824",
+          "question": "Which idiom best replaces the phrase 'life was at risk' in the context of Baleshwar facing danger?",
+          "options": [
+            "face-to-face with death",
+            "kept his cool",
+            "made up his mind",
+            "tongue tied"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "The phrase describes a situation where one's life is in immediate danger.",
+          "explanation": "\"Face-to-face with death\" best replaces \"life was at risk\". The other idioms mean remaining calm (\"kept his cool\"), deciding (\"made up his mind\"), or being unable to speak (\"tongue tied\").",
+          "distractor_reasons": [
+            "",
+            "This means remaining calm under pressure, which Baleshwar did, but does not define the danger itself.",
+            "This idiom refers to making a decision, not facing danger.",
+            "This means unable to speak due to shock or drugs, unrelated to physical risk."
+          ],
+          "source_ref": "Unit 02A · p.10",
+          "quote": "Even when his life was at risk (face-to-face ______death), he never had a second thought."
+        },
+        {
+          "id": "q100_825",
+          "question": "In the sentence 'Nayana sat at the desk, taking several deep breaths to compose herself', what does 'compose' mean?",
+          "options": [
+            "To try hard to become calm after feeling angry, upset, or excited",
+            "To combine various elements into a single whole",
+            "To write a piece of music or literature",
+            "To make up an excuse for behavior"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific definition provided in the vocabulary exercise section where 'compose' is matched with taking deep breaths.",
+          "explanation": "To try hard to become calm after feeling very angry, upset, or excited.",
+          "distractor_reasons": [
+            "",
+            "This refers to a different meaning of 'compose' related to physical elements or creation, not emotional state.",
+            "This applies when 'compose' means creating music or writing poetry, which doesn't fit the context of calming down.",
+            "There is no dictionary definition in the source that links 'compose' to making excuses."
+          ],
+          "source_ref": "Unit 02A · p.17",
+          "quote": "\"try hard to become calm after feeling very angry, upset or excited\""
+        },
+        {
+          "id": "q100_826",
+          "question": "When comforting someone who has suffered a misfortune, what is the purpose of expressions like 'How dreadful!' and 'Can I help you in any way?'?",
+          "options": [
+            "To highlight the stranger's bravery in risking his life for an unknown victim at the tracks",
+            "To demonstrate that the speaker is new to Mumbai and fears getting trapped with the police",
+            "To convey sympathy and instill confidence in someone going through a difficult situation",
+            "To express anger at the unfortunate event and demand immediate action from the listener"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Think about the task instructions given when imagining something bad happening to a friend.",
+          "explanation": "Conveying sympathy and instilling confidence in someone going through a difficult situation.",
+          "distractor_reasons": [
+            "The quote about Baleshwar mentions his bravery, but it is unrelated to the linguistic function of comfort phrases.",
+            "Baleshwar's statement about people being afraid is a separate narrative point, not the purpose of condolence expressions.",
+            "",
+            "The text lists these expressions specifically for sympathizing, not expressing anger or demanding action."
+          ],
+          "source_ref": "Unit 02A · p.13",
+          "quote": "\"The following expressions are used to convey sympathy. I'm sorry to hear about… How upsetting/annoying/oh, how dreadful/terrible/awful… Can I help you in any way…\""
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02b-poem-quality-of-mercy-easy-101",
+      "title": "Unit 02B · Poem: Quality of Mercy · Easy (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q101_827",
+          "question": "Who is credited with writing the poem 'Quality of Mercy'?",
+          "options": [
+            "Charles Dickens",
+            "William Shakespeare",
+            "Jane Austen",
+            "Mark Twain"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the famous playwright known for sonnets and plays like 'The Merchant of Venice'.",
+          "explanation": "William Shakespeare.",
+          "distractor_reasons": [
+            "Charles Dickens is a famous novelist but did not write this poem.",
+            "",
+            "Jane Austen wrote novels about social manners, not this specific poem.",
+            "Mark Twain was an American author, not the English playwright associated with this work."
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "William Shakespeare was born on April 23, 1564, in Stratford-on-Avon. He was regarded as the foremost dramatist of his time."
+        },
+        {
+          "id": "q101_828",
+          "question": "In which Shakespearean play does Portia deliver the speech titled 'Quality of Mercy'?",
+          "options": [
+            "A Midsummer Night's Dream",
+            "The Comedy of Errors",
+            "Antony and Cleopatra",
+            "The Merchant of Venice"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Think about the character Portia and her famous speech regarding mercy.",
+          "explanation": "\"Quality of Mercy\" is an extract from William Shakespeare’s play The Merchant of Venice.",
+          "distractor_reasons": [
+            "Hamlet is a tragedy about the Danish prince, not the setting for this specific speech.",
+            "This play features Romeo and Juliet but does not contain Portia's speech on mercy.",
+            "Macbeth is another tragedy where Shakespeare explores power, but it lacks this particular extract.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "Here is an extract from the play \"The Merchant of Venice\". Portia, one of the main characters in the play, argues why mercy is the greatest virtue of all."
+        },
+        {
+          "id": "q101_829",
+          "question": "In Shakespeare's speech 'Quality of Mercy', who is identified as the speaker arguing that mercy is the greatest virtue?",
+          "options": [
+            "Shylock",
+            "Bassanio",
+            "Portia",
+            "Antonio"
+          ],
+          "correct_index": 2,
+          "difficulty": "easy",
+          "hint": "The text explicitly names a main character who delivers this specific speech.",
+          "explanation": "Portia, one of the main characters in The Merchant of Venice, delivers the \"Quality of Mercy\" speech arguing that mercy is the greatest virtue.",
+          "distractor_reasons": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "Portia, one of the main characters in the play, argues why mercy is the greatest virtue of all."
+        },
+        {
+          "id": "q101_830",
+          "question": "Where and when was William Shakespeare born?",
+          "options": [
+            "April 23, 1564, in Cambridge",
+            "April 23, 1564, in London",
+            "April 23, 1564, in Oxford",
+            "April 23, 1564, in Stratford-on-Avon"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall the specific date and town mentioned in the text regarding Shakespeare's birth.",
+          "explanation": "April 23, 1564, in Stratford-on-Avon.",
+          "distractor_reasons": [
+            "Incorrect because Stratford-on-Avon is explicitly stated as his birthplace, not Cambridge.",
+            "Incorrect because Stratford-on-Avon is explicitly stated as his birthplace, not London.",
+            "Incorrect because Stratford-on-Avon is explicitly stated as his birthplace, not Oxford.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "William Shakespeare was born on April 23, 1564, in Stratford-on-Avon."
+        },
+        {
+          "id": "q101_831",
+          "question": "How many sonnets did William Shakespeare compose?",
+          "options": [
+            "126",
+            "154",
+            "30",
+            "152"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Think about the specific number mentioned in the text regarding his sonnets.",
+          "explanation": "William Shakespeare composed 154 sonnets between 1593 and 1601, written as three quatrains and a couplet.",
+          "distractor_reasons": [
+            "This is the count for the first group of sonnets addressed to a young man, not the total.",
+            "",
+            "This refers to the number of plays Shakespeare wrote, not sonnets.",
+            "This is the count for the second group of sonnets addressed to the Dark Lady, not the total."
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "The Sonnets of Shakespeare, 154 in number"
+        },
+        {
+          "id": "q101_832",
+          "question": "In the opening lines of Shakespeare's poem, how does the speaker compare the quality of mercy?",
+          "options": [
+            "The force of temporal power",
+            "An attribute belonging to kings only",
+            "The sceptre held by a throned monarch",
+            "A gentle rain falling from heaven"
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Think about the imagery used in the very first two lines regarding something falling from above.",
+          "explanation": "In the opening simile, \"It droppeth as the gentle rain from heaven\", mercy is compared to gentle rain falling from heaven.",
+          "distractor_reasons": [
+            "This refers to the force of kings, not the comparison for mercy itself.",
+            "While true that it belongs to God, it does not describe the opening simile.",
+            "This describes temporal power, which the poem contrasts with mercy.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "It droppeth as the gentle rain from heaven"
+        },
+        {
+          "id": "q101_833",
+          "question": "In 'Quality of Mercy', what does the archaic word 'droppeth' mean?",
+          "options": [
+            "Forces",
+            "Drops",
+            "Rules",
+            "Sits"
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Recall the specific imagery used in the opening lines comparing mercy to natural elements.",
+          "explanation": "\"Droppeth\" is an archaic form meaning \"drops\" — as in \"It droppeth as the gentle rain from heaven.\"",
+          "distractor_reasons": [
+            "Incorrect because the text states mercy blesseth both the giver and the taker, not punishes.",
+            "",
+            "Incorrect because the sceptre symbolizes temporal power and awe, whereas 'droppeth' describes the action of falling.",
+            "Incorrect because dread and fear are attributes of kingship, not the specific meaning of the word 'droppeth'."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"It droppeth as the gentle rain from heaven\""
+        },
+        {
+          "id": "q101_834",
+          "question": "What is the modern English meaning of the archaic verb 'doth' used in 'earthly power doth then show likest God's'?",
+          "options": [
+            "It means drops or falls.",
+            "It means does.",
+            "It means seated or placed.",
+            "It means forced or compelled."
+          ],
+          "correct_index": 1,
+          "difficulty": "easy",
+          "hint": "Look for the specific word list provided in the notes section of the source text.",
+          "explanation": "'Doth' is an archaic verb form meaning 'does' — as in 'earthly power doth then show likest God's.'",
+          "distractor_reasons": [
+            "The note defines 'droppeth' as drops, not 'doth'.",
+            "",
+            "The note defines 'enthroned' as seated, not 'doth'.",
+            "The note defines 'strain'd' as forced or compelled, not 'doth'."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "doth : does"
+        },
+        {
+          "id": "q101_835",
+          "question": "In Shakespeare's 'Quality of Mercy', how is mercy described regarding its position within kings?",
+          "options": [
+            "It stands above the sceptre of kings.",
+            "It lies beneath the power of kings.",
+            "It sits upon the crown of kings.",
+            "It is seated in the heart of kings."
+          ],
+          "correct_index": 3,
+          "difficulty": "easy",
+          "hint": "Recall the specific line where mercy is said to be 'enthroned' in relation to the heart of kings.",
+          "explanation": "'Enthroned' means 'seated' — Portia says mercy is enthroned (seated) in the heart of kings.",
+          "distractor_reasons": [
+            "Incorrect because while mercy is above the sceptre's sway, the question specifically asks about its position within kings using the word 'enthroned'.",
+            "Incorrect because the text states mercy is enthroned in the heart, not beneath the power of kings.",
+            "Incorrect because mercy is not described as sitting on the crown, but rather being better suited for the throned monarch than his crown itself.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"It is enthroned in the heart of kings;\""
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02b-poem-quality-of-mercy-medium-102",
+      "title": "Unit 02B · Poem: Quality of Mercy · Medium (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q102_836",
+          "question": "In Shakespeare's speech, what dual benefit does the speaker claim mercy provides?",
+          "options": [
+            "It grants eternal life to those who show compassion during times of crisis.",
+            "It ensures that temporal power is reduced while divine authority is increased.",
+            "It rewards only the giver by strengthening their moral character.",
+            "It benefits both the person who extends it and the one who receives it."
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Recall the specific phrase 'It blesseth him that gives, and him that takes.'",
+          "explanation": "Mercy blesses both the person who gives it and the person who receives it.",
+          "distractor_reasons": [
+            "Incorrect because the text mentions blessings in a general sense, not specifically eternal life.",
+            "Incorrect because while the text contrasts temporal power with mercy, this does not describe the dual benefit.",
+            "Incorrect because the text explicitly states it benefits both parties, not just the giver.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"It blesseth him that gives, and him that takes.\""
+        },
+        {
+          "id": "q102_837",
+          "question": "What does a king's 'sceptre' represent in 'Quality of Mercy'?",
+          "options": [
+            "An attribute that tempers justice with mercy",
+            "The temporal or worldly power held by a king or queen",
+            "A divine quality inherent to God himself",
+            "A symbol of compassion seated in the heart"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Recall the glossary definition provided alongside the poem text regarding the object itself.",
+          "explanation": "A decorated rod carried by a king or queen that symbolizes temporal, or worldly, power.",
+          "distractor_reasons": [
+            "Mercy seasons justice; the sceptre represents power that requires such tempering.",
+            "",
+            "The text explicitly states mercy is an attribute of God, not the sceptre.",
+            "Compassion and mercy are qualities of the heart, whereas the sceptre symbolizes authority."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "sceptre : a decorated rod carried by a king or a queen as a symbol of power"
+        },
+        {
+          "id": "q102_838",
+          "question": "In Shakespeare's line 'The quality of mercy is not strain'd', the word 'strain'd' indicates that mercy cannot be:",
+          "options": [
+            "voluntary",
+            "dropped from heaven",
+            "seasoned by justice",
+            "forced or compelled"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Think about the context of 'strain' in relation to actions done against one's will.",
+          "explanation": "Forced or compelled.",
+          "distractor_reasons": [
+            "The text does not suggest mercy is inherently voluntary; it discusses whether it can be imposed.",
+            "The text describes mercy as dropping like rain from heaven, which is a metaphor for its natural flow.",
+            "The text states mercy 'seasons' justice, meaning it tempers it, rather than being unable to do so.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "strain'd : forced, compelled"
+        },
+        {
+          "id": "q102_839",
+          "question": "In the line 'Wherein doth sit the dread and fear of kings', what does the word 'dread' mean?",
+          "options": [
+            "Comfort",
+            "Threat",
+            "Mercy",
+            "Crown"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "The glossary in the text explicitly defines the word.",
+          "explanation": "\"Dread\" means \"threat\" — reflecting the fear associated with a king’s temporal power.",
+          "distractor_reasons": [
+            "The source defines 'dread' as 'threat' without specifying it is verbal.",
+            "",
+            "The source defines 'dread' as 'threat' without specifying it is open.",
+            "The source defines 'dread' as 'threat' without specifying it is hidden."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "dread: threat"
+        },
+        {
+          "id": "q102_840",
+          "question": "In William Shakespeare's 'Quality of Mercy', how is the word 'attribute' best defined?",
+          "options": [
+            "A physical object held by a king",
+            "A punishment given to criminals",
+            "A forced action compelled by law",
+            "A quality or character"
+          ],
+          "correct_index": 3,
+          "difficulty": "medium",
+          "hint": "Look for the specific word definition provided in the glossary section of the text.",
+          "explanation": "\"Attribute\" means \"quality or character\" — as in mercy being an attribute of God himself.",
+          "distractor_reasons": [
+            "The text defines 'attribute' as quality or character, whereas a sceptre is described as a decorated rod symbolizing power.",
+            "Mercy is presented as an act of giving that blesses both giver and taker, not as a form of punishment.",
+            "The text states mercy is 'not strain'd' (forced), directly contradicting the idea of a compelled action.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "attribute : quality, character"
+        },
+        {
+          "id": "q102_841",
+          "question": "In the line 'When mercy seasons justice,' what does the word 'seasons' mean?",
+          "options": [
+            "It punishes severely.",
+            "It rewards generously.",
+            "It moderates or tempers.",
+            "It ignores completely."
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Think about how mercy changes the harshness of justice.",
+          "explanation": "In \"When mercy seasons justice\", \"seasons\" means \"tempers\" or moderates.",
+          "distractor_reasons": [
+            "Incorrect because the context describes mercy softening justice, not making it harsher.",
+            "Incorrect because the text focuses on tempering power, not specifically rewarding.",
+            "",
+            "Incorrect because mercy implies engagement with justice, not ignoring it."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "seasons : tempers"
+        },
+        {
+          "id": "q102_842",
+          "question": "In 'Quality of Mercy', what adorns a throned monarch better than his crown?",
+          "options": [
+            "Mercy",
+            "Divine power",
+            "His sceptre",
+            "His majesty"
+          ],
+          "correct_index": 0,
+          "difficulty": "medium",
+          "hint": "Recall the specific line comparing mercy to royal regalia.",
+          "explanation": "Mercy 'becomes the throned monarch better than his crown,' meaning mercy adorns a ruler more than royal ornaments.",
+          "distractor_reasons": [
+            "",
+            "While mercy is an attribute of God, the specific comparison to the monarch's crown highlights mercy itself, not general divine power.",
+            "The sceptre is described as showing temporal power and fear, not as something that adorns better than the crown itself.",
+            "Majesty is a quality associated with kingship, but the text explicitly contrasts it with mercy regarding adornment."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "'Tis mightiest in the mightiest; it becomes The throned monarch better than his crown.'"
+        },
+        {
+          "id": "q102_843",
+          "question": "Into how many categories are William Shakespeare's more than thirty plays typically divided?",
+          "options": [
+            "Five",
+            "Four",
+            "Six",
+            "Three"
+          ],
+          "correct_index": 1,
+          "difficulty": "medium",
+          "hint": "Think about the specific genres mentioned in relation to his works like histories, comedies, tragedies, and romances.",
+          "explanation": "Shakespeare’s more than thirty plays are typically divided into four categories: histories, comedies, tragedies, and romances.",
+          "distractor_reasons": [
+            "Incorrect because the text specifies exactly four categories, not five.",
+            "",
+            "Incorrect because the text specifies exactly four categories, not six.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "These are usually divided into four categories: histories, comedies, tragedies, and romances."
+        },
+        {
+          "id": "q102_844",
+          "question": "In Shakespeare's speech, which group of traits is described as being 'above' the force shown by a king's sceptre?",
+          "options": [
+            "Rain, heaven, justice, kings",
+            "Dread, fear, majesty, power",
+            "Love, sympathy, mercy, compassion",
+            "Revenge, tyranny, cruelty, miserliness, hatred"
+          ],
+          "correct_index": 2,
+          "difficulty": "medium",
+          "hint": "Recall the line stating that mercy is 'above' the sceptre and identify the other traits grouped with it in the provided classification.",
+          "explanation": "Temporal power includes revenge, tyranny, cruelty, miserliness, hatred, and a tit-for-tat attitude; divine attributes include love, sympathy, mercy, and compassion.",
+          "distractor_reasons": [
+            "These are metaphors used in the text, not the specific traits being classified.",
+            "These describe the nature of temporal power itself, not what is superior to it.",
+            "",
+            "These are listed as temporal power traits, not those above the sceptre."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"But mercy is above this sceptred sway; It is an attribute to God himself\""
+        }
+      ]
+    },
+    {
+      "id": "en-english-unit-02b-poem-quality-of-mercy-hard-103",
+      "title": "Unit 02B · Poem: Quality of Mercy · Hard (9 Qs)",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "q103_845",
+          "question": "In Shakespeare's speech on mercy, how does the comparison of mercy to gentle rain illustrate its nature?",
+          "options": [
+            "It indicates mercy is an unnatural force that disrupts earthly justice.",
+            "It implies mercy falls naturally and freely without being forced upon anyone.",
+            "It portrays mercy as a temporary power limited by human kings.",
+            "It suggests mercy is a heavy burden that requires effort to bestow."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Focus on the word 'gentle' and the action of rain falling from heaven.",
+          "explanation": "It is a simile, and it is apt because both mercy and gentle rain fall naturally without being forced and bring blessings to everyone below.",
+          "distractor_reasons": [
+            "Incorrect as the text argues mercy enhances rather than disrupts justice by tempering it.",
+            "",
+            "Incorrect because the text claims earthly power appears most God-like when mercy is present.",
+            "Incorrect because the text explicitly states mercy is 'not strain'd', meaning it is not forced."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "It droppeth as the gentle rain from heaven"
+        },
+        {
+          "id": "q103_846",
+          "question": "In Shakespeare's speech, how does the location and nature of mercy differ from that of worldly power?",
+          "options": [
+            "Worldly power is found only in the hearts of kings, while mercy is limited to the attribute of the monarch's crown.",
+            "Worldly power relies on fear to maintain order, whereas mercy depends on legal statutes to function effectively.",
+            "Worldly power is seated in a king's sceptre through dread, while mercy resides in the heart and belongs to God.",
+            "Worldly power is an external force that seasons justice, but mercy remains a distant concept unrelated to earthly authority."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Focus on the specific locations mentioned ('sceptre' vs 'heart') and the source of their authority (fear vs God).",
+          "explanation": "Worldly power sits in the king's sceptre through dread and fear, whereas mercy is seated in the hearts of kings and is an attribute of God himself.",
+          "distractor_reasons": [
+            "Incorrect because worldly power is associated with the sceptre, and mercy is explicitly placed in the heart, not limited to the monarch.",
+            "Incorrect because mercy is not dependent on legal statutes; it is described as an attribute of God.",
+            "",
+            "Incorrect because earthly power does season justice when mercy is present, and they are intrinsically linked."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"His sceptre shows the force of temporal power... But mercy is above this sceptred sway; It is enthroned in the heart of kings; It is an attribute to God himself\""
+        },
+        {
+          "id": "q103_847",
+          "question": "In Shakespeare's analysis of earthly power, under what specific condition does temporal authority best reflect divine attributes?",
+          "options": [
+            "When it relies solely on the physical force of a sceptre to instill fear in subjects.",
+            "When mercy tempers justice, elevating power beyond mere temporal sway.",
+            "When the monarch acts with miserliness and refuses to forgive offenders.",
+            "When it prioritizes revenge and cruelty over any form of punishment."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Look for the line where it describes 'earthly power' behaving like God's using a specific action involving mercy and justice.",
+          "explanation": "Earthly power appears most like God’s power (\"doth then show likest God’s\") when mercy tempers justice.",
+          "distractor_reasons": [
+            "The text states sceptres show temporal fear, not divine likeness.",
+            "",
+            "Miserliness is listed as a negative trait, unlike the positive attribute of mercy.",
+            "Revenge contradicts the virtue of mercy discussed in the passage."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "And earthly power doth then show likest God's When mercy seasons justice."
+        },
+        {
+          "id": "q103_848",
+          "question": "Although 'Quality of Mercy' consists of fourteen lines, why is it not considered a sonnet?",
+          "options": [
+            "Because it was written by Shakespeare for his 'Dark Lady' series of poems.",
+            "Because the speaker compares mercy to rain instead of using a traditional sonnet structure.",
+            "Because the poem focuses on divine attributes rather than the decay of time or beauty.",
+            "Because its lines do not follow an end-rhyme scheme like a sonnet."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "The text asks you to look specifically at the ending of the lines to justify why it lacks sonnet status.",
+          "explanation": "Although \"Quality of Mercy\" has fourteen lines, it is written without an end-rhyme scheme, unlike a sonnet.",
+          "distractor_reasons": [
+            "The text identifies the speaker as Portia from 'The Merchant of Venice', not the 'Dark Lady'.",
+            "The comparison to rain appears in the opening lines but is not the reason given for it not being a sonnet.",
+            "Focusing on divine attributes is part of the theme, but the text cites the ending structure as the reason it is not a sonnet.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.20",
+          "quote": "This poem has fourteen lines. But it is not a sonnet. Look at the ending of the lines and justify the above statement."
+        },
+        {
+          "id": "q103_849",
+          "question": "Which structural pattern defines the form of Shakespeare's sonnets?",
+          "options": [
+            "Three quatrains followed by a couplet",
+            "Five stanzas of equal length",
+            "Four quatrains followed by a monostich",
+            "Two quatrains followed by a tercet"
+          ],
+          "correct_index": 0,
+          "difficulty": "hard",
+          "hint": "Recall the specific stanza count mentioned in the text regarding Shakespeare's 154 sonnets.",
+          "explanation": "Three quatrains followed by a couplet.",
+          "distractor_reasons": [
+            "",
+            "Shakespearean sonnets have varying stanza lengths (3+2), unlike five stanzas of equal length.",
+            "The structure consists of three stanzas followed by two lines, not four equal quatrains.",
+            "The text states there are three quatrains and a couplet, not two quatrains and a tercet."
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "His sonnets were composed between 1593 and 1601. The Sonnets of Shakespeare, 154 in number, all written in the form of three quatrains and a couplet that is now recognized as Shakespearean."
+        },
+        {
+          "id": "q103_850",
+          "question": "How are the addressees of Shakespeare's sonnets 127 to 152 described?",
+          "options": [
+            "A beloved friend from Stratford-on-Avon",
+            "A handsome and noble young man",
+            "A malignant but fascinating Dark Lady",
+            "An anonymous muse who inspires his tragedies"
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Recall the two distinct groups of sonnets mentioned in the text and their specific descriptors.",
+          "explanation": "Sonnets 127 to 152 are addressed to a malignant but fascinating \"Dark Lady\" (while sonnets 1 to 126 are addressed to a handsome and noble young man).",
+          "distractor_reasons": [
+            "The text identifies the recipient as a specific 'Dark Lady', not just a general friend.",
+            "This describes the recipient of sonnets 1 to 126, not the second group.",
+            "",
+            "While he wrote tragedies, the text does not attribute these specific sonnets to an anonymous muse."
+          ],
+          "source_ref": "Unit 02B · p.22",
+          "quote": "sonnets 127-152, to a malignant but fascinating 'Dark Lady,' whom the poet loves in spite of himself."
+        },
+        {
+          "id": "q103_851",
+          "question": "In Shakespeare's speech, how does Portia characterize the true nature of earthly power when it is tempered by mercy?",
+          "options": [
+            "It ceases to exist once the ruler chooses to show compassion.",
+            "It gains the ability to punish without any emotion.",
+            "It transforms into a form of divine punishment for all kings.",
+            "It becomes more effective and resembles the power of God."
+          ],
+          "correct_index": 3,
+          "difficulty": "hard",
+          "hint": "Look for the specific comparison Portia makes between earthly power and God's power in the final lines of her speech.",
+          "explanation": "Portia explains that earthly power resembles God’s own power (\"doth then show likest God’s\") when mercy seasons justice.",
+          "distractor_reasons": [
+            "Incorrect because mercy tempers justice to make power resemble God's, rather than causing it to cease.",
+            "Incorrect because the text states earthly power resembles God's power, not that it lacks emotion.",
+            "Incorrect because the text says power shows likest God's nature, not that it transforms into a punishment tool.",
+            ""
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "And earthly power doth then show likest God's When mercy seasons justice."
+        },
+        {
+          "id": "q103_852",
+          "question": "How does Shakespeare depict mercy in the line 'It is enthroned in the heart of kings'?",
+          "options": [
+            "As a hidden force that secretly influences royal decisions.",
+            "As a physical weapon used to maintain order in the kingdom.",
+            "As a sovereign being seated on a throne within a king's heart.",
+            "As a divine quality granted to kings by their subjects."
+          ],
+          "correct_index": 2,
+          "difficulty": "hard",
+          "hint": "Consider how Shakespeare gives human royal attributes (like sitting on a throne) to an abstract concept.",
+          "explanation": "Personification, as mercy is pictured as a sovereign seated on a throne inside a king's heart.",
+          "distractor_reasons": [
+            "Incorrect because mercy is not described as merely influencing decisions but as having its own sovereign presence.",
+            "Incorrect because mercy is contrasted with earthly power and force rather than described as a weapon.",
+            "",
+            "Incorrect because the text states mercy is 'above' sceptred sway, not granted by subjects."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"It is enthroned in the heart of kings;\""
+        },
+        {
+          "id": "q103_853",
+          "question": "In Shakespeare's 'Quality of Mercy,' how does Portia characterize the relationship between earthly authority and divine virtue?",
+          "options": [
+            "Justice alone can show the force of temporal power better than any divine attribute.",
+            "Earthly power displays fear, but true greatness arises when mercy tempers justice.",
+            "Mercy is a strain that forces kings to act like gods without any compassion.",
+            "The sceptre represents God's attribute, while royal crowns symbolize mercy."
+          ],
+          "correct_index": 1,
+          "difficulty": "hard",
+          "hint": "Think about how the text contrasts the rod of a king with the heart of a king and mentions God.",
+          "explanation": "Mercy stands above the sceptre’s worldly fear and makes earthly power resemble God’s power when mercy tempers justice.",
+          "distractor_reasons": [
+            "The text asserts that mercy seasons justice, making earthly power resemble God's.",
+            "",
+            "Mercy is described as 'not strain'd' (unforced), contrary to the claim that it forces action.",
+            "The text states the sceptre shows temporal power, while mercy is an attribute of God."
+          ],
+          "source_ref": "Unit 02B · p.19",
+          "quote": "\"But mercy is above this sceptred sway; It is enthroned in the heart of kings; It is an attribute to God himself; And earthly power doth then show likest God's When mercy seasons justice.\""
         }
       ]
     },
@@ -16610,6 +17876,654 @@
       "question": "What central theme about aging and individuality does Ruskin Bond convey through Grandma's character?",
       "answer": "Ruskin Bond celebrates the joy of embracing unconventional passions at any age, showing that growing old does not require giving up one's youthful spirit or personal freedom.",
       "source_ref": "Unit 01B · p.22"
+    },
+    {
+      "id": "n728",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who is the author of \"There's a Girl by the Tracks!\"?",
+      "answer": "Deven Kanal.",
+      "source_ref": "Unit 02A · p.2"
+    },
+    {
+      "id": "n729",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How old was Roma Talreja, and what was her occupation?",
+      "answer": "She was a 21-year-old call centre executive.",
+      "source_ref": "Unit 02A · p.4"
+    },
+    {
+      "id": "n730",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How old was Baleshwar Mishra, and where did he come from?",
+      "answer": "He was 20 years old and came from Mirzapur, Uttar Pradesh.",
+      "source_ref": "Unit 02A · p.4"
+    },
+    {
+      "id": "n731",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "On what date and at what time did the Mumbai suburban train halt before Roma fell?",
+      "answer": "Friday, December 10, 2010, at 6:32 p.m.",
+      "source_ref": "Unit 02A · p.2"
+    },
+    {
+      "id": "n732",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What did Baleshwar do inside his train compartment immediately after seeing Roma by the tracks?",
+      "answer": "He grabbed the train's red emergency chain and pulled it down frantically.",
+      "source_ref": "Unit 02A · p.8"
+    },
+    {
+      "id": "n733",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who stopped to help Baleshwar take Roma to the hospital?",
+      "answer": "A middle-aged tempo-truck driver who spoke Gujarati.",
+      "source_ref": "Unit 02A · p.5"
+    },
+    {
+      "id": "n734",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who was Dinesh Talreja, and where did he work?",
+      "answer": "He was Roma's brother, and he worked in marketing at a retail outlet in Ulhasnagar.",
+      "source_ref": "Unit 02A · p.4"
+    },
+    {
+      "id": "n735",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which hospital admitted Roma to the ICU, and who was its medical director?",
+      "answer": "Divine Multi-Speciality Hospital and Research Centre in Ghansoli, led by Dr. Anil Agarwal.",
+      "source_ref": "Unit 02A · p.6"
+    },
+    {
+      "id": "n736",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"There's a Girl by the Tracks!\", what does the word \"suture\" mean?",
+      "answer": "A stitch that is used to sew a wound together.",
+      "source_ref": "Unit 02A · p.7"
+    },
+    {
+      "id": "n737",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "How far apart were the two stations in Thane district where Roma fell, and how far away was Airoli?",
+      "answer": "The two stations were five kilometres apart, and Airoli was at least 10 kilometres away.",
+      "source_ref": "Unit 02A · p.5"
+    },
+    {
+      "id": "n738",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why did Baleshwar disagree with the traffic policeman's suggestion to take Roma to Airoli?",
+      "answer": "Airoli was at least 10 kilometres away, and Baleshwar knew of a closer hospital.",
+      "source_ref": "Unit 02A · p.5"
+    },
+    {
+      "id": "n739",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What happened at the small hospital they reached 10 minutes later?",
+      "answer": "It lacked personnel and equipment, so the on-duty physician could only give basic first aid and advised moving her to a nearby hospital.",
+      "source_ref": "Unit 02A · p.5"
+    },
+    {
+      "id": "n740",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What exact words did Baleshwar use to implore passing motorists for help?",
+      "answer": "\"My sister is injured. Please help me take her to a hospital.\"",
+      "source_ref": "Unit 02A · p.6"
+    },
+    {
+      "id": "n741",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What crucial details did Baleshwar memorize when Roma briefly regained consciousness in the back of the truck?",
+      "answer": "Her name and her brother Dinesh's cell phone number.",
+      "source_ref": "Unit 02A · p.6"
+    },
+    {
+      "id": "n742",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Why did Baleshwar revisit the accident spot the next morning, and what did he learn there?",
+      "answer": "He went to look for Roma's missing cell phone and handbag, and a railway employee assured him that some of her belongings had been found.",
+      "source_ref": "Unit 02A · p.7"
+    },
+    {
+      "id": "n743",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does the phrasal verb \"black out\" mean?",
+      "answer": "To lose consciousness.",
+      "source_ref": "Unit 02A · p.6"
+    },
+    {
+      "id": "n744",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Choose the correct verb to complete the sentence: Neither he nor you ___ wrong. (is / are)",
+      "answer": "are",
+      "source_ref": "Unit 02A · p.16"
+    },
+    {
+      "id": "n745",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Choose the correct verb to complete the sentence: He, as well as you, ___ intelligent. (is / are)",
+      "answer": "is",
+      "source_ref": "Unit 02A · p.16"
+    },
+    {
+      "id": "n746",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the correct chronological order of events leading to Roma's fall from the train?",
+      "answer": "The train hurtled ahead, Roma was jammed between other women, she lost her foothold, she panicked, and she was thrown out of the coach.",
+      "source_ref": "Unit 02A · p.8"
+    },
+    {
+      "id": "n747",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the correct sequence of Baleshwar's actions immediately after finding Roma by the tracks?",
+      "answer": "He saw the girl bleeding, prayed silently, carried the girl, crossed the track, and requested motorists to help him.",
+      "source_ref": "Unit 02A · p.8"
+    },
+    {
+      "id": "n748",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "In Baleshwar's opinion, why were people in Mumbai afraid to help accident victims?",
+      "answer": "They feared getting trapped in the courts or with the police.",
+      "source_ref": "Unit 02A · p.7"
+    },
+    {
+      "id": "n749",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What motive did Baleshwar give for risking his life to save a stranger?",
+      "answer": "He stated that she needed help, and that while it was Roma that day, it could be anyone else bleeding and alone by the tracks tomorrow.",
+      "source_ref": "Unit 02A · p.7"
+    },
+    {
+      "id": "n750",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is ironic about Baleshwar's personal circumstances compared to his heroic action?",
+      "answer": "Baleshwar was an unemployed high-school dropout who felt he was running out of options, yet he risked his life to save a stranger while employed commuters and motorists refused to stop or get involved.",
+      "source_ref": "Unit 02A · p.4"
+    },
+    {
+      "id": "n751",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why did Dr. Anil Agarwal admit Roma to the ICU without paperwork, and what was his medical assessment of her rescue?",
+      "answer": "Seeing the extent of her injuries, he acted immediately to save her; although her X-rays showed she only needed deep wound sutures with no lasting damage, she could have bled to death if nobody had helped her.",
+      "source_ref": "Unit 02A · p.7"
+    },
+    {
+      "id": "n752",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Replace the quoted phrase using the best idiom: Even when his \"life was at risk\", Baleshwar never had a second thought. (face-to-face with death / kept his cool / made up his mind)",
+      "answer": "face-to-face with death",
+      "source_ref": "Unit 02A · p.11"
+    },
+    {
+      "id": "n753",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "In the sentence \"Nayana sat at the desk, taking several deep breaths to compose herself\", what is the meaning of \"compose\"?",
+      "answer": "To try hard to become calm after feeling very angry, upset, or excited.",
+      "source_ref": "Unit 02A · p.17"
+    },
+    {
+      "id": "n754",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02A · Prose: There's a Girl by the Tracks!",
+      "chapter_slug": "unit-02a-prose-there-s-a-girl-by-the-tracks",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What language function is served by expressions such as \"I'm sorry to hear about...\", \"How dreadful\", and \"Can I help you in any way?\"?",
+      "answer": "Conveying sympathy and instilling confidence in someone going through a difficult situation.",
+      "source_ref": "Unit 02A · p.13"
+    },
+    {
+      "id": "n755",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Who wrote the poem \"Quality of Mercy\"?",
+      "answer": "William Shakespeare.",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n756",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "From which play is \"Quality of Mercy\" an extract?",
+      "answer": "The Merchant of Venice.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n757",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "Which character in the play speaks the lines of \"Quality of Mercy\"?",
+      "answer": "Portia.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n758",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "When and where was William Shakespeare born?",
+      "answer": "April 23, 1564, in Stratford-on-Avon.",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n759",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "How many sonnets did William Shakespeare compose?",
+      "answer": "154 sonnets.",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n760",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "What is mercy compared to in the opening lines of the poem?",
+      "answer": "The gentle rain from heaven.",
+      "source_ref": "Unit 02B · p.20"
+    },
+    {
+      "id": "n761",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"Quality of Mercy\", what does the archaic word \"droppeth\" mean?",
+      "answer": "Drops.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n762",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"Quality of Mercy\", what does the archaic word \"doth\" mean?",
+      "answer": "Does.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n763",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "easy",
+      "question": "In \"Quality of Mercy\", what does the word \"enthroned\" mean?",
+      "answer": "Seated.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n764",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does the speaker mean by calling mercy \"twice blest\"?",
+      "answer": "Mercy blesses both the person who gives it and the person who receives it.",
+      "source_ref": "Unit 02B · p.20"
+    },
+    {
+      "id": "n765",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does a king's \"sceptre\" symbolize?",
+      "answer": "A decorated rod carried by a king or queen that symbolizes temporal, or worldly, power.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n766",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does the word \"strain'd\" mean in the line \"The quality of mercy is not strain'd\"?",
+      "answer": "Forced or compelled.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n767",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does the word \"dread\" mean in the line \"Wherein doth sit the dread and fear of kings\"?",
+      "answer": "Threat.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n768",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "In \"Quality of Mercy\", what does the word \"attribute\" mean?",
+      "answer": "Quality or character.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n769",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What does the word \"seasons\" mean in the final line \"When mercy seasons justice\"?",
+      "answer": "Tempers.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n770",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What adorns a throned monarch better than his crown?",
+      "answer": "Mercy.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n771",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "What are the four categories into which William Shakespeare's more than 30 plays are divided?",
+      "answer": "Histories, comedies, tragedies, and romances.",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n772",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "medium",
+      "question": "Classify the following traits into temporal power and divine attributes: love, revenge, sympathy, tyranny, cruelty, miserliness, mercy, hatred, tit-for-tat attitude, and compassion.",
+      "answer": "Temporal power includes revenge, tyranny, cruelty, miserliness, hatred, and a tit-for-tat attitude; divine attributes include love, sympathy, mercy, and compassion.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n773",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Which figure of speech is used in \"It droppeth as the gentle rain from heaven,\" and why is the comparison apt?",
+      "answer": "It is a simile, and it is apt because both mercy and gentle rain fall naturally without being forced and bring blessings to everyone below.",
+      "source_ref": "Unit 02B · p.20"
+    },
+    {
+      "id": "n774",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does the poem contrast the seat of worldly power with the seat of mercy?",
+      "answer": "Worldly power sits in the king's sceptre through dread and fear, whereas mercy is seated in the hearts of kings and is an attribute of God himself.",
+      "source_ref": "Unit 02B · p.20"
+    },
+    {
+      "id": "n775",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "When does earthly power appear most like God's power?",
+      "answer": "When mercy tempers justice.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n776",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Why is \"Quality of Mercy\" not a sonnet even though it has fourteen lines?",
+      "answer": "Its lines do not follow a rhyme scheme at the end, unlike a sonnet.",
+      "source_ref": "Unit 02B · p.20"
+    },
+    {
+      "id": "n777",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the structure of a Shakespearean sonnet?",
+      "answer": "Three quatrains followed by a couplet.",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n778",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "Whom are Shakespeare's sonnets 1 to 126 addressed to, and whom are sonnets 127 to 152 addressed to?",
+      "answer": "Sonnets 1 to 126 are addressed to a handsome and noble young man, and sonnets 127 to 152 are addressed to a malignant but fascinating \"Dark Lady.\"",
+      "source_ref": "Unit 02B · p.22"
+    },
+    {
+      "id": "n779",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "How does Portia justify that mercy is \"mightiest in the mightiest\"?",
+      "answer": "She explains that mercy is above the king's sceptred sway, resides in the hearts of kings, belongs to God himself, and makes earthly power resemble God's power when it tempers justice.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n780",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What figure of speech is used in the line \"It is enthroned in the heart of kings\"?",
+      "answer": "Personification, as mercy is pictured as a sovereign seated on a throne inside a king's heart.",
+      "source_ref": "Unit 02B · p.19"
+    },
+    {
+      "id": "n781",
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter": "Unit 02B · Poem: Quality of Mercy",
+      "chapter_slug": "unit-02b-poem-quality-of-mercy",
+      "medium": "en",
+      "difficulty": "hard",
+      "question": "What is the central theme and moral message of \"Quality of Mercy\"?",
+      "answer": "Mercy is the greatest and most divine virtue, superior to worldly royal power and fear, and earthly rulers achieve true greatness when they temper justice with compassion.",
+      "source_ref": "Unit 02B · p.19"
     },
     {
       "id": "n409",
